@@ -1,0 +1,7 @@
+# Tradeify Hub agent instructions
+
+- Read README.md and identify the target product. The hub is navigation and shared process, not the source of product UI.
+- Work in the target repo under its local instructions. Check approved Figma, the task brief, and existing production components. Report conflicts or missing access; do not guess.
+- Reuse existing components, tokens, assets, and interaction patterns. No cross-product reuse unless documented and approved. Keep product code and assets out of this hub.
+- Verify desktop and mobile, relevant interaction states, and the repo’s checks. Report specific evidence and any unverified behavior. Do not mark a task complete on build success alone.
+- Update the hub only with stable references or reusable practices. Never store credentials, customer data, licensed font files, or private session exports here.
