@@ -1,0 +1,280 @@
+/*
+ * The glow CTA (button-glow.tsx), ported from tradeify-astro-website
+ * (app/globals.css, the .button-glow rules) and retuned for Perps: a violet
+ * light, a violet-tinted gradient face, and a halo in the button's shape in
+ * place of the site's oval aura. Decided in the /proto/floor exploration; values and the
+ * options that lost are in ../DECISIONS.md. The site's tokens are inlined:
+ * duration-feedback 150ms, ease-hover `ease`, radius-xl 12px, spacing 4px.
+ */
+.button-glow {
+  --button-glow-accent: oklch(0.587 0.26 299.3); /* #973EFC */
+  /* The hottest point of the light: the middle of the edge band and the
+     halo. The accent itself here; kept apart so it can be lifted alone. */
+  --button-glow-core: var(--button-glow-accent);
+  /* The light. strength: the halo's blur and opacity. reach: how much of
+     the halo band is solid before it fades. rest: the edge band's opacity at
+     rest (hover always takes it to 1). tail: the halo band's length along
+     the edges. spill: how far past the outline the halo reaches at the ends. */
+  --button-glow-strength: 1;
+  --button-glow-reach: 88%;
+  --button-glow-rest: 1;
+  --button-glow-tail: 64px;
+  --button-glow-spill: 2px;
+  --button-glow-radius: 0.75rem;
+  /* The face: a brand-hue ramp, just under white to a pale violet grey
+     (the DS primary-high gradient's #fafafa → #bcbcce, put on the brand hue
+     and ending lighter). The top stays under pure white so the white hover
+     shine has headroom. The label is ~12:1 on the bottom. In oklab so the
+     middle doesn't dip toward grey. */
+  --button-glow-background: oklch(0.985 0.004 287);
+  --button-glow-face: linear-gradient(180deg in oklab, oklch(0.985 0.004 287) 0%, oklch(0.88 0.035 287) 100%);
+  --button-glow-shine: #fff;
+  --button-glow-label-color: oklch(0.205 0 0);
+  /* Semibold. The body face needed 630 to read semibold on the light face
+     beside the dark buttons' light labels; the semi-expanded display face
+     does at 600, so it's the named instance. */
+  --button-glow-label-weight: 600;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  z-index: 10;
+  padding: 3px;
+  transition: scale 150ms var(--ease-press);
+}
+
+/* The glow's press (button-press in app/motion.css): the whole glow scales,
+   so the face doesn't slide inside its ring. None under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .button-glow:not([data-disabled]):has(> .button-glow-control:active) {
+    scale: 0.97;
+  }
+}
+
+.button-glow-control {
+  position: relative;
+  z-index: 10;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--button-glow-radius);
+  border: 1px solid transparent;
+  background-color: var(--button-glow-background);
+  background-image: var(--button-glow-face);
+  /* Size the gradient to the border box. By default it's sized to the
+     padding box but painted under the 1px transparent border too, so it
+     repeats there, and the next tile's white top shows as a line along the
+     bottom edge. */
+  background-origin: border-box;
+  color: var(--button-glow-label-color);
+  /* The label is the display face: Mona Sans Display SemiExpanded SemiBold
+     (wdth 112.5, opsz 72), the headings' width with the optical size pinned
+     to Display. Auto optical sizing would give the text cut at 16-18px.
+     Unlayered, so it holds over the text-button-* size utilities (the body
+     face at 500) that the sizes and callers set. */
+  font-family: var(--font-heading);
+  font-weight: var(--button-glow-label-weight);
+  font-stretch: 112.5%;
+  font-variation-settings: "wght" var(--button-glow-label-weight), "wdth" 112.5, "opsz" 72;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.button-glow-control:disabled {
+  cursor: default;
+}
+
+.button-glow[data-disabled] .button-tradeify-edge,
+.button-glow[data-disabled] .button-tradeify-rim,
+.button-glow[data-disabled] .button-tradeify-halo,
+.button-glow[data-disabled] .button-tradeify-shine {
+  display: none;
+}
+
+.button-glow-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.button-glow-particle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 9999px;
+  background: radial-gradient(
+    closest-side,
+    #fff 0%,
+    #fff 12%,
+    color-mix(in oklab, var(--button-glow-accent) 95%, transparent) 34%,
+    color-mix(in oklab, var(--button-glow-accent) 35%, transparent) 62%,
+    transparent 78%
+  );
+  box-shadow: 0 0 7px color-mix(in oklab, var(--button-glow-accent) 80%, transparent);
+}
+
+/* Keyboard focus is instant: no widening transition. */
+.button-glow:not([data-disabled]):has(:focus-visible) .button-tradeify-border-spread {
+  scale: 1.45 1;
+  opacity: 1;
+  transition: none;
+}
+
+/* Clips the shine to the face. The face itself doesn't clip, so its tap
+   area can extend past its edge on touch screens. */
+.button-tradeify-shine-clip {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.button-tradeify-shine {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 85%;
+  height: 220%;
+  translate: -50% -50%;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    ellipse,
+    var(--button-glow-shine) 0%,
+    var(--button-glow-shine) 30%,
+    transparent 72%
+  );
+  transition: opacity 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .button-glow:not([data-disabled]):hover .button-tradeify-border-spread {
+    scale: 1.45 1;
+    opacity: 1;
+  }
+
+  .button-glow:not([data-disabled]):hover .button-tradeify-shine {
+    opacity: 1;
+  }
+}
+
+.button-tradeify-edge,
+.button-tradeify-rim {
+  position: absolute;
+  inset: 0;
+  border-radius: calc(var(--button-glow-radius) + 3px);
+  pointer-events: none;
+}
+
+.button-tradeify-edge {
+  overflow: hidden;
+  padding: 1px;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+.button-tradeify-border-light {
+  position: absolute;
+  inset-block: 0;
+  left: 50%;
+  width: 100%;
+  translate: -50% 0;
+}
+
+.button-tradeify-border-spread {
+  position: absolute;
+  inset: 0;
+  opacity: var(--button-glow-rest);
+  scale: 1 1;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--button-glow-accent) 15%, transparent) 20%,
+    var(--button-glow-accent) 45%,
+    var(--button-glow-core) 50%,
+    var(--button-glow-accent) 55%,
+    color-mix(in oklab, var(--button-glow-accent) 15%, transparent) 80%,
+    transparent
+  );
+  transition:
+    scale 150ms ease,
+    opacity 150ms ease;
+}
+
+.button-tradeify-rim {
+  inset: -1px;
+  filter: blur(2px);
+}
+
+/*
+ * The halo, in the button's shape: the outline grown by the spill
+ * (concentric corners), filled by a band at the light and blurred as a whole,
+ * so the light spills evenly off the top, the bottom and the rounded end.
+ * (The site's oval aura is shorter than the button and round; with a solid
+ * reach its edge showed past the end.) The tail is a length, not a share of
+ * the button, so a short one still lights the end the light rests on.
+ *
+ * Mid-hover the spill shrinks to 0 as the light moves in from the ends
+ * (--glow-fade from button-glow.tsx: 1 at the ends, 0 mid-button), so the
+ * overshoot belongs to the end and the middle keeps a tight glow.
+ */
+.button-tradeify-halo {
+  --button-glow-spill-now: calc(var(--button-glow-spill) * var(--glow-fade, 1));
+  position: absolute;
+  inset: calc(-1 * var(--button-glow-spill-now));
+  overflow: hidden;
+  border-radius: calc(var(--button-glow-radius) + 3px + var(--button-glow-spill-now));
+  filter: blur(calc(12px * var(--button-glow-strength)));
+  opacity: min(1, var(--button-glow-strength));
+  pointer-events: none;
+}
+
+.button-tradeify-halo-band {
+  position: absolute;
+  inset-block: 0;
+  left: 50%;
+  width: var(--button-glow-tail);
+  translate: -50% 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--button-glow-accent) calc(50% - var(--button-glow-reach) / 2),
+    var(--button-glow-core) 50%,
+    var(--button-glow-accent) calc(50% + var(--button-glow-reach) / 2),
+    transparent
+  );
+}
+
+.button-glow [data-icon="inline-end"] {
+  color: var(--button-glow-accent);
+  filter: drop-shadow(0 0 3px color-mix(in oklab, var(--button-glow-accent) 70%, transparent));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-tradeify-border-spread {
+    transition-property: opacity;
+  }
+
+  .button-glow-particles {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .button-glow-particles,
+  .button-tradeify-edge,
+  .button-tradeify-rim,
+  .button-tradeify-halo,
+  .button-tradeify-shine {
+    display: none;
+  }
+}
