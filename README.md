@@ -4,9 +4,11 @@ Start here to find the right project, its approved design references, and the ch
 
 | Project | Live product | Design and code |
 | --- | --- | --- |
-| Futures | [tradeify.co](https://tradeify.co/) | [Figma](https://www.figma.com/design/LeNjnKM0FZAnTx4wKEPn1y/Tradeify---Futures-Website-Updated?node-id=1-612) · [Current working DS repo](https://github.com/tevant/tradeify-futures-design-system) |
+| Futures | [tradeify.co](https://tradeify.co/) | [Figma](https://www.figma.com/design/LeNjnKM0FZAnTx4wKEPn1y/Tradeify---Futures-Website-Updated?node-id=1-612) · [Current working DS repo](https://github.com/tevant/tradeify-futures-design-system) · [Claude design system](https://claude.ai/artifact/83rxw7kFPhVrCgH6V8FSPt) |
 | Perps | [tradeifyperps.co](https://www.tradeifyperps.co/) | [Current working DS repo](https://github.com/tevant/tradeify-perps-design-system) · [Academy pilot brief](https://linear.app/mishaharbr/issue/MIS-104/design-a-perps-academy-promotion-widget-for-the-tradeify-blog) |
-| FX | To confirm | [Candidate DS repo](https://github.com/Liviuas/tradeify-fx-design-system), not yet confirmed as canonical |
+| FX | [tradeifyfx.co](https://www.tradeifyfx.co/) | [Candidate DS repo](https://github.com/Liviuas/tradeify-fx-design-system), not yet confirmed as canonical · [Claude design system](https://claude.ai/artifact/9iVnoY2Qc6qDh7eUAqx3sm) |
+
+The Claude design systems are browsable references generated from code, one per product. Futures is built from this hub's approved Futures captures and checked against tradeify.co. FX is a port of the candidate FX repo. The code stays the source of truth: when a source changes, ask Claude to re-sync that system. Each system records the commit it was synced from. Perps has no Claude design system yet.
 
 Working links may require their own access. A hub invitation does not grant access to linked repositories, Figma files, or Linear issues.
 
