@@ -1830,6 +1830,11 @@
 .pp-nav-cta-face{font:600 14px/20px var(--tf-display);padding:7px 14px}
 .futures-repo-cta.pp-nav-cta{display:inline-flex;position:absolute;inset:0;width:100%;height:100%;min-height:0;align-items:stretch;--tf-display:MonasansVF,Monasans,Arial,sans-serif;--tf-green:#00ff51}[data-futures-cta-slot]{position:relative}.futures-cta-sizer{visibility:hidden;pointer-events:none;display:contents}.futures-repo-cta .pp-nav-cta-face{width:100%;justify-content:center;padding-inline:clamp(3px,1vw,14px);white-space:nowrap}[data-futures-cta-slot]:hover{transform:none}.futures-repo-cta:focus-visible{outline:2px solid #00ff51;outline-offset:3px}@media(prefers-reduced-motion:reduce){.futures-repo-cta *{transition:none!important;animation:none!important}}
 [data-futures-cta-slot] > .futures-repo-cta{pointer-events:auto}
+/* Match the live Get funded icon (Webflow .tdfy-style-btn-img): the bolt is 26px wide, 30px at 1280px and up, */
+/* with the same side margins, so the visible face lines up with the live button the sizer copies. */
+.futures-repo-cta .pp-nav-cta-face{gap:0}
+.futures-repo-cta .pp-nav-cta-face img{flex:none;width:26px;height:auto;margin:0 -4px 0 4px}
+@media (min-width:1280px){.futures-repo-cta .pp-nav-cta-face img{width:30px;margin:0 -5px 0 7px}}
 
 
 .futures-cta-label{display:block;min-width:0;text-align:center}.futures-coupon-status{position:absolute;top:calc(100% + 5px);right:0;padding:5px 9px;background:#28282a;color:white;border-radius:6px;z-index:1000;white-space:nowrap;font:12px/1.4 system-ui}.futures-coupon-status:empty{display:none}[data-discount-code]:focus-visible{outline:2px solid #00ff51;outline-offset:3px}
