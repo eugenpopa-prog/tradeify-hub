@@ -25,3 +25,5 @@ Checked against tradeify.co at 1920, 1440, 1280, 1200, 1024, 1000, 800, 700 and 
 | Nav links | 14px below 1280px, 16px at 1280px and wider (production CSS). Desktop menu from 992px; below that, sign-in, Get funded and the menu button. |
 
 Below 480px could not be checked against live in a browser (the narrowest test window is 500px), so that range follows the same rules.
+
+Taps: the menu button, menu links, close button, sign-in, Get funded and product tabs were each checked as the top element at 1920 down to 320px. Run the [resize and tap check](../../../docs/qa-resize-and-tap.md) again after any change.

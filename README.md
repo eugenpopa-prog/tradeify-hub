@@ -24,3 +24,7 @@ Share checklists and workflow patterns here. Keep assets, product rules, tokens,
 ## Pilot: Perps Academy
 
 Use MIS-104 as a clean-start exercise. Give a colleague or Claude/Codex the Perps repo, the brief, and the approved Figma reference. Reuse the Perps CTA with its interactions, verify inline and sidebar placements plus the mobile fallback, and compare the result visually. Keep unconfirmed lesson URLs marked as open. Record any missing links or instructions here after the trial.
+
+## QA
+
+- [Resizes and taps](docs/qa-resize-and-tap.md): widths to check and a console check for buttons that something covers.
