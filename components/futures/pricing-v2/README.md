@@ -33,7 +33,7 @@ The prototype is its own React app with its own Tailwind build, so embed it in a
 ## Layout fixes
 
 - 640 to 860 px: the plan details sit in two columns (`tdf-tablet-stats-css`).
-- 861 to 1080 px: the evaluation and funded cards stack, one above the other, so their rows no longer overlap beside the summary card (`tdf-laptop-stack-css`).
+- 861 to 1080 px: the evaluation and funded cards stack, one above the other, so their rows no longer overlap beside the summary card. The summary card keeps its own height and stays in view while you scroll (`tdf-laptop-stack-css`).
 
 ## Checked, December 29, 2026
 
