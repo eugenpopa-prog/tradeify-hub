@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tradeify components gallery</title>
+<style>
+/* Hub UI only: neutral greys, no brand styles. */
+:root{color-scheme:dark;--bg:#111214;--card:#1a1b1e;--line:#2a2c30;--ink:#ececed;--mut:#9c9ea4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{padding:32px 24px 8px;max-width:1240px;margin:auto}h1{margin:0 0 6px;font-size:26px}header p{margin:0;color:var(--mut);max-width:70ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 24px;max-width:1240px;margin:auto}
+nav button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+nav button[aria-pressed=true]{background:#ececed;color:#111}
+section{max-width:1240px;margin:auto;padding:8px 24px 32px}h2{font-size:20px;margin:24px 0 12px}h2 small{color:var(--mut);font-weight:400;font-size:14px;margin-left:8px}
+.warn{margin:0 0 14px;color:#f0c674}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{display:block;aspect-ratio:16/10;background:#0b0b0c;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.thumb span{display:grid;place-items:center;height:100%;color:var(--mut)}
+.meta{padding:12px 14px 14px}.meta h3{margin:0 0 6px;font-size:16px}.meta a{color:var(--ink)}.meta p{margin:4px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.links{color:var(--mut);font-size:13px}.links a{color:var(--mut)}
+.status,.core{font-size:12px;border-radius:999px;padding:2px 8px;border:1px solid var(--line)}
+.s-approved{background:#123d22;border-color:#1f6b3a;color:#b9f3c9}.s-draft{background:#3a3212;border-color:#6b5a1f;color:#f3e3b9}.s-outdated{background:#3d1a1a;border-color:#6b2a2a;color:#f3c0c0}
+.core{color:var(--mut)}
+.hide{display:none}
+</style></head><body>
+<header><h1>Tradeify components</h1>
+<p>Every component in this hub, by brand. Each one has a preview, desktop and mobile pictures and a note with its source. Never mix styles between brands. Serve the repo over localhost to open previews. Built 2026-12-29 from the component.json files.</p></header>
+<nav aria-label="Filter">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="brand:futures" aria-pressed="false">Futures</button><button type="button" data-f="brand:perps" aria-pressed="false">Perps</button><button type="button" data-f="brand:fx" aria-pressed="false">FX</button>
+<button type="button" data-f="status:approved" aria-pressed="false">Approved</button>
+<button type="button" data-f="status:draft" aria-pressed="false">Draft</button>
+<button type="button" data-f="status:outdated" aria-pressed="false">Outdated</button>
+</nav>
+<section id="futures"><h2>Futures <small>1 approved · 7 draft · 0 outdated</small></h2>
+
+<ul class="grid"><li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/button/index.html"><img src="../components/futures/button/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/futures/button/index.html">Get funded button</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">buttons</span></p>
+  <p class="links"><a href="../components/futures/button/README.md">Note</a> · <a href="../components/futures/button/shots/desktop.png">Desktop</a> · <a href="../components/futures/button/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/chip/index.html"><img src="../components/futures/chip/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/futures/chip/index.html">Chip</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/futures/chip/README.md">Note</a> · <a href="../components/futures/chip/shots/desktop.png">Desktop</a> · <a href="../components/futures/chip/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/faq/Tradeify-Futures-FAQ.html"><span>No picture yet</span></a>
+  <div class="meta"><h3><a href="../components/futures/faq/Tradeify-Futures-FAQ.html">FAQ</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/futures/faq/README.md">Note</a> · <a href="../components/futures/faq/shots/desktop.png">Desktop</a> · <a href="../components/futures/faq/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/gradients/index.html"><img src="../components/futures/gradients/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/futures/gradients/index.html">Gradients</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/futures/gradients/README.md">Note</a> · <a href="../components/futures/gradients/shots/desktop.png">Desktop</a> · <a href="../components/futures/gradients/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/price/index.html"><img src="../components/futures/price/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/futures/price/index.html">Price</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">pricing</span></p>
+  <p class="links"><a href="../components/futures/price/README.md">Note</a> · <a href="../components/futures/price/shots/desktop.png">Desktop</a> · <a href="../components/futures/price/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/pricing-v2/Tradeify-Futures-Pricing-v2.html"><img src="../components/futures/pricing-v2/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/futures/pricing-v2/Tradeify-Futures-Pricing-v2.html">Pricing v2</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">pricing</span></p>
+  <p class="links"><a href="../components/futures/pricing-v2/README.md">Note</a> · <a href="../components/futures/pricing-v2/shots/desktop.png">Desktop</a> · <a href="../components/futures/pricing-v2/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="approved">
+  <a class="thumb" href="../components/futures/standard-shell/Tradeify-Futures-Standard-Header-and-Footer.html"><span>No picture yet</span></a>
+  <div class="meta"><h3><a href="../components/futures/standard-shell/Tradeify-Futures-Standard-Header-and-Footer.html">Standard header and footer</a></h3>
+  <p><span class="status s-approved">approved</span><span class="core">header</span><span class="core">footer</span></p>
+  <p class="links"><a href="../components/futures/standard-shell/README.md">Note</a> · <a href="../components/futures/standard-shell/shots/desktop.png">Desktop</a> · <a href="../components/futures/standard-shell/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="futures" data-status="draft">
+  <a class="thumb" href="../components/futures/verified-payouts/Tradeify-Futures-Verified-Payouts.html"><span>No picture yet</span></a>
+  <div class="meta"><h3><a href="../components/futures/verified-payouts/Tradeify-Futures-Verified-Payouts.html">Verified payouts</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/futures/verified-payouts/README.md">Note</a> · <a href="../components/futures/verified-payouts/shots/desktop.png">Desktop</a> · <a href="../components/futures/verified-payouts/shots/mobile.png">Mobile</a></p></div>
+</li></ul></section>
+<section id="perps"><h2>Perps <small>1 approved · 13 draft · 0 outdated</small></h2>
+
+<ul class="grid"><li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/feature-list/index.html"><img src="../components/perps/feature-list/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/feature-list/index.html">Feature list</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/feature-list/README.md">Note</a> · <a href="../components/perps/feature-list/shots/desktop.png">Desktop</a> · <a href="../components/perps/feature-list/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/footer/index.html"><img src="../components/perps/footer/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/footer/index.html">Footer</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">footer</span></p>
+  <p class="links"><a href="../components/perps/footer/README.md">Note</a> · <a href="../components/perps/footer/shots/desktop.png">Desktop</a> · <a href="../components/perps/footer/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="approved">
+  <a class="thumb" href="../components/perps/get-funded/index.html"><img src="../components/perps/get-funded/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/get-funded/index.html">Get funded (header)</a></h3>
+  <p><span class="status s-approved">approved</span><span class="core">buttons</span></p>
+  <p class="links"><a href="../components/perps/get-funded/README.md">Note</a> · <a href="../components/perps/get-funded/shots/desktop.png">Desktop</a> · <a href="../components/perps/get-funded/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/header/index.html"><img src="../components/perps/header/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/header/index.html">Header</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">header</span></p>
+  <p class="links"><a href="../components/perps/header/README.md">Note</a> · <a href="../components/perps/header/shots/desktop.png">Desktop</a> · <a href="../components/perps/header/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/market-card/index.html"><img src="../components/perps/market-card/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/market-card/index.html">Market card</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/market-card/README.md">Note</a> · <a href="../components/perps/market-card/shots/desktop.png">Desktop</a> · <a href="../components/perps/market-card/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/overline/index.html"><img src="../components/perps/overline/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/overline/index.html">Overlines</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/overline/README.md">Note</a> · <a href="../components/perps/overline/shots/desktop.png">Desktop</a> · <a href="../components/perps/overline/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/payout-card/index.html"><img src="../components/perps/payout-card/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/payout-card/index.html">Payout card</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/payout-card/README.md">Note</a> · <a href="../components/perps/payout-card/shots/desktop.png">Desktop</a> · <a href="../components/perps/payout-card/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/pill/index.html"><img src="../components/perps/pill/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/pill/index.html">Pill</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/pill/README.md">Note</a> · <a href="../components/perps/pill/shots/desktop.png">Desktop</a> · <a href="../components/perps/pill/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/pricing/index.html"><img src="../components/perps/pricing/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/pricing/index.html">Pricing</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">pricing</span></p>
+  <p class="links"><a href="../components/perps/pricing/README.md">Note</a> · <a href="../components/perps/pricing/shots/desktop.png">Desktop</a> · <a href="../components/perps/pricing/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/social-post/index.html"><img src="../components/perps/social-post/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/social-post/index.html">Social post</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/social-post/README.md">Note</a> · <a href="../components/perps/social-post/shots/desktop.png">Desktop</a> · <a href="../components/perps/social-post/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/stat-card/index.html"><img src="../components/perps/stat-card/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/stat-card/index.html">Stat card</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/stat-card/README.md">Note</a> · <a href="../components/perps/stat-card/shots/desktop.png">Desktop</a> · <a href="../components/perps/stat-card/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/testimonial/index.html"><img src="../components/perps/testimonial/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/testimonial/index.html">Testimonial</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/testimonial/README.md">Note</a> · <a href="../components/perps/testimonial/shots/desktop.png">Desktop</a> · <a href="../components/perps/testimonial/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/ticker-chip/index.html"><img src="../components/perps/ticker-chip/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/ticker-chip/index.html">Ticker chip</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/ticker-chip/README.md">Note</a> · <a href="../components/perps/ticker-chip/shots/desktop.png">Desktop</a> · <a href="../components/perps/ticker-chip/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="perps" data-status="draft">
+  <a class="thumb" href="../components/perps/volume-card/index.html"><img src="../components/perps/volume-card/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/perps/volume-card/index.html">Volume card</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/perps/volume-card/README.md">Note</a> · <a href="../components/perps/volume-card/shots/desktop.png">Desktop</a> · <a href="../components/perps/volume-card/shots/mobile.png">Mobile</a></p></div>
+</li></ul></section>
+<section id="fx"><h2>FX <small>0 approved · 21 draft · 0 outdated</small></h2>
+<p class="warn">FX components are drafts: their source is a candidate design system, not yet confirmed by the FX team.</p>
+<ul class="grid"><li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/accordion/index.html"><img src="../components/fx/accordion/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/accordion/index.html">Accordion</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/accordion/README.md">Note</a> · <a href="../components/fx/accordion/shots/desktop.png">Desktop</a> · <a href="../components/fx/accordion/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/badges/index.html"><img src="../components/fx/badges/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/badges/index.html">Badge, tag &amp; chips</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/badges/README.md">Note</a> · <a href="../components/fx/badges/shots/desktop.png">Desktop</a> · <a href="../components/fx/badges/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/button/index.html"><img src="../components/fx/button/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/button/index.html">Button</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">buttons</span></p>
+  <p class="links"><a href="../components/fx/button/README.md">Note</a> · <a href="../components/fx/button/shots/desktop.png">Desktop</a> · <a href="../components/fx/button/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/cta-card/index.html"><img src="../components/fx/cta-card/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/cta-card/index.html">CTA card</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/cta-card/README.md">Note</a> · <a href="../components/fx/cta-card/shots/desktop.png">Desktop</a> · <a href="../components/fx/cta-card/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/data-row/index.html"><img src="../components/fx/data-row/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/data-row/index.html">Divider &amp; data row</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/data-row/README.md">Note</a> · <a href="../components/fx/data-row/shots/desktop.png">Desktop</a> · <a href="../components/fx/data-row/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/dropdown/index.html"><img src="../components/fx/dropdown/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/dropdown/index.html">Dropdown</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/dropdown/README.md">Note</a> · <a href="../components/fx/dropdown/shots/desktop.png">Desktop</a> · <a href="../components/fx/dropdown/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/features/index.html"><img src="../components/fx/features/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/features/index.html">Feature grid</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/features/README.md">Note</a> · <a href="../components/fx/features/shots/desktop.png">Desktop</a> · <a href="../components/fx/features/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/final-cta/index.html"><img src="../components/fx/final-cta/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/final-cta/index.html">Final CTA</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/final-cta/README.md">Note</a> · <a href="../components/fx/final-cta/shots/desktop.png">Desktop</a> · <a href="../components/fx/final-cta/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/footer/index.html"><img src="../components/fx/footer/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/footer/index.html">Footer</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">footer</span></p>
+  <p class="links"><a href="../components/fx/footer/README.md">Note</a> · <a href="../components/fx/footer/shots/desktop.png">Desktop</a> · <a href="../components/fx/footer/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/global-nav/index.html"><img src="../components/fx/global-nav/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/global-nav/index.html">Global Nav</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/global-nav/README.md">Note</a> · <a href="../components/fx/global-nav/shots/desktop.png">Desktop</a> · <a href="../components/fx/global-nav/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/hero-promo/index.html"><img src="../components/fx/hero-promo/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/hero-promo/index.html">Hero &amp; promo card</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/hero-promo/README.md">Note</a> · <a href="../components/fx/hero-promo/shots/desktop.png">Desktop</a> · <a href="../components/fx/hero-promo/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/input/index.html"><img src="../components/fx/input/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/input/index.html">Input</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/input/README.md">Note</a> · <a href="../components/fx/input/shots/desktop.png">Desktop</a> · <a href="../components/fx/input/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/landing-page/index.html"><img src="../components/fx/landing-page/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/landing-page/index.html">Tradeify FX — UI kit (Landing)</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/landing-page/README.md">Note</a> · <a href="../components/fx/landing-page/shots/desktop.png">Desktop</a> · <a href="../components/fx/landing-page/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/navbar/index.html"><img src="../components/fx/navbar/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/navbar/index.html">Nav bar</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">header</span></p>
+  <p class="links"><a href="../components/fx/navbar/README.md">Note</a> · <a href="../components/fx/navbar/shots/desktop.png">Desktop</a> · <a href="../components/fx/navbar/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/pagination/index.html"><img src="../components/fx/pagination/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/pagination/index.html">Pagination</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/pagination/README.md">Note</a> · <a href="../components/fx/pagination/shots/desktop.png">Desktop</a> · <a href="../components/fx/pagination/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/pricing/index.html"><img src="../components/fx/pricing/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/pricing/index.html">Pricing</a></h3>
+  <p><span class="status s-draft">draft</span><span class="core">pricing</span></p>
+  <p class="links"><a href="../components/fx/pricing/README.md">Note</a> · <a href="../components/fx/pricing/shots/desktop.png">Desktop</a> · <a href="../components/fx/pricing/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/reviews-stats/index.html"><img src="../components/fx/reviews-stats/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/reviews-stats/index.html">Reviews &amp; stats</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/reviews-stats/README.md">Note</a> · <a href="../components/fx/reviews-stats/shots/desktop.png">Desktop</a> · <a href="../components/fx/reviews-stats/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/section-header/index.html"><img src="../components/fx/section-header/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/section-header/index.html">Section header</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/section-header/README.md">Note</a> · <a href="../components/fx/section-header/shots/desktop.png">Desktop</a> · <a href="../components/fx/section-header/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/step-cards/index.html"><img src="../components/fx/step-cards/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/step-cards/index.html">Step cards</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/step-cards/README.md">Note</a> · <a href="../components/fx/step-cards/shots/desktop.png">Desktop</a> · <a href="../components/fx/step-cards/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/switch/index.html"><img src="../components/fx/switch/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/switch/index.html">Switch</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/switch/README.md">Note</a> · <a href="../components/fx/switch/shots/desktop.png">Desktop</a> · <a href="../components/fx/switch/shots/mobile.png">Mobile</a></p></div>
+</li>
+<li class="card" data-brand="fx" data-status="draft">
+  <a class="thumb" href="../components/fx/tabs/index.html"><img src="../components/fx/tabs/shots/desktop.png" alt="" loading="lazy"></a>
+  <div class="meta"><h3><a href="../components/fx/tabs/index.html">Tabs</a></h3>
+  <p><span class="status s-draft">draft</span></p>
+  <p class="links"><a href="../components/fx/tabs/README.md">Note</a> · <a href="../components/fx/tabs/shots/desktop.png">Desktop</a> · <a href="../components/fx/tabs/shots/mobile.png">Mobile</a></p></div>
+</li></ul></section>
+<script>
+document.querySelector('nav').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('nav button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+var f=b.dataset.f.split(':');document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',f[0]!=='all'&&c.dataset[f[0]]!==f[1])});
+document.querySelectorAll('section').forEach(function(s){s.classList.toggle('hide',!s.querySelector('.card:not(.hide)'))});});
+</script>
+</body></html>

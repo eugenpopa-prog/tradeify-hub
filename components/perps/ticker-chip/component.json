@@ -1,0 +1,10 @@
+{
+ "brand": "perps",
+ "slug": "ticker-chip",
+ "title": "Ticker chip",
+ "status": "draft",
+ "preview": "index.html",
+ "core": null,
+ "updated": "2026-12-29",
+ "source": "Perps design system (Claude), `project/components/TickerChip/` ([link](https://claude.ai/artifact/P2SfTiovxUm4GN5FGbu5Yq), version `1798554089-5564`, read 2026-12-29)."
+}

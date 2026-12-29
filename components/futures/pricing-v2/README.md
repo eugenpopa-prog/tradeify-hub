@@ -38,3 +38,11 @@ The prototype is its own React app with its own Tailwind build, so embed it in a
 ## Checked, December 29, 2026
 
 All 19 widths in [the resize and tap check](../../../docs/qa-resize-and-tap.md), from 1920 to 320 px, on all four plans: no overlapping text, no sideways overflow, no blocked taps, no page errors. Prices and limits checked at every account size. Checked with the stand-in font only.
+
+## Hub status
+
+**Status: draft** · Brand: Futures only · Updated 2026-12-29
+
+- Preview: [Tradeify-Futures-Pricing-v2.html](./Tradeify-Futures-Pricing-v2.html). Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
+- The "Choose your account" pricing prototype, merged December 29, 2026 with the numbers from the new pricing page and full prices only. Draft until its numbers are compared with tradeify.co (check booked for January 2, 2027).
+- Prices and promos are snapshots, not a live feed. Check them against production before reuse. Full prices only: this hub holds no sale prices or codes.

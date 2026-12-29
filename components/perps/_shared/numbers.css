@@ -1,0 +1,3 @@
+/* Numbers (prices, payouts, stats, table values) use Tradeify Metric, falling back to Mona Sans. See docs/fonts.md. */
+:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", MonasansVF, Arial, sans-serif; }
+.tp-ticker-price, .tp-ticker-up, .tp-ticker-down, .tp-market-price, .tp-market-chip, .tp-figure, .tp-payout-value, .tp-payout-delta, .tp-volume-value, .tp-volume-delta, .tp-card-value, .tp-axis, .tp-tip, .tp-change, .hub-num, number-flow-react, #pricing dd, #pricing .text-\[1\.75rem\], #pricing [role=radiogroup] .col-start-1 { font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none; }

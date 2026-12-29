@@ -1,8 +1,8 @@
 # Tradeify Hub agent instructions
 
-- Read README.md and identify the target product. The hub is navigation and shared process, not the source of product UI.
+- Read README.md and identify the target product. The hub holds navigation, shared process and a component library: one folder per brand under `components/` (futures, perps, fx). See docs/components.md. New pages: docs/build-a-page.md and the starters in `pages/_starters/`.
 - Work in the target repo under its local instructions. Check approved Figma, the task brief, and existing production components. Report conflicts or missing access; do not guess.
-- Reuse existing components, tokens, assets, and interaction patterns. No cross-product reuse unless documented and approved. Keep product code and assets out of this hub.
+- Reuse existing components, tokens, assets, and interaction patterns. No cross-product reuse unless documented and approved. Never mix styles between brands: a component uses only its own brand folder (`components/<brand>/`, including its `_shared/`). Every component has a preview, desktop and mobile pictures, a README with its source and a status (draft, approved or outdated), and a `component.json` for the gallery.
 - Verify desktop and mobile, relevant interaction states, and the repo’s checks. Report specific evidence and any unverified behavior. Do not mark a task complete on build success alone.
 - Update the hub only with stable references or reusable practices. Never store credentials, customer data, licensed font files, or private session exports here.
 - Start by reading docs/HANDOFF.md: the owner's standing rules, where things are, and mistakes not to repeat. Add to it when a task teaches something new.
