@@ -1,0 +1,10 @@
+{
+ "brand": "perps",
+ "slug": "final-cta",
+ "title": "Final call to action",
+ "status": "draft",
+ "preview": "index.html",
+ "core": "final-cta",
+ "updated": "2026-12-29",
+ "source": "Live markup of https://www.tradeifyperps.co/ captured 2026-12-29, with the production stylesheet and `_shared/interactions.js`."
+}
