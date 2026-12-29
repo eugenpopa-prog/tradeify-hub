@@ -1,17 +1,7 @@
-# Futures Header
+# Futures Get funded glow
 
-Approved responsive header for Tradeify Futures. [Open the approved preview](https://tradeify-futures-header-review.eugenpopa.chatgpt.site).
+The production glow for the Futures Get funded button: `futures-glow.css`, `futures-glow.js` and the `bolt.svg` icon. The glow follows the pointer, rests on the right edge, and stays still under reduced motion.
 
-Serve this folder over localhost (for example, python3 -m http.server 8080) and open index.html. Keep its four companion assets beside it. The original Webflow stylesheet, nav runtime and fonts load from the public site CDN; internet access is required. No font binaries are committed.
+The holiday header that used to live here was removed on December 29, 2026: it had the DEC sale strip, and the evergreen [standard header](../standard-shell/) replaced it. These glow files stay, because the standard header's Get funded and the standalone button use them.
 
-The header preserves the live Futures navigation, pricing and sign-in destinations and mobile menu. Get funded uses the layout variants and pointer-follow glow from the [Futures design system](https://github.com/tevant/tradeify-futures-design-system/blob/main/src/components/header.html). The button type follows the same live responsive sizes (12, 14 or 16 px).
-
-The DEC banner is a December 16, 2026 snapshot. Refresh or remove the promotion before reuse. Pressing its copy control attempts to copy DEC and shows confirmation when the browser accepts the write. Preview only; this does not change production.
-
-## Hub status
-
-**Status: outdated** · Brand: Futures only · Updated 2026-12-29
-
-- Preview: [index.html](./index.html). Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
-- Replaced by the evergreen [standard header](../standard-shell/). Still shows the DEC promo strip from December 16, 2026: a sale code and date, so do not reuse it as is.
-- Prices and promos are snapshots, not a live feed. Check them against production before reuse. Full prices only: this hub holds no sale prices or codes.
+Futures only. Not for Perps or FX.
