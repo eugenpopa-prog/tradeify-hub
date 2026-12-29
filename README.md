@@ -27,6 +27,10 @@ Share checklists and workflow patterns here. Keep assets, product rules, tokens,
 
 Use MIS-104 as a clean-start exercise. Give a colleague or Claude/Codex the Perps repo, the brief, and the approved Figma reference. Reuse the Perps CTA with its interactions, verify inline and sidebar placements plus the mobile fallback, and compare the result visually. Keep unconfirmed lesson URLs marked as open. Record any missing links or instructions here after the trial.
 
+## Fonts
+
+- **Tradeify Metric**, the numbers font for prices, P&L, balances and tables: [download page](https://tradeify-metric.vercel.app/s1/s2/index.html) · [Designer kit (TTF)](https://tradeify-metric.vercel.app/s1/s2/TradeifyMetric-Designer-2.002.zip) · [Full package (web and desktop)](https://tradeify-metric.vercel.app/s1/s2/TradeifyMetric-2.002.zip). Version 2.002. Headlines and body text stay in Mona Sans. How to use it: [docs/fonts.md](docs/fonts.md).
+
 ## QA
 
 - [Resizes and taps](docs/qa-resize-and-tap.md): widths to check and a console check for buttons that something covers.

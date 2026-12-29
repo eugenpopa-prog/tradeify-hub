@@ -30,6 +30,7 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | FAQ | `components/futures/faq/` |
 | Pricing v2 | PR #4, not merged yet: plan details overlap at 640 to 860px, and some limits look out of date against live |
 | Resize and tap check | `docs/qa-resize-and-tap.md` |
+| Fonts (Tradeify Metric for numbers, download links) | `docs/fonts.md` |
 
 ## What worked
 
