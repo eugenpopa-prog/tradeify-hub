@@ -2,7 +2,7 @@
 
 Start here to find the right project, its approved design references, its components, and the checks to run before handoff.
 
-**Components:** one folder per brand: [Futures](components/futures/), [Perps](components/perps/), [FX](components/fx/). Open the [gallery](gallery/index.html) to see all of them with their status. How it works: [docs/components.md](docs/components.md). To build a new page, start from a [page starter](pages/_starters/) and follow [docs/build-a-page.md](docs/build-a-page.md). Claude Code reads [CLAUDE.md](CLAUDE.md) first.
+**Components:** one folder per brand: [Futures](components/futures/), [Perps](components/perps/), [FX](components/fx/). Open the [gallery](gallery/index.html) to see all of them with their status. How it works: [docs/components.md](docs/components.md). To build a new page, start from a [page starter](pages/_starters/) and follow [docs/build-a-page.md](docs/build-a-page.md). Claude Code reads [CLAUDE.md](CLAUDE.md) first; its commands and guards are in [docs/claude-code.md](docs/claude-code.md).
 
 | Project | Live product | Design and code |
 | --- | --- | --- |
