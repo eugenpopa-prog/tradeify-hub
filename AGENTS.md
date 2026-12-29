@@ -5,3 +5,5 @@
 - Reuse existing components, tokens, assets, and interaction patterns. No cross-product reuse unless documented and approved. Keep product code and assets out of this hub.
 - Verify desktop and mobile, relevant interaction states, and the repo’s checks. Report specific evidence and any unverified behavior. Do not mark a task complete on build success alone.
 - Update the hub only with stable references or reusable practices. Never store credentials, customer data, licensed font files, or private session exports here.
+- When matching a live page, compare at the live site's breakpoints (1280, 992, 768 and 480px, plus one width on each side) and note the browser's scrollbar width. Check fonts actually load: a missing web font quietly makes text smaller.
+- Before marking UI done, run the resize and tap check in docs/qa-resize-and-tap.md at every listed width. Decorative layers must never take taps (`pointer-events: none`).
