@@ -26,10 +26,10 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 |---|---|
 | Futures story page | Artifact `9ab65acc-37fa-4fd9-a530-6d390e1ac547` ("Marcus’s story \| Tradeify Futures"). It is **public**: every save needs `shared_live: "public"`, `artifact_title`, and the current `base_version`. |
 | Trade Like Claudia | Artifact `6db99c8c-856c-4281-a0e8-0ee5cfe955fa` ("Trade like Claudia \| Tradeify Futures"). Found **public** on December 28, 2026, so save it the same way as the story page. |
-| Standard header and footer | `components/futures/standard-shell/` (PR #2) |
-| FAQ | `components/futures/faq/` (PR #3) |
-| Pricing v2 | `components/futures/pricing-v2/` (PR #4) |
-| Resize and tap check | `docs/qa-resize-and-tap.md` (PR #2) |
+| Standard header and footer | `components/futures/standard-shell/` |
+| FAQ | `components/futures/faq/` |
+| Pricing v2 | PR #4, not merged yet: plan details overlap at 640 to 860px, and some limits look out of date against live |
+| Resize and tap check | `docs/qa-resize-and-tap.md` |
 
 ## What worked
 
