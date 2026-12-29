@@ -28,7 +28,7 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | Trade Like Claudia | Artifact `6db99c8c-856c-4281-a0e8-0ee5cfe955fa` ("Trade like Claudia \| Tradeify Futures"). Found **public** on December 28, 2026, so save it the same way as the story page. |
 | Standard header and footer | `components/futures/standard-shell/` |
 | FAQ | `components/futures/faq/` |
-| Pricing v2 | PR #4, not merged yet: plan details overlap at 640 to 860px, and some limits look out of date against live |
+| Pricing v2 | PR #4, not merged yet. Numbers from the new pricing page of December 28, 2026, full prices only, stand-in font. Still to compare with live (check booked for January 2, 2027) |
 | Resize and tap check | `docs/qa-resize-and-tap.md` |
 | Fonts (Tradeify Metric for numbers, download links) | `docs/fonts.md` |
 
@@ -50,6 +50,7 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | Buttons didn't work on mobile and tablet: a decorative glow sat on top of the hero buttons. | Give decorative layers `pointer-events: none`. Run the tap check in `docs/qa-resize-and-tap.md` at every width before reporting done. |
 | Header links went pink on hover (production `inter-miami` class). | Check hover, focus and current states, not just the resting look. |
 | Tablet product strip had a 12px gap meant for the promo row, which the evergreen header doesn't have. | When removing a section, check the spacing it leaves behind at each breakpoint. |
+| A saved prototype carried licensed fonts as base64 (in CSS and in JS `FontFace` calls) and a first-paint copy of the page with old sale codes. | Before adding a saved page to the hub, search it for `font/woff`, `FontFace`, sale codes and "% off", including text the app later replaces. |
 | The owner kept having to ask "double check". | Do the resize, tap, hover and font checks before saying it's done, and say what couldn't be checked. |
 | Said every width passed while the check had flagged a real overlap. | Read every flagged line and the end of the output. A script that stops early has not passed. |
 | An artifact had been edited and made public between two saves. | Fetch the current version and sharing state before every save. Compare, and keep changes that aren't yours. |
