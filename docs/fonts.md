@@ -53,4 +53,4 @@ Production serves `fonts.css`, `fallback.css` and the `webfonts/` folder from th
 
 ### In this hub
 
-No font files are kept here. The Pricing component already names Tradeify Metric for its prices and rule values. You'll see it there once you install the font from the link above. Otherwise those numbers stay in Mona Sans, as before. The landing page doesn't host the web files on their own, so a component can't load the font from it.
+No font files are kept here. Pricing v2 names Tradeify Metric for its prices and rule values. You'll see it there once you install the font from the link above. Otherwise those numbers fall back to the stand-in font. The landing page doesn't host the web files on their own, so a component can't load the font from it.

@@ -1,6 +1,6 @@
 # Standard Futures header and footer
 
-The approved non-seasonal version. [Review both together](https://tradeify-futures-standard-shell.eugenpopa.chatgpt.site). The holiday snapshots remain separate in [header](../header/) and [footer](../footer/).
+The approved non-seasonal version. [Review both together](https://tradeify-futures-standard-shell.eugenpopa.chatgpt.site). It replaced the holiday header and footer, which were removed on December 29, 2026 because they carried the December sale.
 
 - [Header only](./Tradeify-Futures-Standard-Header.html): regular logo from the Futures design system, product links, original navigation and mobile menu, and the approved Get funded glow. No seasonal promotion.
 - [Footer only](./Tradeify-Futures-Standard-Footer.html): regular logo, company and education links, social links, and legal copy. No newsletter block or holiday artwork.
