@@ -4,7 +4,7 @@
 name: Component checks
 on:
   pull_request:
-    paths: ['components/**', 'tools/components/**', 'gallery/**']
+    paths: ['components/**', 'pages/**', 'tools/components/**', 'gallery/**']
   workflow_dispatch:
     inputs:
       commit_shots:
@@ -37,12 +37,13 @@ jobs:
           name: component-pictures-and-report
           path: |
             components/**/shots/*.png
+            pages/**/shots/*.png
             tools/components/last-report.json
       - name: Commit pictures
         if: always() && github.event_name == 'workflow_dispatch' && inputs.commit_shots
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add components/**/shots/*.png gallery/index.html
+          git add components/**/shots/*.png pages/**/shots/*.png gallery/index.html
           git commit -m "Refresh component pictures (real fonts)" || echo "No changes"
           git push

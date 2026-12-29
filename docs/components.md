@@ -38,6 +38,10 @@ node gallery.mjs            # rebuild gallery/index.html
 
 The check looks for overlapping text, sideways overflow, blocked taps (the [resize and tap check](qa-resize-and-tap.md)), fonts that did not load, and numbers that are not in Tradeify Metric. It needs internet for fonts and CDN styles. The **Component checks** GitHub workflow runs it on every pull request that touches components, and uploads the pictures. Run the workflow by hand with "commit pictures" to save real-font pictures to the branch.
 
+## Building a page
+
+Start from a brand starter in `pages/_starters/` and follow [build-a-page.md](build-a-page.md). `node check.mjs` also checks every page under `pages/`, or one page with `--page`.
+
 ## Adding a component
 
 1. Put it in `components/<brand>/<name>/` with the four files above.

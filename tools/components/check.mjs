@@ -5,6 +5,8 @@
 //   node check.mjs                      # every component, every width in docs/qa-resize-and-tap.md
 //   node check.mjs --only perps/header  # one component, a brand (--only fx), or a comma list
 //   node check.mjs --shots              # also write shots/desktop.png and shots/mobile.png
+//   node check.mjs --page pages/perps/my-page/index.html   # a page (comma list allowed)
+// Without --only or --page it checks every component and every page under pages/.
 //
 // Needs internet for fonts and CDN styles. Without it, the font check fails on purpose and the pictures show a stand-in font.
 import { chromium } from 'playwright';
@@ -17,6 +19,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i < 0 ? null : args[i + 1]; };
 const ONLY = opt('--only');
+const PAGES = opt('--page');
 const SHOTS = args.includes('--shots');
 const CACHE = opt('--cache'); // optional: folder with index.json {url: file}, for offline runs
 const WIDTHS = (opt('--widths') || '1920,1440,1280,1279,1200,1024,992,991,820,768,767,600,480,479,414,393,375,360,320').split(',').map(Number);
@@ -44,6 +47,11 @@ for (const brand of fs.readdirSync(path.join(ROOT, 'components'))) {
     if (c.preview) comps.push(c);
   }
 }
+
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : e.name === 'index.html' ? [path.join(d, e.name)] : []);
+const pageList = PAGES ? PAGES.split(',') : ONLY ? [] : (fs.existsSync(path.join(ROOT, 'pages')) ? walk(path.join(ROOT, 'pages')).map((f) => path.relative(ROOT, f)) : []);
+if (PAGES && !ONLY) comps.length = 0;
+for (const p of pageList) comps.push({ brand: 'page', slug: path.dirname(p), url: p.split(path.sep).join('/'), status: 'page' });
 
 const cache = CACHE ? JSON.parse(fs.readFileSync(path.join(CACHE, 'index.json'), 'utf8')) : null;
 const missingExternal = new Set();
@@ -135,7 +143,7 @@ async function open(c, width, height) {
     }
     return route.continue();
   });
-  await page.goto(`${BASE}/components/${c.brand}/${c.slug}/${c.preview}`, { waitUntil: 'load', timeout: 45000 }).catch((e) => errors.push('load: ' + e.message.slice(0, 80)));
+  await page.goto(c.url ? `${BASE}/${c.url}` : `${BASE}/components/${c.brand}/${c.slug}/${c.preview}`, { waitUntil: 'load', timeout: 45000 }).catch((e) => errors.push('load: ' + e.message.slice(0, 80)));
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1200);
   // Without Mona Sans, the brands' stylistic-set settings make some fallback fonts draw odd glyphs.
@@ -146,7 +154,7 @@ async function open(c, width, height) {
 }
 
 for (const c of comps) {
-  const res = { id: `${c.brand}/${c.slug}`, status: c.status, widths: {} };
+  const res = { id: c.url || `${c.brand}/${c.slug}`, status: c.status, widths: {} };
   for (const width of WIDTHS) {
     if (!browser.isConnected()) browser = await launch();
     let ctx, page, errors, s, b;
@@ -179,7 +187,7 @@ for (const c of comps) {
   report.push(res);
 
   if (SHOTS) {
-    const dir = path.join(ROOT, 'components', c.brand, c.slug, 'shots');
+    const dir = c.url ? path.join(ROOT, c.slug, 'shots') : path.join(ROOT, 'components', c.brand, c.slug, 'shots');
     fs.mkdirSync(dir, { recursive: true });
     for (const [name, w, h] of [['desktop', 1440, 900], ['mobile', 393, 852]]) {
       if (!browser.isConnected()) browser = await launch();
@@ -193,7 +201,7 @@ for (const c of comps) {
 }
 fs.writeFileSync(path.join(ROOT, 'tools/components/last-report.json'), JSON.stringify(report, null, 1));
 if (missingExternal.size) fs.writeFileSync(path.join(ROOT, 'tools/components/missing-external.txt'), [...missingExternal].join('\n') + '\n');
-console.log(`\n${comps.length} components, ${WIDTHS.length} widths, ${problems} layout problems. Details: tools/components/last-report.json`);
+console.log(`\n${comps.length} components and pages, ${WIDTHS.length} widths, ${problems} layout problems. Details: tools/components/last-report.json`);
 await browser.close();
 server.close();
 process.exit(problems ? 1 : 0);
