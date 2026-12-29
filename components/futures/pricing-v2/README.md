@@ -14,3 +14,5 @@ The prototype is its own React app with its own Tailwind build, so embed it in a
 - On mobile, the plan tabs stick to the top of the prototype's own window. Inside a frame that is as tall as its content, they scroll with the page instead.
 
 Checked at 1440, 1024, 393 and 320 px: plan tabs, the slider, the checkout link, the frame resizing when the plan changes, and no sideways overflow.
+
+Tablet fix, December 29, 2026: from 640 to 860 px the plan details now sit in two columns, so they no longer print on top of each other (`tdf-tablet-stats-css`, at the end of the file). Checked at 12 widths from 320 to 1440 px on all four plans and every account size. Known issue, not fixed: from 861 to about 1080 px some details still overlap on Growth Gauntlet, Select and Lightning.
