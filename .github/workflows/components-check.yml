@@ -1,0 +1,48 @@
+# Runs the component checks (overlaps, sideways overflow, blocked taps, fonts, numbers font) with internet access,
+# so fonts and production stylesheets load. Pictures are uploaded as an artifact on every run.
+# Run it by hand with "commit pictures" to refresh shots/desktop.png and shots/mobile.png on the branch.
+name: Component checks
+on:
+  pull_request:
+    paths: ['components/**', 'tools/components/**', 'gallery/**']
+  workflow_dispatch:
+    inputs:
+      commit_shots:
+        description: Commit the new pictures to this branch
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        working-directory: tools/components
+        run: npm install && npx playwright install --with-deps chromium
+      - name: Check every component at every width
+        working-directory: tools/components
+        run: node check.mjs --shots
+      - name: Rebuild gallery
+        if: always()
+        run: node tools/components/gallery.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: component-pictures-and-report
+          path: |
+            components/**/shots/*.png
+            tools/components/last-report.json
+      - name: Commit pictures
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.commit_shots
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add components/**/shots/*.png gallery/index.html
+          git commit -m "Refresh component pictures (real fonts)" || echo "No changes"
+          git push

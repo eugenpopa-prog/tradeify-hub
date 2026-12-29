@@ -1,0 +1,38 @@
+/* From the Futures design system (Claude), components/bundle.css (version 1798550567-9688), copied 2026-12-29. Futures only. */
+/* Tradeify Futures — static component styles, from components/futures/header/futures-glow.css and the pricing capture. */
+body { margin:0; background:var(--surface,#08080a); color:var(--ink,#f0edec); font-family:var(--font-sans, MonasansVF, "Mona Sans", Arial, sans-serif); font-feature-settings:"tnum" on,"lnum" on; }
+.tf-row { display:flex; flex-wrap:wrap; gap:var(--space-4,16px); align-items:center; padding:var(--space-6,24px); }
+
+/* Get funded — white face inside a 3px wrapper with a green outline that fades in from the right */
+.tf-cta { position:relative; display:inline-flex; padding:3px; border-radius:var(--radius-md,12px); text-decoration:none; isolation:isolate; min-height:44px; box-sizing:border-box; }
+.tf-cta::before { content:""; position:absolute; inset:0; border:1px solid var(--green,#00ff51); border-radius:calc(var(--radius-md,12px) + 4px);
+  -webkit-mask-image:linear-gradient(90deg,#0000 50%,#000 100%); mask-image:linear-gradient(90deg,#0000 50%,#000 100%); }
+.tf-cta::after { content:""; position:absolute; top:10%; right:6px; width:22%; height:80%; border-radius:50%; background:var(--green,#00ff51); filter:blur(12px); opacity:.55; z-index:-1; }
+.tf-cta-face { position:relative; z-index:1; display:flex; align-items:center; gap:6px; padding:7px 14px; border-radius:var(--radius-md,12px);
+  background:linear-gradient(to bottom, var(--cta-face,#fff), var(--cta-face-end,#f0f0f0)); color:var(--on-cta,#171717);
+  font:600 14px/20px var(--font-display, MonasansDisplaySemiExpanded, "Mona Sans", Arial, sans-serif); white-space:nowrap; }
+.tf-cta-face img { width:20px; height:20px; }
+.tf-cta-lg .tf-cta-face { font-size:16px; padding:14px 36px; border-radius:var(--radius-lg,16px); }
+.tf-cta-lg::before { border-radius:calc(var(--radius-lg,16px) + 4px); }
+.tf-cta:focus-visible { outline:2px solid var(--focus-ring,#00ff51); outline-offset:3px; }
+
+/* Chip */
+.tf-chip { display:inline-block; padding:4px 8px; border-radius:var(--radius-pill,999px); background:var(--surface-chip,#171717); border:1px solid var(--line, rgba(255,255,255,.08));
+  color:var(--ink-muted,#b8b1ae); font:500 12px/1 var(--font-sans, MonasansVF, "Mona Sans", Arial, sans-serif); }
+.tf-chip-green { color:var(--money-green,#03dc5d); }
+
+/* Price */
+.tf-price { display:flex; align-items:baseline; gap:8px; font-family:var(--font-metric, "Tradeify Metric", "Tradeify Metric VF", Monasansexpanded, "Mona Sans", Arial, sans-serif); font-variant-numeric:tabular-nums; font-kerning:none; }
+.tf-price-now { font-size:28px; line-height:32px; font-weight:700; color:var(--ink,#f0edec); }
+.tf-price-was { font-size:20px; font-weight:500; color:var(--navy-150,#d5dfe5); text-decoration:line-through; }
+.tf-price-unit { font:400 14px/20px var(--font-sans, MonasansVF, Arial, sans-serif); color:var(--ink-subtle,#9a9aa3); }
+.tf-card { background:var(--surface-card,#111114); border:1px solid var(--line, rgba(255,255,255,.08)); border-radius:var(--radius-lg,16px); padding:var(--space-6,24px); }
+
+@media (prefers-reduced-motion: reduce) { .tf-cta, .tf-cta * { transition:none !important; animation:none !important; } }
+
+/* Brand gradients — CSS approximations of the Figma Color Palette swatches (glows of soft ellipses on black) */
+.tf-grad { position:relative; height:120px; border-radius:var(--radius-md,12px); overflow:hidden; display:flex; align-items:center; padding:0 var(--space-6,24px);
+  font:600 20px/26px var(--font-display, MonasansDisplaySemiExpanded, "Mona Sans", Arial, sans-serif); letter-spacing:-.01em; color:var(--ink-white,#fff); }
+.tf-grad-green { background:radial-gradient(70% 140% at 100% 60%, var(--money-green,#03dc5d) 0%, #057127 45%, var(--brand-black,#080808) 80%); }
+.tf-grad-dark { background:radial-gradient(90% 160% at 0% 100%, #2e3a55 0%, #0b1226 40%, #000 80%); }
+.tf-grad-combined { background:radial-gradient(55% 130% at 100% 70%, var(--money-green,#03dc5d) 0%, #0a8f4a 35%, transparent 70%), radial-gradient(60% 140% at 70% 100%, #1e3f78 0%, transparent 70%), linear-gradient(90deg, #0d171f, var(--navy-950,#132a3a)); }

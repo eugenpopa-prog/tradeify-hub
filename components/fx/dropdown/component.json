@@ -1,0 +1,10 @@
+{
+ "brand": "fx",
+ "slug": "dropdown",
+ "title": "Dropdown",
+ "status": "draft",
+ "preview": "index.html",
+ "core": null,
+ "updated": "2026-12-29",
+ "source": "FX design system (Claude), `project/components/Dropdown/` ([link](https://claude.ai/artifact/9iVnoY2Qc6qDh7eUAqx3sm), version `1798550619-2fc0`, read 2026-12-29). Candidate source: built from `Liviuas/tradeify-fx-design-system@5ae3a9f`, not confirmed by the FX team."
+}

@@ -7,3 +7,38 @@ Use `GetFundedHeader` from `get-funded-header.tsx` in the Perps React app. It de
 The five glow/motion source files are unchanged from the reviewed Perps website snapshot. The wrapper preserves the header's medium size, mobile overrides, and no-bolt treatment. Do not use this as the Futures or FX CTA.
 
 Verified on the reference and local render: 122 × 40 px desktop, 103 × 34 px at 390 px viewport, 8 px radius and pricing-anchor navigation. Hover light, spring reset and reduced-motion handling are kept in source; no claim of pixel-by-pixel motion equivalence to the deployed commit. The review route was local-only and is not included here.
+
+## Hub status
+
+**Status: approved** · Brand: Perps only · Updated 2026-12-29
+
+- Preview: [index.html](./index.html), a static copy of the live header button with the production stylesheet. The light rests in place: the pointer-follow, spring and particles run only in the React component.
+- Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
+
+## Hub status
+
+**Status: approved** · Brand: Perps only · Updated 2026-12-29
+
+- Preview: [index.html](./index.html), a static copy of the live header button with the production stylesheet. The light rests in place: the pointer-follow, spring and particles run only in the React component.
+- Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
+
+## Hub status
+
+**Status: approved** · Brand: Perps only · Updated 2026-12-29
+
+- Preview: [index.html](./index.html), a static copy of the live header button with the production stylesheet. The light rests in place: the pointer-follow, spring and particles run only in the React component.
+- Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
+
+## Hub status
+
+**Status: approved** · Brand: Perps only · Updated 2026-12-29
+
+- Preview: [index.html](./index.html), a static copy of the live header button with the production stylesheet. The light rests in place: the pointer-follow, spring and particles run only in the React component.
+- Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
+
+## Hub status
+
+**Status: approved** · Brand: Perps only · Updated 2026-12-29
+
+- Preview: [index.html](./index.html), a static copy of the live header button with the production stylesheet. The light rests in place: the pointer-follow, spring and particles run only in the React component.
+- Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).

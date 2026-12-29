@@ -1,0 +1,3 @@
+/* Numbers (prices, payouts, stats, table values) use Tradeify Metric, falling back to Mona Sans. See docs/fonts.md. */
+:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", MonasansVF, Arial, sans-serif; }
+.tfx-price__fee b, .tfx-price__size b, .tfx-price__row dd, .tfx-datarow__price, .tfx-datarow__chg, .tfx-datarow__value, .tfx-stat__value, .tfx-glass strong, .tfx-pagination a, .tfx-pagination span, .hub-num { font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none; }

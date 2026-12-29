@@ -27,3 +27,10 @@ Checked against tradeify.co at 1920, 1440, 1280, 1200, 1024, 1000, 800, 700 and 
 Below 480px could not be checked against live in a browser (the narrowest test window is 500px), so that range follows the same rules.
 
 Taps: the menu button, menu links, close button, sign-in, Get funded and product tabs were each checked as the top element at 1920 down to 320px. Run the [resize and tap check](../../../docs/qa-resize-and-tap.md) again after any change.
+
+## Hub status
+
+**Status: approved** · Brand: Futures only · Updated 2026-12-29
+
+- Preview: [Tradeify-Futures-Standard-Header-and-Footer.html](./Tradeify-Futures-Standard-Header-and-Footer.html). Pictures: [desktop](./shots/desktop.png), [mobile](./shots/mobile.png).
+- The approved evergreen header and footer. Separate files for the header only and footer only are in this folder.

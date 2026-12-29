@@ -1,0 +1,3 @@
+/* Preview fit: lets fixed-width design-system samples shrink on phones instead of scrolling sideways. Preview only, not part of the component. */
+html, body { max-width: 100%; overflow-x: clip; }
+img, svg, video { max-width: 100%; }

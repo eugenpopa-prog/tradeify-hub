@@ -1,0 +1,10 @@
+{
+ "brand": "perps",
+ "slug": "header",
+ "title": "Header",
+ "status": "draft",
+ "preview": "index.html",
+ "core": "header",
+ "updated": "2026-12-29",
+ "source": "Live markup of https://www.tradeifyperps.co/ `<header>`, captured 2026-12-29, with the production stylesheet (`../_shared/live.css`)."
+}

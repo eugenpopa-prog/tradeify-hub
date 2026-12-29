@@ -1,6 +1,8 @@
 # Tradeify Hub
 
-Start here to find the right project, its approved design references, and the checks to run before handoff. This is a map, not a second copy of any design system.
+Start here to find the right project, its approved design references, its components, and the checks to run before handoff.
+
+**Components:** one folder per brand: [Futures](components/futures/), [Perps](components/perps/), [FX](components/fx/). Open the [gallery](gallery/index.html) to see all of them with their status. How it works: [docs/components.md](docs/components.md).
 
 | Project | Live product | Design and code |
 | --- | --- | --- |
