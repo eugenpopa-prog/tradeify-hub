@@ -1,0 +1,64 @@
+/* Futures · Comparison 09. Scoped to .ft-comparison-09. Futures only. */
+.ft-comparison-09 { box-sizing:border-box; max-width:1440px; margin:0 auto; padding:80px 168px 80px; display:flex; flex-direction:column; align-items:center; gap:24px; background:var(--surface); color:var(--ink); }
+.ft-comparison-09 *, .ft-comparison-09 *::before, .ft-comparison-09 *::after { box-sizing:border-box; }
+.ft-comparison-09-top { display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; margin-bottom:32px; }
+.ft-comparison-09-badge { margin:0; padding:5px 9px; border:1px solid #97a19a; border-radius:16px; background:rgba(0,255,81,.02); font:600 14px/20px var(--font-display); font-stretch:112.5%; letter-spacing:.02em; text-transform:uppercase; color:var(--green); }
+.ft-comparison-09-title { margin:0; font:600 48px/56px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); }
+.ft-comparison-09-accent { color:var(--money-green); }
+.ft-comparison-09-sub { margin:0; max-width:540px; font:500 16px/24px var(--font-sans); color:#d4cfcd; }
+.ft-comparison-09-table { position:relative; width:100%; display:grid; grid-template-columns:minmax(120px,200fr) minmax(0,449fr) minmax(0,449fr); grid-template-rows:88px 40px; grid-auto-rows:minmax(52px,auto); row-gap:2px; }
+.ft-comparison-09-table:focus-visible { outline:2px solid #00ff51; outline-offset:4px; }
+.ft-comparison-09-labels, .ft-comparison-09-col { display:contents; }
+.ft-comparison-09-labels > :nth-child(1), .ft-comparison-09-col > :nth-child(1) { grid-row:1; }
+.ft-comparison-09-labels > :nth-child(2), .ft-comparison-09-col > :nth-child(2) { grid-row:2; }
+.ft-comparison-09-labels > :nth-child(3), .ft-comparison-09-col > :nth-child(3) { grid-row:3; }
+.ft-comparison-09-labels > :nth-child(4), .ft-comparison-09-col > :nth-child(4) { grid-row:4; }
+.ft-comparison-09-labels > :nth-child(5), .ft-comparison-09-col > :nth-child(5) { grid-row:5; }
+.ft-comparison-09-labels > :nth-child(6), .ft-comparison-09-col > :nth-child(6) { grid-row:6; }
+.ft-comparison-09-labels > :nth-child(7), .ft-comparison-09-col > :nth-child(7) { grid-row:7; }
+.ft-comparison-09-labels > :nth-child(8), .ft-comparison-09-col > :nth-child(8) { grid-row:8; }
+.ft-comparison-09-labels > :nth-child(9), .ft-comparison-09-col > :nth-child(9) { grid-row:9; }
+.ft-comparison-09-labels > * { grid-column:1; }
+.ft-comparison-09-col--us > * { grid-column:2; }
+.ft-comparison-09-col--them > * { grid-column:3; }
+.ft-comparison-09-hl { grid-column:2; grid-row:1 / 10; z-index:2; pointer-events:none; border:2px solid var(--money-green); border-radius:var(--radius-lg); background:linear-gradient(to bottom, rgba(3,220,93,.28), rgba(3,220,93,.06) 25%, transparent 45%); }
+.ft-comparison-09-head { margin:0; display:flex; align-items:center; justify-content:center; }
+.ft-comparison-09-logo { width:180px; height:40px; display:grid; place-items:center; border-radius:var(--radius-sm); background:var(--surface-card); border:1px solid var(--line); font:500 11px/1 var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-09-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.ft-comparison-09-spacer { display:block; background:#161618; }
+.ft-comparison-09-labels > .ft-comparison-09-spacer { border-top-left-radius:var(--radius-lg); }
+.ft-comparison-09-cell { margin:0; padding:8px 16px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:#161618; font:500 14px/20px var(--font-sans); color:var(--ink-white); }
+.ft-comparison-09-lab { align-items:flex-start; text-align:left; font-size:13px; color:var(--ink-subtle); }
+.ft-comparison-09-lab.ft-comparison-09-key { font-weight:600; color:var(--ink-white); border-bottom-left-radius:var(--radius-lg); }
+.ft-comparison-09-col--us .ft-comparison-09-key { color:var(--money-green); }
+.ft-comparison-09-col--them .ft-comparison-09-key { color:var(--red); }
+.ft-comparison-09-mlab { display:none; }
+.ft-comparison-09-col--them > :nth-child(2) { border-top-right-radius:var(--radius-lg); }
+.ft-comparison-09-col--them > :last-child { border-bottom-right-radius:var(--radius-lg); }
+.ft-comparison-09-claim { margin:40px 0 0; max-width:620px; text-align:center; font:600 28px/34px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); }
+.ft-comparison-09-fine { margin:0; max-width:660px; text-align:center; font:400 12px/18px var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-09-cta { margin-top:8px; }
+.ft-comparison-09-cta .pp-btn-face { font-size:18px; line-height:24px; padding:14px 20px 14px 24px; }
+.ft-comparison-09-cta .pp-btn-face img { width:24px; height:24px; }
+.ft-comparison-09 a:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+
+@media (max-width: 1199px) { .ft-comparison-09 { padding:72px 40px; } }
+@media (max-width: 767px) {
+  .ft-comparison-09 { padding:48px 0; gap:20px; }
+  .ft-comparison-09-top { padding:0 16px; margin-bottom:8px; }
+  .ft-comparison-09-title { font-size:32px; line-height:40px; }
+  .ft-comparison-09-sub { text-align:left; }
+  .ft-comparison-09-hl, .ft-comparison-09-labels, .ft-comparison-09-spacer { display:none; }
+  .ft-comparison-09-table { display:flex; gap:12px; align-items:stretch; overflow-x:auto; scroll-snap-type:x mandatory; padding:0 16px 4px; scroll-padding:0 16px; }
+  .ft-comparison-09-col { display:flex; flex-direction:column; flex:0 0 304px; scroll-snap-align:start; gap:2px; border-radius:var(--radius-lg); overflow:hidden; background:var(--surface); border:1px solid var(--line); }
+  .ft-comparison-09-col--us { border-color:var(--money-green); }
+  .ft-comparison-09-col > * { grid-row:auto !important; }
+  .ft-comparison-09-head { height:64px; justify-content:flex-start; padding:0 16px; background:var(--surface-card); }
+  .ft-comparison-09-col--us .ft-comparison-09-head { background:linear-gradient(to bottom, rgba(3,220,93,.3), rgba(3,220,93,.06)); }
+  .ft-comparison-09-cell { align-items:flex-start; text-align:left; padding:12px 16px; border-radius:0 !important; }
+  .ft-comparison-09-mlab { display:block; font-size:12px; line-height:16px; color:var(--ink-subtle); }
+  .ft-comparison-09-key .ft-comparison-09-mlab { font-weight:600; color:var(--ink-white); }
+  .ft-comparison-09-claim { margin-top:16px; padding:0 16px; font-size:24px; line-height:30px; }
+  .ft-comparison-09-fine { padding:0 16px; }
+}
+@media (max-width: 359px) { .ft-comparison-09-col { flex-basis:276px; } }

@@ -1,0 +1,26 @@
+/* Futures · Stats 04. Scoped under .ft-stats-04. Futures only. */
+.ft-stats-04 { box-sizing:border-box; padding:80px clamp(16px, 8.33vw, 120px); background:var(--surface,#08080a); color:var(--ink,#f0edec); font-family:var(--font-sans); }
+.ft-stats-04 *, .ft-stats-04 *::before, .ft-stats-04 *::after { box-sizing:border-box; }
+.ft-stats-04-sr { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
+.ft-stats-04-card { margin:0 auto; max-width:1200px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:32px; border-radius:20px;
+  background:#0d1520; border:1px solid rgba(148,202,255,.22); }
+.ft-stats-04-item { display:flex; align-items:center; gap:14px; min-width:0; }
+.ft-stats-04-icon { flex:none; width:48px; height:48px; display:flex; align-items:center; justify-content:center; border-radius:8px; background:#1a1f24; border:1px solid rgba(255,255,255,.07);
+  filter:drop-shadow(.5px 1.5px .75px rgba(0,0,0,.4)); }
+.ft-stats-04-icon svg { width:24px; height:24px; }
+.ft-stats-04-text { display:flex; flex-direction:column-reverse; }
+.ft-stats-04-value { margin:0; font:700 36px/1.4 var(--font-expanded); color:var(--money-green,#03dc5d); white-space:nowrap; }
+.ft-stats-04-label { font:500 14px/20px var(--font-sans); letter-spacing:.06em; color:var(--ink-nav,#d4cfcd); white-space:nowrap; }
+@media (max-width: 1199px) {
+  .ft-stats-04-card { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:32px 24px; }
+  .ft-stats-04-value { font-size:32px; }
+}
+@media (max-width: 767px) {
+  .ft-stats-04 { padding:48px 16px; }
+  .ft-stats-04-card { gap:32px 12px; padding:28px 16px; }
+  .ft-stats-04-item { flex-direction:column; gap:12px; text-align:center; }
+  .ft-stats-04-text { align-items:center; }
+  .ft-stats-04-value { font-size:28px; line-height:36px; }
+  .ft-stats-04-label { font-size:14px; letter-spacing:0; white-space:normal; }
+}
+@media (max-width: 359px) { .ft-stats-04-value { font-size:22px; line-height:30px; } }

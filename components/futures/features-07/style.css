@@ -1,0 +1,47 @@
+/* Futures · Features 07. Futures only. All classes start with ft-features-07-. */
+.ft-features-07 { background: var(--surface); padding: 100px 120px; display: flex; flex-direction: column; align-items: center; gap: 48px; box-sizing: border-box; }
+.ft-features-07 * { box-sizing: border-box; }
+.ft-features-07-title { margin: 0; max-width: 666px; text-align: center; font: 600 48px/56px var(--font-display); letter-spacing: -.01em; color: var(--ink-white); }
+.ft-features-07-accent { color: var(--money-green); }
+.ft-features-07-grid { width: 100%; max-width: 1200px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.ft-features-07-col { height: 760px; display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.ft-features-07-card { position: relative; isolation: isolate; padding: 32px; display: flex; flex-direction: column; gap: 20px; overflow: hidden;
+  background: var(--surface-card); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius-lg); }
+.ft-features-07-short { height: 300px; flex: none; }
+.ft-features-07-tall { flex: 1; min-height: 0; }
+/* CSS glows in place of the Figma artwork backgrounds */
+.ft-features-07-card::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.ft-features-07-ga::before { background: radial-gradient(55% 55% at 70% 75%, rgba(3,220,93,.45), transparent 70%), radial-gradient(60% 60% at 10% 10%, rgba(62,113,255,.35), transparent 70%); }
+.ft-features-07-gb::before { background: radial-gradient(70% 45% at 50% 100%, rgba(3,220,93,.4), transparent 70%), radial-gradient(70% 55% at 30% 20%, rgba(62,113,255,.4), transparent 70%); }
+.ft-features-07-gc::before { background: radial-gradient(70% 50% at 50% 60%, rgba(3,220,93,.45), transparent 70%), radial-gradient(70% 45% at 50% 0%, rgba(62,113,255,.45), transparent 70%); }
+.ft-features-07-gd::before { background: radial-gradient(80% 60% at 50% 0%, rgba(3,220,93,.45), transparent 70%); }
+.ft-features-07-ph { flex: 1; min-height: 0; display: grid; place-items: center; padding: 12px; text-align: center; pointer-events: none;
+  background: var(--surface-card); border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--ink-subtle); font: 500 12px/16px var(--font-sans); }
+.ft-features-07-text { display: flex; flex-direction: column; gap: 8px; }
+.ft-features-07-h { margin: 0; font: 600 20px/26px var(--font-display); letter-spacing: -.01em; color: var(--ink-white); }
+.ft-features-07-p { margin: 0; max-width: 300px; font: 500 16px/24px var(--font-sans); color: var(--ink-nav); }
+.ft-features-07-btn { display: inline-flex; padding: 4px; border-radius: var(--radius-lg); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.24); text-decoration: none; }
+.ft-features-07-btn:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.ft-features-07-btn-face { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 16px 8px 24px; border-radius: var(--radius-md);
+  background: linear-gradient(to bottom, var(--cta-face), var(--cta-face-end)); color: #000; font: 700 20px/1.4 var(--font-expanded); white-space: nowrap; }
+.ft-features-07-btn-face img { width: 30px; height: 32px; }
+
+@media (max-width: 1279px) { .ft-features-07 { padding: 80px 40px; } .ft-features-07-card { padding: 24px; } }
+@media (max-width: 1023px) {
+  .ft-features-07-title { font-size: 40px; line-height: 48px; }
+  .ft-features-07-grid { grid-template-columns: 1fr 1fr; }
+  .ft-features-07-col { height: auto; display: contents; }
+  .ft-features-07-card { min-height: 360px; height: auto; flex: none; }
+  .ft-features-07-ph { min-height: 180px; }
+}
+@media (max-width: 767px) {
+  .ft-features-07 { padding: 56px 16px; gap: 32px; }
+  .ft-features-07-title { font-size: 32px; line-height: 40px; }
+  .ft-features-07-grid { grid-template-columns: 1fr; gap: 16px; }
+  .ft-features-07-card { padding: 20px; }
+  .ft-features-07-short { min-height: 300px; }
+  .ft-features-07-tall { min-height: 420px; }
+  .ft-features-07-btn { display: flex; width: 100%; }
+  .ft-features-07-btn-face { width: 100%; font-size: 17px; padding: 8px 12px 8px 16px; }
+  .ft-features-07-btn-face img { width: 26px; height: 28px; }
+}

@@ -34,6 +34,8 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | Component library | `components/futures`, `components/perps`, `components/fx`, one folder per brand. [Gallery](../gallery/index.html), rules in [components.md](components.md) |
 | Component checks and pictures | `tools/components/check.mjs` and the **Component checks** GitHub workflow |
 | Fonts (Tradeify Metric for numbers, download links) | `docs/fonts.md` |
+| Real numbers: data file, apply script, how to refresh | `docs/numbers.md` |
+| Motion: every animation, its timing and file; motion tokens; ideas from the Terminal landing | `docs/motion.md` |
 
 ## What worked
 
@@ -56,6 +58,7 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | Checks run in Claude's workspace have no internet: fonts, CDN styles and live images don't load, so text is wider and some layouts break that are fine live. | Treat local results as a first pass. Use the GitHub workflow (internet) for the real check and pictures, and say which results came from where. |
 | A live capture copied a live bug: the Perps footer squeezes its brand column to 0 px from 768 to 1023 px. | Compare a flagged overlap with the live site at the same width before fixing. If live has it too, fix the hub copy, say so in the note and tell the brand team. |
 | A saved prototype carried licensed fonts as base64 (in CSS and in JS `FontFace` calls) and a first-paint copy of the page with old sale codes. | Before adding a saved page to the hub, search it for `font/woff`, `FontFace`, sale codes and "% off", including text the app later replaces. |
+| A space next to a number vanished ("90/10split"): in a flex row, loose text beside a `hub-num` span loses its leading or trailing space. | Wrap the text next to a number in its own `<span>` (or use a non-breaking space). Check the rendered text, not the source. |
 | The owner kept having to ask "double check". | Do the resize, tap, hover and font checks before saying it's done, and say what couldn't be checked. |
 | Said every width passed while the check had flagged a real overlap. | Read every flagged line and the end of the output. A script that stops early has not passed. |
 | An artifact had been edited and made public between two saves. | Fetch the current version and sharing state before every save. Compare, and keep changes that aren't yours. |

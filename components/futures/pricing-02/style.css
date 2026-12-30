@@ -1,0 +1,50 @@
+/* Futures · Pricing 02 (affiliate tiers). Scoped to .ft-pricing-02. Futures only. */
+.ft-pricing-02 { box-sizing:border-box; max-width:1440px; margin:0 auto; padding:120px 120px 120px; display:flex; flex-direction:column; align-items:center; gap:40px; background:var(--surface); color:var(--ink); --emerald:#34d399; --ruby:#ff6b6b; --diamond:#7cc8f0; }
+.ft-pricing-02 *, .ft-pricing-02 *::before, .ft-pricing-02 *::after { box-sizing:border-box; }
+.ft-pricing-02-head { display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; }
+.ft-pricing-02-title { margin:0; font:600 32px/40px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:#d4cfcd; }
+.ft-pricing-02-accent { color:var(--money-green); }
+.ft-pricing-02-sub { margin:0; max-width:540px; font:500 16px/24px var(--font-sans); color:var(--ink-subtle); }
+.ft-pricing-02-note { margin:4px 0 0; font:500 12px/16px var(--font-sans); color:var(--money-green); }
+.ft-pricing-02-row { width:100%; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:24px; }
+.ft-pricing-02-row:focus-visible, .ft-pricing-02 a:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+.ft-pricing-02-card { position:relative; min-height:396px; padding:24px 24px 24px; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:var(--radius-md); background:#101012; overflow:hidden; isolation:isolate; --tint:rgba(255,255,255,.35); }
+.ft-pricing-02-card--emerald { --tint:var(--emerald); }
+.ft-pricing-02-card--ruby { --tint:var(--ruby); border-color:rgba(255,107,107,.3); }
+.ft-pricing-02-card--diamond { --tint:var(--diamond); }
+.ft-pricing-02-pattern { position:absolute; right:0; bottom:0; width:70%; height:75%; z-index:-1; pointer-events:none; opacity:.35;
+  background:repeating-linear-gradient(60deg, transparent 0 13px, var(--tint) 13px 14px), repeating-linear-gradient(-60deg, transparent 0 13px, var(--tint) 13px 14px);
+  -webkit-mask-image:radial-gradient(100% 100% at 100% 100%, #000, transparent 75%); mask-image:radial-gradient(100% 100% at 100% 100%, #000, transparent 75%); }
+.ft-pricing-02-top { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.ft-pricing-02-name { margin:0; font:600 20px/28px var(--font-expanded); font-stretch:125%; color:var(--ink-white); }
+.ft-pricing-02-card--emerald .ft-pricing-02-name { color:var(--emerald); }
+.ft-pricing-02-card--ruby .ft-pricing-02-name { color:var(--ruby); }
+.ft-pricing-02-card--diamond .ft-pricing-02-name { color:var(--diamond); }
+.ft-pricing-02-range { margin:0; padding:4px 8px; border:1px solid rgba(255,255,255,.24); border-radius:var(--radius-pill); background:var(--surface-chip); font:500 13px/18px var(--font-sans); color:var(--ink-white); white-space:nowrap; }
+.ft-pricing-02-rate { margin:28px 0 0; display:flex; align-items:baseline; gap:6px; }
+.ft-pricing-02-rate > .hub-num { font-size:40px; line-height:44px; font-weight:700; color:var(--ink-white); }
+.ft-pricing-02-star { align-self:flex-start; margin-left:-6px; font:700 16px/1 var(--font-sans); color:var(--money-green); }
+.ft-pricing-02-rate-unit { font:500 16px/24px var(--font-sans); color:#d4cfcd; }
+.ft-pricing-02-list { list-style:none; margin:24px 0 24px; padding:0; display:flex; flex-direction:column; gap:12px; }
+.ft-pricing-02-list li { display:flex; gap:8px; align-items:flex-start; font:500 16px/24px var(--font-sans); color:var(--ink-white); }
+.ft-pricing-02-tick { flex:none; width:20px; height:20px; margin-top:2px; }
+.ft-pricing-02-start, .ft-pricing-02-lock { margin:auto 0 0; min-height:44px; display:flex; align-items:center; justify-content:center; padding:10px 12px; border-radius:var(--radius-sm); font:600 16px/20px var(--font-sans); text-align:center; }
+.ft-pricing-02-start { text-decoration:none; color:var(--on-cta); background:linear-gradient(to bottom, var(--cta-face), var(--cta-face-end)); box-shadow:0 0 0 3px rgba(255,255,255,.12); }
+.ft-pricing-02-lock { border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.04); color:#6b6b73; font-weight:500; }
+.ft-pricing-02-banner { display:flex; gap:12px; align-items:flex-start; max-width:640px; padding:12px 20px; border:1px solid var(--money-green); border-radius:var(--radius-md); background:linear-gradient(90deg, #12404a, #0b4a2a); }
+.ft-pricing-02-banner p { margin:0; font:500 14px/20px var(--font-sans); color:var(--ink-white); }
+.ft-pricing-02-banner-icon { flex:none; width:24px; height:24px; }
+
+@media (max-width: 1199px) { .ft-pricing-02 { padding:96px 40px; } .ft-pricing-02-row { gap:16px; } .ft-pricing-02-card { padding:20px; } .ft-pricing-02-rate > .hub-num { font-size:34px; } .ft-pricing-02-list li, .ft-pricing-02-start, .ft-pricing-02-lock { font-size:14px; } }
+ @media (max-width: 1199px) and (min-width: 992px) { .ft-pricing-02-top { flex-direction:column; align-items:flex-start; } }
+@media (max-width: 991px) { .ft-pricing-02-row { grid-template-columns:repeat(2, minmax(0,1fr)); } .ft-pricing-02-card { min-height:340px; } }
+@media (max-width: 767px) {
+  .ft-pricing-02 { padding:48px 0; gap:24px; }
+  .ft-pricing-02-head { padding:0 16px; }
+  .ft-pricing-02-title { font-size:32px; line-height:40px; max-width:300px; }
+  .ft-pricing-02-row { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding:0 16px 4px; scroll-padding:0 16px; }
+  .ft-pricing-02-card { flex:0 0 286px; min-height:340px; scroll-snap-align:start; }
+  .ft-pricing-02-top { flex-direction:row; align-items:center; }
+  .ft-pricing-02-banner { margin:0 16px; }
+}
+@media (max-width: 359px) { .ft-pricing-02-card { flex-basis:264px; } }

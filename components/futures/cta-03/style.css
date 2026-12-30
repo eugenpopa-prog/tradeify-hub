@@ -1,0 +1,29 @@
+/* Futures · CTA 03. Scoped under .ft-cta-03. Futures only. */
+.ft-cta-03 { position:relative; overflow:hidden; box-sizing:border-box; min-height:521px; padding:90px clamp(24px, 8.33vw, 120px);
+  display:flex; align-items:center; gap:16px; background:var(--surface,#08080a); color:var(--ink,#f0edec); font-family:var(--font-sans); }
+.ft-cta-03 *, .ft-cta-03 *::before, .ft-cta-03 *::after { box-sizing:border-box; }
+.ft-cta-03-copy { flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:flex-start; }
+.ft-cta-03-badge { margin:0 0 8px; padding:6px 9px; border-radius:16px; border:.5px solid rgba(255,255,255,.3);
+  background:linear-gradient(152deg, rgba(0,255,81,.05) 0%, rgba(0,255,81,.05) 29%, rgba(0,255,81,.1) 69%, rgba(0,255,81,.3) 99%);
+  font:500 14px/20px var(--font-sans); letter-spacing:.06em; text-transform:uppercase; color:#00ff51; }
+.ft-cta-03-title { margin:0 0 16px; font:600 32px/40px var(--font-sans); letter-spacing:-.01em; color:var(--ink,#f0edec); }
+.ft-cta-03-accent { display:block; color:var(--money-green,#03dc5d); }
+.ft-cta-03-text { margin:0 0 32px; max-width:568px; font:500 20px/28px var(--font-sans); color:var(--ink-white,#fff); }
+.ft-cta-03-btn { position:relative; display:inline-flex; padding:4px; border-radius:16px; text-decoration:none; min-height:44px;
+  border:1px solid transparent; background:linear-gradient(90deg, rgba(3,191,81,0), rgba(3,191,81,.32)) border-box; box-shadow:12px 0 28px -10px rgba(0,255,81,.55); }
+.ft-cta-03-btn:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+.ft-cta-03-btn-face { display:flex; align-items:center; justify-content:center; gap:6px; padding:14px 20px 14px 24px; border-radius:12px; color:var(--on-cta,#171717);
+  background:linear-gradient(90deg, #fff 60%, #ecfff1); font:600 18px/24px var(--font-display); white-space:nowrap; }
+.ft-cta-03-btn-face img { width:24px; height:24px; }
+.ft-cta-03-btn:hover .ft-cta-03-btn-face { background:#fff; }
+.ft-cta-03-media { flex:none; width:341px; height:341px; border-radius:16px; background:var(--surface-card,#111114); border:1px solid var(--line);
+  display:flex; align-items:center; justify-content:center; pointer-events:none; }
+.ft-cta-03-ph-label { font:500 12px/16px var(--font-sans); letter-spacing:.04em; text-transform:uppercase; color:var(--ink-subtle,#9a9aa3); }
+@media (max-width: 1023px) { .ft-cta-03-media { width:280px; height:280px; margin-right:0; } }
+@media (max-width: 767px) {
+  .ft-cta-03 { flex-direction:column; align-items:stretch; gap:32px; min-height:0; padding:48px 24px; }
+  .ft-cta-03-title { font-size:32px; line-height:40px; }
+  .ft-cta-03-text { font:400 16px/24px var(--font-sans); color:var(--ink-muted,#b8b1ae); margin-bottom:24px; }
+  .ft-cta-03-media { width:100%; height:auto; aspect-ratio:1 / 1; }
+}
+@media (prefers-reduced-motion: reduce) { .ft-cta-03 * { transition:none !important; animation:none !important; } }

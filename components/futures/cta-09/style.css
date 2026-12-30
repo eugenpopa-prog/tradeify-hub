@@ -1,0 +1,43 @@
+/* Futures · CTA 09. Scoped under .ft-cta-09. Futures only. */
+.ft-cta-09 { position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box; min-height:715px; padding:144px clamp(24px, 10vw, 144px);
+  display:flex; align-items:center; justify-content:center; background:var(--surface,#08080a); color:var(--ink,#f0edec); font-family:var(--font-sans); }
+.ft-cta-09 *, .ft-cta-09 *::before, .ft-cta-09 *::after { box-sizing:border-box; }
+/* Background: navy grid with a soft blue glow (CSS stand-in for the vector background) */
+.ft-cta-09-bg { position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(4px 4px at 0 0, rgba(148,202,255,.35) 50%, transparent 51%) 0 0 / 115px 115px,
+    linear-gradient(rgba(148,202,255,.14) 1px, transparent 1px) 0 0 / 115px 115px,
+    linear-gradient(90deg, rgba(148,202,255,.14) 1px, transparent 1px) 0 0 / 115px 115px,
+    radial-gradient(70% 70% at 50% 45%, #163a78 0%, #0c1f45 45%, #020403 100%); }
+.ft-cta-09-card { position:relative; overflow:hidden; width:100%; max-width:1152px; display:flex; flex-direction:column; align-items:center; gap:24px;
+  padding:80px 64px; border-radius:24px; background:var(--surface-card,#111114); border:1px solid rgba(0,255,81,.55); text-align:center; gap:12px; }
+.ft-cta-09-grid { position:absolute; inset:0; pointer-events:none; opacity:.5;
+  background-image:linear-gradient(rgba(148,202,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(148,202,255,.12) 1px, transparent 1px);
+  background-size:60px 60px; background-position:-20px 0;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 15%, #000 70%); mask-image:linear-gradient(to bottom, transparent 15%, #000 70%); }
+.ft-cta-09-glow { position:absolute; inset:0; pointer-events:none;
+  background:
+    radial-gradient(60% 45% at 50% 108%, rgba(0,255,81,.85) 0%, rgba(3,220,93,.25) 55%, transparent 80%),
+    radial-gradient(45% 50% at 50% 70%, rgba(62,113,255,.35) 0%, transparent 75%); }
+.ft-cta-09-title { position:relative; margin:0; max-width:1118px; font:600 48px/56px var(--font-display); letter-spacing:-.01em; color:var(--ink-white,#fff);
+  background:radial-gradient(60% 120% at 50% 50%, #fff 0%, rgba(240,237,236,.82) 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+.ft-cta-09-title-2 { display:block; }
+.ft-cta-09-text { position:relative; margin:0 0 12px; max-width:642px; font:500 16px/24px var(--font-sans); color:#c5cec8; }
+/* Sale CTA button: white face, green ring and glow (Futures) */
+.ft-cta-09-btn { position:relative; display:inline-flex; padding:4px; border-radius:16px; text-decoration:none; min-height:44px;
+  border:1px solid transparent; background:linear-gradient(90deg, rgba(3,191,81,0), rgba(3,191,81,.32)) border-box; box-shadow:12px 0 28px -10px rgba(0,255,81,.55); }
+.ft-cta-09-btn:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+.ft-cta-09-btn-face { display:flex; align-items:center; gap:6px; padding:14px 20px 14px 24px; border-radius:12px; color:var(--on-cta,#171717);
+  background:linear-gradient(90deg, #fff 60%, #ecfff1); font:600 18px/24px var(--font-display); white-space:nowrap; }
+.ft-cta-09-btn-face img { width:24px; height:24px; }
+.ft-cta-09-btn:hover .ft-cta-09-btn-face { background:#fff; }
+@media (max-width: 1023px) { .ft-cta-09-title { font-size:40px; line-height:48px; } }
+@media (max-width: 767px) {
+  .ft-cta-09 { min-height:460px; padding:48px 16px; }
+  .ft-cta-09-card { padding:40px 16px; gap:16px; border-color:rgba(0,255,81,.55); }
+  .ft-cta-09-title { font-size:32px; line-height:40px; }
+  .ft-cta-09-btn { width:100%; max-width:276px; }
+  .ft-cta-09-btn-face { width:100%; justify-content:center; padding:14px 16px; }
+  .ft-cta-09-glow { background:radial-gradient(90% 30% at 50% 105%, rgba(0,255,81,.7) 0%, transparent 80%), radial-gradient(80% 35% at 50% 85%, rgba(62,113,255,.35) 0%, transparent 75%); }
+}
+@media (prefers-reduced-motion: reduce) { .ft-cta-09 * { transition:none !important; animation:none !important; } }

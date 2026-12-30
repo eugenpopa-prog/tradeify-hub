@@ -1,0 +1,55 @@
+/* Futures · Comparison 08. Scoped to .ft-comparison-08. Futures only. */
+.ft-comparison-08 { position:relative; box-sizing:border-box; max-width:1440px; margin:0 auto; padding:80px 120px 80px; display:flex; flex-direction:column; align-items:center; gap:48px; background:var(--surface); color:var(--ink); isolation:isolate; overflow:hidden; }
+.ft-comparison-08 *, .ft-comparison-08 *::before, .ft-comparison-08 *::after { box-sizing:border-box; }
+.ft-comparison-08-bg { position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(70% 30% at 15% 100%, rgba(3,220,93,.75), transparent 80%), radial-gradient(60% 30% at 85% 100%, rgba(120,200,190,.55), transparent 80%), linear-gradient(to bottom, var(--surface) 15%, #0d2433 50%, #0b3a2c 85%); }
+.ft-comparison-08-top { display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; }
+.ft-comparison-08-badge { margin:0; padding:5px 9px; border:1px solid #97a19a; border-radius:16px; background:rgba(0,255,81,.02); font:600 14px/20px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; text-transform:uppercase; color:var(--green); }
+.ft-comparison-08-title { margin:0; font:600 48px/56px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); }
+.ft-comparison-08-sub { margin:0; font:500 16px/24px var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-08-panel { width:100%; padding:48px 48px 56px; border:1px solid var(--line); border-radius:24px; background:linear-gradient(to bottom, #1b2a3e, #111114 28%, #0d0d10); display:flex; flex-direction:column; align-items:center; gap:32px; box-shadow:0 30px 80px rgba(0,0,0,.5); }
+.ft-comparison-08-table { position:relative; width:100%; display:grid; grid-template-columns:minmax(120px,200fr) minmax(0,449fr) minmax(0,449fr); grid-template-rows:88px; grid-auto-rows:minmax(52px,auto); row-gap:2px; }
+.ft-comparison-08-table:focus-visible { outline:2px solid #00ff51; outline-offset:4px; }
+.ft-comparison-08-labels, .ft-comparison-08-col { display:contents; }
+.ft-comparison-08-labels > :nth-child(1), .ft-comparison-08-col > :nth-child(1) { grid-row:1; }
+.ft-comparison-08-labels > :nth-child(2), .ft-comparison-08-col > :nth-child(2) { grid-row:2; }
+.ft-comparison-08-labels > :nth-child(3), .ft-comparison-08-col > :nth-child(3) { grid-row:3; }
+.ft-comparison-08-labels > :nth-child(4), .ft-comparison-08-col > :nth-child(4) { grid-row:4; }
+.ft-comparison-08-labels > :nth-child(5), .ft-comparison-08-col > :nth-child(5) { grid-row:5; }
+.ft-comparison-08-labels > :nth-child(6), .ft-comparison-08-col > :nth-child(6) { grid-row:6; }
+.ft-comparison-08-labels > :nth-child(7), .ft-comparison-08-col > :nth-child(7) { grid-row:7; }
+.ft-comparison-08-labels > :nth-child(8), .ft-comparison-08-col > :nth-child(8) { grid-row:8; }
+.ft-comparison-08-labels > :nth-child(9), .ft-comparison-08-col > :nth-child(9) { grid-row:9; }
+.ft-comparison-08-labels > :nth-child(10), .ft-comparison-08-col > :nth-child(10) { grid-row:10; }
+.ft-comparison-08-labels > * { grid-column:1; }
+.ft-comparison-08-col--us > * { grid-column:2; }
+.ft-comparison-08-col--them > * { grid-column:3; }
+.ft-comparison-08-hl { grid-column:2; grid-row:1 / 11; z-index:2; pointer-events:none; border:2px solid var(--money-green); border-radius:var(--radius-lg); background:linear-gradient(to bottom, rgba(3,220,93,.28), rgba(3,220,93,.06) 22%, transparent 40%); }
+.ft-comparison-08-head { margin:0; display:flex; align-items:center; justify-content:center; }
+.ft-comparison-08-logo { width:140px; height:36px; display:grid; place-items:center; border-radius:var(--radius-sm); background:var(--surface-card); border:1px solid var(--line); font:500 11px/1 var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-08-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.ft-comparison-08-cell { margin:0; padding:8px 16px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:#19191c; font:500 14px/20px var(--font-sans); color:var(--ink-white); }
+.ft-comparison-08-lab { align-items:flex-start; text-align:left; font-size:13px; color:var(--ink-subtle); }
+.ft-comparison-08-mlab { display:none; }
+.ft-comparison-08-col--them > :nth-child(2) { border-top-right-radius:var(--radius-lg); }
+.ft-comparison-08-col--them > :last-child { border-bottom-right-radius:var(--radius-lg); }
+.ft-comparison-08-note { margin:0; max-width:420px; text-align:center; font:500 16px/24px var(--font-sans); color:var(--ink-subtle); }
+
+@media (max-width: 1199px) { .ft-comparison-08 { padding:72px 40px; } .ft-comparison-08-panel { padding:32px 24px 40px; } }
+@media (max-width: 767px) {
+  .ft-comparison-08 { padding:48px 0 40px; gap:24px; }
+  .ft-comparison-08-top { padding:0 16px; }
+  .ft-comparison-08-title { font-size:32px; line-height:40px; }
+  .ft-comparison-08-sub { font-size:14px; line-height:20px; }
+  .ft-comparison-08-panel { padding:0; border:0; border-radius:0; background:none; box-shadow:none; gap:24px; }
+  .ft-comparison-08-hl, .ft-comparison-08-labels { display:none; }
+  .ft-comparison-08-table { display:flex; gap:12px; align-items:stretch; overflow-x:auto; scroll-snap-type:x mandatory; padding:0 16px 4px; scroll-padding:0 16px; }
+  .ft-comparison-08-col { display:flex; flex-direction:column; flex:0 0 304px; scroll-snap-align:start; gap:2px; border-radius:var(--radius-lg); overflow:hidden; background:var(--surface); border:1px solid var(--line); }
+  .ft-comparison-08-col--us { border-color:var(--money-green); }
+  .ft-comparison-08-col > * { grid-row:auto !important; }
+  .ft-comparison-08-head { height:72px; justify-content:flex-start; padding:0 20px; background:var(--surface-card); }
+  .ft-comparison-08-col--us .ft-comparison-08-head { background:linear-gradient(to bottom, rgba(3,220,93,.3), rgba(3,220,93,.06)); }
+  .ft-comparison-08-cell { align-items:flex-start; text-align:left; padding:12px 20px; border-radius:0 !important; }
+  .ft-comparison-08-mlab { display:block; font-size:13px; line-height:18px; color:var(--ink-subtle); }
+  .ft-comparison-08-note { padding:0 16px; font-size:14px; line-height:20px; color:var(--ink); }
+}
+@media (max-width: 359px) { .ft-comparison-08-col { flex-basis:276px; } }

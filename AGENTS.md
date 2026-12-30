@@ -14,3 +14,11 @@
   - Headlines and fixed figures in a heading ("$400 million") stay in Mona Sans. So do body text, labels and buttons. Never use Metric for text people type (names, chat, search).
   - No font files in the repo. Each brand's `components/<brand>/_shared/numbers.css` holds the rule; mark new numbers with `hub-num`. A standalone page with its own styles gets a `<style id="tradeify-metric">` in its head (see Futures Pricing v2). Run the resize and tap check after: font changes can shift widths. Details: docs/fonts.md.
 - Before marking UI done, run the resize and tap check in docs/qa-resize-and-tap.md at every listed width. Decorative layers must never take taps (`pointer-events: none`).
+
+## Motion
+
+Every animation is listed in [docs/motion.md](docs/motion.md) with its timing and file. When you add or change motion: use the brand's motion tokens, add a reduced-motion rule in the same change, add or update its row in docs/motion.md, and add no motion libraries.
+
+## Real numbers
+
+Components take real figures from `data/<brand>-numbers.json` through `data-num`. Refresh the file and run `tools/numbers/apply.mjs` before building an artifact. See [docs/numbers.md](docs/numbers.md).

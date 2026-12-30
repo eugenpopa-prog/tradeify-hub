@@ -1,0 +1,45 @@
+/* Futures · Testimonials 03. Scoped to .ft-testimonials-03. Futures only. */
+.ft-testimonials-03 { background: var(--surface); color: var(--ink); display: flex; flex-direction: column; gap: 32px; padding: 80px 0 71px 120px; box-sizing: border-box; overflow: hidden; }
+.ft-testimonials-03 *, .ft-testimonials-03 *::before, .ft-testimonials-03 *::after { box-sizing: border-box; }
+.ft-testimonials-03 p { margin: 0; }
+.ft-testimonials-03-head { display: flex; flex-direction: column; gap: var(--space-4); padding-right: 120px; }
+.ft-testimonials-03-proof { display: flex; align-items: center; gap: 13px; }
+.ft-testimonials-03-row { display: flex; align-items: center; gap: var(--space-2); }
+.ft-testimonials-03-title { flex: 1 1 auto; margin: 0; font: 600 32px/40px var(--font-sans); letter-spacing: -0.01em; font-feature-settings: "ss03" 1, "ss05" 1;
+  background: linear-gradient(173deg, #f0edec 42%, rgba(240, 237, 236, 0.82) 61%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ft-testimonials-03-green { color: var(--money-green); -webkit-text-fill-color: var(--money-green); }
+.ft-testimonials-03-navs { display: flex; gap: var(--space-2); flex: none; }
+.ft-testimonials-03-nav { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border-radius: var(--radius-sm); border: 1px solid rgba(255, 255, 255, 0.07); background: #1a1f24; color: var(--ink-white); filter: drop-shadow(0.5px 1.5px 0.75px rgba(0, 0, 0, 0.4)); cursor: pointer; }
+.ft-testimonials-03-nav:hover { border-color: rgba(255, 255, 255, 0.2); }
+.ft-testimonials-03 button:focus-visible { outline: 2px solid #00ff51; outline-offset: 2px; }
+
+/* Placeholder boxes: real images and logos go here later */
+.ft-testimonials-03-ph { display: flex; align-items: center; justify-content: center; flex: none; background: var(--surface-card); border: 1px solid var(--line); border-radius: 4px; color: var(--ink-subtle); font: 500 11px/14px var(--font-sans); text-align: center; pointer-events: none; }
+.ft-testimonials-03-rstars { width: 107px; height: 20px; font-size: 10px; }
+.ft-testimonials-03-logo { width: 72px; height: 18px; font-size: 9px; }
+
+.ft-testimonials-03-list { list-style: none; margin: 0; padding: 0 120px 0 0; display: flex; gap: 32px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.ft-testimonials-03-list::-webkit-scrollbar { display: none; }
+.ft-testimonials-03-card { position: relative; flex: 0 0 260px; height: 360px; border-radius: var(--radius-lg); border: 1px solid rgba(255, 255, 255, 0.07); overflow: hidden; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: flex-end; }
+.ft-testimonials-03-photo { position: absolute; inset: 0; border-radius: var(--radius-lg); border: 0; align-items: flex-start; padding-top: 24px; font-size: 12px; }
+.ft-testimonials-03-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; display: grid; place-items: center; padding: 8px; border-radius: 175px; background: rgba(255, 255, 255, 0.21); border: 1px solid rgba(255, 255, 255, 0.21); box-shadow: 0 0 12px rgba(0, 0, 0, 0.64); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); cursor: pointer; }
+.ft-testimonials-03-play:hover { background: rgba(255, 255, 255, 0.3); }
+.ft-testimonials-03-info { position: relative; z-index: 1; display: flex; flex-direction: column; gap: var(--space-3); padding: 40px var(--space-4) 20px; background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.72) 50%); pointer-events: none; }
+.ft-testimonials-03-stars { width: 95px; height: 17px; font-size: 10px; background: rgba(17, 17, 20, 0.9); }
+.ft-testimonials-03-name { font: 500 20px/20px var(--font-expanded); letter-spacing: -0.01em; color: var(--ink-white); margin-top: -6px !important; }
+.ft-testimonials-03-tag { display: flex; align-items: center; gap: 6px; font: 400 16px/20px var(--font-sans); color: var(--ink-nav); margin-top: -6px !important; }
+
+@media (max-width: 1100px) {
+  .ft-testimonials-03 { padding-left: 40px; }
+  .ft-testimonials-03-head { padding-right: 40px; }
+  .ft-testimonials-03-list { padding-right: 40px; }
+}
+@media (max-width: 767px) {
+  .ft-testimonials-03 { padding: 48px 0; gap: 32px; }
+  .ft-testimonials-03-head { padding: 0 var(--space-4); align-items: center; text-align: center; }
+  .ft-testimonials-03-title { font-family: var(--font-display); }
+  .ft-testimonials-03-navs { display: none; }
+  .ft-testimonials-03-list { padding: 0 var(--space-4); gap: var(--space-4); scroll-padding: 0 var(--space-4); }
+  .ft-testimonials-03-card { flex-basis: min(300px, calc(100vw - 48px)); }
+  .ft-testimonials-03-play { padding: 8px; }
+}

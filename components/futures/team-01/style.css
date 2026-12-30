@@ -1,0 +1,77 @@
+/* Futures · Team 01. Scoped to .ft-team-01. Futures only.
+   Support block (dotted map with location tags, greetings, heading, stats, Get help) and a team carousel
+   in the style of the tradeify.co "Verified payouts" slider (264 × 309 cards, 24 px radius, 32 px gap). */
+.ft-team-01 { box-sizing:border-box; max-width:1440px; margin:0 auto; padding:96px 0 80px; background:#08080a; color:#fff; overflow:hidden; }
+.ft-team-01 *, .ft-team-01 *::before, .ft-team-01 *::after { box-sizing:border-box; }
+
+.ft-team-01-top { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:56px; padding:0 64px 0 40px; }
+
+/* Map */
+.ft-team-01-map { position:relative; width:100%; max-width:640px; aspect-ratio:672 / 564; justify-self:center;
+  -webkit-mask:radial-gradient(75% 70% at 50% 50%, #000 55%, transparent 100%); mask:radial-gradient(75% 70% at 50% 50%, #000 55%, transparent 100%); }
+.ft-team-01-dots { position:absolute; inset:0; width:100%; height:100%; display:block; pointer-events:none; }
+.ft-team-01-pin { position:absolute; left:var(--x); top:var(--y); display:flex; align-items:center; gap:10px; transform:translate(-7px, -50%); pointer-events:none; }
+.ft-team-01-pin--l { flex-direction:row-reverse; transform:translate(calc(-100% + 7px), -50%); }
+.ft-team-01-dot { flex:none; width:14px; height:14px; border-radius:50%; background:#7dff9f; box-shadow:0 0 0 4px rgba(0,255,81,.25), 0 0 22px 6px rgba(0,255,81,.55); }
+.ft-team-01-tag { display:inline-flex; align-items:center; gap:8px; padding:5px 12px 5px 6px; border-radius:999px; background:rgba(10,20,14,.92); border:1px solid rgba(255,255,255,.12); font:500 15px/20px var(--font-sans); white-space:nowrap; }
+
+/* Text */
+.ft-team-01-text { display:flex; flex-direction:column; align-items:flex-start; }
+.ft-team-01-hellos { list-style:none; margin:0 0 28px; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.ft-team-01-hellos li { display:inline-flex; align-items:center; gap:8px; padding:5px 12px 5px 6px; border-radius:999px; background:#121214; border:1px solid rgba(255,255,255,.12); font:500 16px/22px var(--font-sans); color:#fff; }
+.ft-team-01-flag { flex:none; width:20px; height:20px; display:block; }
+.ft-team-01-tag .ft-team-01-flag { width:18px; height:18px; }
+.ft-team-01-title { margin:0; font:600 clamp(30px, 2.9vw, 42px)/1.2 var(--font-display); letter-spacing:-.01em;
+  background:linear-gradient(101.64deg, #f0edec 43%, rgba(240,237,236,.78) 70%); -webkit-background-clip:text; background-clip:text; color:transparent; text-wrap:balance; }
+.ft-team-01-accent { color:#00ff51; -webkit-text-fill-color:#00ff51; }
+.ft-team-01-lead { margin:20px 0 0; font:400 20px/28px var(--font-sans); color:#d4cfcd; }
+.ft-team-01-stats { margin:40px 0 0; display:flex; gap:48px; }
+.ft-team-01-stat { display:flex; flex-direction:column-reverse; gap:8px; }
+.ft-team-01-stat dt { font:400 18px/24px var(--font-sans); color:#a9a4a1; }
+.ft-team-01-stat dd { margin:0; font-size:32px; line-height:36px; font-weight:500; color:#fff; }
+.ft-team-01-help { margin-top:40px; }
+
+/* Carousel */
+.ft-team-01-carousel { margin-top:72px; }
+.ft-team-01-nav { display:flex; justify-content:flex-end; gap:8px; padding:0 64px 20px; }
+.ft-team-01-arrow { display:grid; place-items:center; width:40px; height:40px; padding:0; border-radius:8px; background:#1a1f24; border:1px solid rgba(255,255,255,.07); color:#fff; cursor:pointer; transition:background-color var(--tf-dur-menu) ease; }
+.ft-team-01-arrow:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+@media (hover:hover) { .ft-team-01-arrow:hover { background:#219653; } }
+.ft-team-01-track { list-style:none; margin:0; padding:0 64px; display:flex; gap:32px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:64px; scrollbar-width:none; }
+.ft-team-01-track::-webkit-scrollbar { display:none; }
+.ft-team-01-card { position:relative; flex:none; width:264px; height:309px; border-radius:24px; overflow:hidden; scroll-snap-align:start; background:#141416; }
+/* Photo slot: filled with a team photo when an artifact is built (data-photo key). The grey box shows until then. */
+.ft-team-01-photo { position:absolute; inset:0; display:grid; place-items:center; background:linear-gradient(160deg, #1b1d20, #0f1012); font:500 12px/1 var(--font-sans); color:rgba(255,255,255,.35); }
+.ft-team-01-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ft-team-01-meta { position:absolute; left:0; right:0; bottom:0; padding:40px 16px 20px; background:linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.72)); }
+.ft-team-01-name { margin:0; font:600 20px/30px var(--font-sans); color:#fff; }
+.ft-team-01-role { margin:2px 0 0; font:400 14px/19.6px var(--font-sans); color:#10d48e; }
+
+@media (max-width: 1100px) {
+  .ft-team-01-top { grid-template-columns:minmax(0,1fr); gap:40px; padding:0 32px; }
+  .ft-team-01-map { max-width:560px; }
+  .ft-team-01-text { align-items:center; text-align:center; }
+  .ft-team-01-hellos { justify-content:center; }
+  .ft-team-01-stats { justify-content:center; }
+  .ft-team-01-nav { padding:0 32px 16px; }
+  .ft-team-01-track { padding:0 32px; scroll-padding-inline:32px; }
+}
+@media (max-width: 600px) {
+  .ft-team-01 { padding:56px 0 56px; }
+  .ft-team-01-top { padding:0 16px; gap:24px; }
+  .ft-team-01-tag { font-size:12px; line-height:16px; padding:3px 8px 3px 4px; gap:5px; }
+  .ft-team-01-tag .ft-team-01-flag { width:14px; height:14px; }
+  .ft-team-01-dot { width:10px; height:10px; }
+  .ft-team-01-hellos li { font-size:14px; padding:4px 10px 4px 5px; }
+  .ft-team-01-hellos .ft-team-01-flag { width:16px; height:16px; }
+  .ft-team-01-lead { font-size:16px; line-height:24px; margin-top:14px; }
+  .ft-team-01-stats { gap:32px; margin-top:28px; }
+  .ft-team-01-stat dt { font-size:14px; line-height:20px; }
+  .ft-team-01-stat dd { font-size:26px; line-height:30px; }
+  .ft-team-01-help { margin-top:28px; align-self:stretch; justify-content:center; }
+  .ft-team-01-carousel { margin-top:48px; }
+  .ft-team-01-nav { display:none; }
+  .ft-team-01-track { padding:0 16px; gap:16px; scroll-padding-inline:16px; }
+  .ft-team-01-card { width:240px; height:280px; }
+}
+@media (prefers-reduced-motion: reduce) { .ft-team-01 * { transition:none !important; animation:none !important; } .ft-team-01-track { scroll-behavior:auto; } }

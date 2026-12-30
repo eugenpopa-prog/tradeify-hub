@@ -50,4 +50,12 @@
   --font-expanded: Monasansexpanded, "Mona Sans", Arial, sans-serif;
   --font-metric: "Tradeify Metric", "Tradeify Metric VF", Monasansexpanded, MonasansVF, "Mona Sans", Arial, sans-serif;
   --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", MonasansVF, Arial, sans-serif;
+
+  /* Motion. See docs/motion.md. Change a value here to change it everywhere it is used. */
+  --tf-dur-fast: .15s;   /* presses */
+  --tf-dur-menu: .2s;    /* menus, chevrons */
+  --tf-dur: .3s;         /* glow button parts */
+  --tf-ease-out: cubic-bezier(.2,.8,.2,1);
+  --tf-ease-snap: cubic-bezier(.22,1,.36,1);
+  --tf-press: var(--tf-dur-fast);
 }

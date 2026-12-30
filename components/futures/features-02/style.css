@@ -1,0 +1,28 @@
+/* Futures · Features 02. Futures only. All classes start with ft-features-02-. */
+.ft-features-02 { background: var(--surface); padding: 70px 120px; display: flex; flex-direction: column; align-items: center; gap: 60px; box-sizing: border-box; }
+.ft-features-02 * { box-sizing: border-box; }
+.ft-features-02-head { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+.ft-features-02-title { margin: 0; max-width: 840px; font: 700 32px/1.4 var(--font-expanded); color: var(--ink);
+  background: linear-gradient(152deg, var(--ink) 43%, rgba(240,237,236,.82) 59%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.ft-features-02-accent { color: var(--money-green); -webkit-text-fill-color: var(--money-green); }
+.ft-features-02-lead { margin: 0; max-width: 538px; font: 500 16px/24px var(--font-sans); color: var(--ink-white); }
+.ft-features-02-list { list-style: none; margin: 0; padding: 0; width: 100%; max-width: 1200px; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 130px; row-gap: 60px; }
+.ft-features-02-item { display: grid; grid-template-columns: 1fr; gap: 0; align-content: start; }
+.ft-features-02-icon { width: 48px; height: 48px; display: grid; place-items: center; margin-bottom: 20px; border-radius: var(--radius-sm);
+  background: #1a1f24; border: 1px solid rgba(255,255,255,.07); box-shadow: .5px 1.5px 1.5px rgba(0,0,0,.4); }
+.ft-features-02-h { margin: 0 0 8px; font: 600 20px/1.3 var(--font-expanded); letter-spacing: -.01em; color: var(--ink-white); }
+.ft-features-02-p { margin: 0; font: 500 16px/1.4 var(--font-sans); color: rgba(255,255,255,.64); }
+
+@media (max-width: 1279px) { .ft-features-02 { padding: 70px 40px; } .ft-features-02-list { column-gap: 60px; } }
+@media (max-width: 1023px) { .ft-features-02-list { grid-template-columns: repeat(2, 1fr); column-gap: 40px; } }
+@media (max-width: 767px) {
+  .ft-features-02 { padding: 48px 16px; gap: 32px; }
+  .ft-features-02-title { font-size: 28px; line-height: 1.3; }
+  .ft-features-02-lead { font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+  .ft-features-02-list { grid-template-columns: 1fr; row-gap: 32px; }
+  .ft-features-02-item { grid-template-columns: 40px 1fr; column-gap: 20px; }
+  .ft-features-02-icon { width: 40px; height: 40px; margin: 0; grid-row: span 2; }
+  .ft-features-02-icon svg { width: 20px; height: 20px; }
+  .ft-features-02-h { font-size: 18px; line-height: 24px; align-self: center; }
+  .ft-features-02-p { grid-column: 2; font-size: 14px; line-height: 20px; }
+}

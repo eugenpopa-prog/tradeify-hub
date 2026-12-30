@@ -1,0 +1,50 @@
+/* Futures · CTA 04. Scoped under .ft-cta-04. Futures only. */
+.ft-cta-04 { position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box; min-height:831px; padding:80px clamp(24px, 8.33vw, 120px);
+  display:flex; flex-direction:column; align-items:center; gap:32px; background:var(--surface,#08080a); color:var(--ink,#f0edec); font-family:var(--font-sans); text-align:center; }
+.ft-cta-04 *, .ft-cta-04 *::before, .ft-cta-04 *::after { box-sizing:border-box; }
+/* Lit arc behind the cards: CSS stand-in for the vector swoosh */
+.ft-cta-04-arc { position:absolute; z-index:-1; left:-30%; right:-30%; top:250px; height:1800px; border-radius:50%; background:var(--surface,#08080a); pointer-events:none;
+  box-shadow:-200px -60px 60px -30px rgba(0,255,81,.8), 200px -60px 70px -30px rgba(60,80,210,.7), -60px -18px 30px -12px rgba(200,255,215,.5); }
+.ft-cta-04-head { display:flex; flex-direction:column; align-items:center; gap:8px; max-width:638px; }
+.ft-cta-04-badge { margin:0; padding:6px 9px; border-radius:16px; border:.5px solid rgba(255,255,255,.3);
+  background:linear-gradient(161deg, rgba(0,255,81,.05) 0%, rgba(0,255,81,.05) 29%, rgba(0,255,81,.1) 69%, rgba(0,255,81,.3) 99%);
+  font:500 14px/20px var(--font-sans); letter-spacing:.06em; text-transform:uppercase; color:var(--money-green,#03dc5d); }
+.ft-cta-04-title { margin:0; font:600 32px/40px var(--font-sans); letter-spacing:-.01em; color:var(--ink,#f0edec); }
+.ft-cta-04-accent { color:var(--money-green,#03dc5d); }
+.ft-cta-04-text { margin:8px 0 0; max-width:474px; font:500 20px/28px var(--font-sans); color:var(--ink-white,#fff); }
+.ft-cta-04-visual { position:relative; width:100%; max-width:1200px; height:399px; pointer-events:none; }
+.ft-cta-04-card { position:absolute; display:flex; align-items:flex-end; justify-content:center; padding:16px; border-radius:16px; background:var(--surface-card,#111114); border:1px solid var(--line); }
+.ft-cta-04-card--c { left:50%; top:0; width:368px; height:359px; transform:translateX(-50%); border-color:#17321d; z-index:1; }
+.ft-cta-04-card--l, .ft-cta-04-card--r { top:90px; width:300px; height:273px; filter:blur(2px); border-color:rgba(148,202,255,.6); }
+.ft-cta-04-card--l { left:calc(50% - 456px); transform:rotate(-15deg); }
+.ft-cta-04-card--r { left:calc(50% + 156px); transform:rotate(15deg); }
+.ft-cta-04-ph-label { font:500 12px/16px var(--font-sans); letter-spacing:.04em; text-transform:uppercase; color:var(--ink-subtle,#9a9aa3); }
+.ft-cta-04-play { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; padding:8px; border-radius:175px;
+  background:rgba(255,255,255,.21); border:1px solid rgba(255,255,255,.21); box-shadow:0 0 12px rgba(0,0,0,.64); }
+.ft-cta-04-play svg { width:40px; height:40px; }
+.ft-cta-04-btn { position:relative; display:inline-flex; padding:4px; border-radius:16px; text-decoration:none; min-height:44px;
+  border:1px solid transparent; background:linear-gradient(90deg, rgba(3,191,81,0), rgba(3,191,81,.32)) border-box; box-shadow:12px 0 28px -10px rgba(0,255,81,.55); }
+.ft-cta-04-btn:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+.ft-cta-04-btn-face { display:flex; align-items:center; justify-content:center; gap:6px; padding:14px 20px 14px 24px; border-radius:12px; color:var(--on-cta,#171717);
+  background:linear-gradient(90deg, #fff 60%, #ecfff1); font:600 18px/24px var(--font-display); white-space:nowrap; }
+.ft-cta-04-btn-face img { width:24px; height:24px; }
+.ft-cta-04-btn:hover .ft-cta-04-btn-face { background:#fff; }
+@media (max-width: 1023px) {
+  .ft-cta-04-card--l { left:calc(50% - 390px); }
+  .ft-cta-04-card--r { left:calc(50% + 90px); }
+}
+@media (max-width: 767px) {
+  .ft-cta-04 { min-height:800px; padding:48px 0; gap:24px; }
+  .ft-cta-04-head { padding:0 16px; }
+  .ft-cta-04-title { font-size:32px; line-height:40px; }
+  .ft-cta-04-accent { display:block; }
+  .ft-cta-04-text { font:400 16px/24px var(--font-sans); color:var(--ink-muted,#b8b1ae); }
+  .ft-cta-04-arc { top:260px; left:-60%; right:-60%; box-shadow:-120px -30px 50px -15px rgba(0,255,81,.8), 120px -30px 60px -15px rgba(70,90,220,.75); }
+  .ft-cta-04-visual { height:370px; }
+  .ft-cta-04-card--c { width:294px; height:370px; }
+  .ft-cta-04-card--l, .ft-cta-04-card--r { top:0; width:294px; height:370px; filter:none; transform:none; border-color:var(--line); }
+  .ft-cta-04-card--l { left:calc(50% - 147px - 306px); }
+  .ft-cta-04-card--r { left:calc(50% + 147px + 12px); }
+  .ft-cta-04-btn { margin:0 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .ft-cta-04 * { transition:none !important; animation:none !important; } }

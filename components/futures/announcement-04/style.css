@@ -1,0 +1,20 @@
+/* Futures · Announcement 04. Futures only. Scoped to .ft-announcement-04. */
+.ft-announcement-04{position:relative;overflow:hidden;color:#fff;font-family:var(--font-sans)}
+.ft-announcement-04 *,.ft-announcement-04 *::before,.ft-announcement-04 *::after{box-sizing:border-box}
+.ft-announcement-04 .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ft-announcement-04 a:focus-visible{outline:2px solid #00ff51;outline-offset:-2px}
+@media (prefers-reduced-motion:reduce){.ft-announcement-04 *{transition:none!important;animation:none!important}}
+.ft-announcement-04{background:linear-gradient(90deg,#000 0%,rgba(12,188,127,.1) 100%),#000;box-shadow:inset 0 -1px 0 1px rgba(0,0,0,.2)}
+.ft-announcement-04-msg{margin:0 auto;max-width:1226px;min-height:57px;padding:0 24px;display:flex;align-items:center;justify-content:center;gap:16px;font:500 16px/19.2px var(--font-sans);text-transform:uppercase;white-space:nowrap}
+.ft-announcement-04-link{display:inline-flex;align-items:center;min-height:44px;font:600 16px/24px var(--font-display);letter-spacing:-.01em;color:#fff;text-decoration:none}
+.ft-announcement-04-link:hover{text-decoration:underline;text-underline-offset:4px}
+.ft-announcement-04-short{display:none}
+.ft-announcement-04-time{text-transform:none}
+.ft-announcement-04-bolt{flex:none}
+@media (max-width:767px){
+  .ft-announcement-04-msg{min-height:57px;padding:4px 12px;gap:0 8px;flex-wrap:wrap;white-space:normal;font-size:14px}
+  .ft-announcement-04-msg>*{white-space:nowrap}
+  .ft-announcement-04-link{font-size:14px}
+  .ft-announcement-04-long{display:none}
+  .ft-announcement-04-short{display:inline}
+}

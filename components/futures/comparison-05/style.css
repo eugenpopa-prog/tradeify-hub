@@ -1,0 +1,41 @@
+/* Futures · Comparison 05. Scoped to .ft-comparison-05. Futures only. */
+.ft-comparison-05 { box-sizing:border-box; max-width:1440px; margin:0 auto; padding:80px 120px 150px; display:flex; flex-direction:column; align-items:center; gap:112px; background:var(--surface); color:var(--ink); --row:52px; }
+.ft-comparison-05 *, .ft-comparison-05 *::before, .ft-comparison-05 *::after { box-sizing:border-box; }
+.ft-comparison-05-head { display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; }
+.ft-comparison-05-badge { margin:0; padding:5px 9px; border:1px solid #97a19a; border-radius:16px; background:rgba(0,255,81,.02); font:600 14px/20px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; text-transform:uppercase; color:var(--money-green); }
+.ft-comparison-05-title { margin:0; max-width:520px; font:600 48px/56px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); }
+.ft-comparison-05-accent { color:var(--money-green); }
+.ft-comparison-05-table { width:100%; max-width:938px; display:grid; grid-template-columns:minmax(0,468fr) minmax(0,470fr); align-items:end; }
+.ft-comparison-05-table:focus-visible { outline:2px solid #00ff51; outline-offset:4px; }
+.ft-comparison-05-col { position:relative; display:flex; flex-direction:column; isolation:isolate; }
+.ft-comparison-05-col--us { z-index:1; border:2px solid var(--money-green); border-radius:var(--radius-lg); background:var(--surface-card); overflow:hidden; }
+.ft-comparison-05-glow { position:absolute; inset:0; z-index:-1; pointer-events:none; }
+.ft-comparison-05-col--us .ft-comparison-05-glow { background:radial-gradient(120% 45% at 50% 0%, rgba(3,220,93,.32), rgba(5,113,39,.12) 60%, transparent 100%); }
+.ft-comparison-05-colhead { height:168px; padding:22px 32px 0; display:flex; flex-direction:column; align-items:center; text-align:center; }
+.ft-comparison-05-eyebrow { margin:0; font:500 12px/16px var(--font-sans); letter-spacing:.02em; text-transform:uppercase; color:var(--ink-subtle); }
+.ft-comparison-05-col--them .ft-comparison-05-eyebrow { color:#d4cfcd; }
+.ft-comparison-05-coltitle { margin:12px 0 0; font:600 24px/32px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); }
+.ft-comparison-05-colsub { margin:12px 0 0; max-width:340px; font:500 14px/20px var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-05-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:1px; }
+.ft-comparison-05-list li { min-height:var(--row); padding:8px 16px; display:flex; align-items:center; justify-content:center; text-align:center; font:500 14px/20px var(--font-sans); color:var(--ink-white); background:#19191c; }
+.ft-comparison-05-col--them .ft-comparison-05-list { border-radius:0 var(--radius-lg) var(--radius-lg) 0; overflow:hidden; }
+.ft-comparison-05-col--them .ft-comparison-05-list li { background:#1c1c1f; }
+.ft-comparison-05-col--them .ft-comparison-05-colhead { height:166px; }
+
+@media (max-width: 1199px) { .ft-comparison-05 { padding:80px 40px 120px; gap:80px; } }
+@media (max-width: 991px) { .ft-comparison-05 { --row:64px; } .ft-comparison-05-colhead, .ft-comparison-05-col--them .ft-comparison-05-colhead { height:188px; padding:22px 20px 0; } }
+@media (max-width: 767px) {
+  .ft-comparison-05 { padding:48px 0 40px; gap:24px; }
+  .ft-comparison-05-head { padding:0 16px; }
+  .ft-comparison-05-title { font-size:32px; line-height:40px; max-width:340px; }
+  .ft-comparison-05-table { display:flex; gap:12px; align-items:stretch; overflow-x:auto; scroll-snap-type:x mandatory; padding:0 16px 4px; scroll-padding:0 16px; }
+  .ft-comparison-05-col { flex:0 0 304px; scroll-snap-align:start; border-radius:var(--radius-lg); overflow:hidden; }
+  .ft-comparison-05-col--us { border-width:1px; }
+  .ft-comparison-05-col--them { background:var(--surface-card); border:1px solid var(--line); }
+  .ft-comparison-05-col--them .ft-comparison-05-list { border-radius:0; }
+  .ft-comparison-05-colhead, .ft-comparison-05-col--them .ft-comparison-05-colhead { height:auto; min-height:150px; padding:20px 20px 16px; }
+  .ft-comparison-05-coltitle { margin-top:8px; }
+  .ft-comparison-05-colsub { margin-top:8px; }
+  .ft-comparison-05-list li { min-height:64px; padding:12px 20px; }
+}
+@media (max-width: 359px) { .ft-comparison-05-col { flex-basis:276px; } }

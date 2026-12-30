@@ -1,0 +1,40 @@
+/* Futures · CTA 02. Scoped under .ft-cta-02. Futures only. */
+.ft-cta-02 { position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box; min-height:752px; padding:144px clamp(24px, 10vw, 144px);
+  display:flex; align-items:center; justify-content:center; background:var(--surface,#08080a); color:var(--ink,#f0edec); font-family:var(--font-sans); }
+.ft-cta-02 *, .ft-cta-02 *::before, .ft-cta-02 *::after { box-sizing:border-box; }
+/* Placeholder for the full-bleed background artwork */
+.ft-cta-02-bg { position:absolute; inset:0; z-index:-1; pointer-events:none; background:var(--surface-card,#111114); border:1px solid var(--line);
+  display:flex; align-items:flex-end; justify-content:flex-end; padding:16px 24px; }
+.ft-cta-02-ph-label { font:500 12px/16px var(--font-sans); letter-spacing:.04em; text-transform:uppercase; color:var(--ink-subtle,#9a9aa3); text-align:center; }
+.ft-cta-02-card { position:relative; width:100%; max-width:1152px; display:flex; flex-direction:column; align-items:center; gap:12px; text-align:center;
+  padding:80px 64px; border-radius:24px; background:var(--surface-card,#111114); border:1px solid rgba(88,30,15,.3); box-shadow:0 0 0 1px rgba(255,255,255,.04); }
+.ft-cta-02-icon { width:86px; height:72px; border-radius:8px; background:var(--surface-card,#111114); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; }
+.ft-cta-02-icon .ft-cta-02-ph-label { font-size:10px; line-height:12px; }
+.ft-cta-02-title { margin:0; font:600 48px/56px var(--font-sans); letter-spacing:-.01em; color:var(--ink-white,#fff);
+  background:radial-gradient(50% 140% at 50% 50%, #fff 0%, rgba(240,237,236,.82) 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+.ft-cta-02-text { margin:0; max-width:658px; font:400 16px/1.5 var(--font-sans); color:var(--ink-subtle,#9a9aa3); }
+.ft-cta-02-actions { margin-top:20px; display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+.ft-cta-02-btn { display:inline-flex; padding:4px; border-radius:16px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.24); text-decoration:none; min-height:44px; }
+.ft-cta-02-btn-face { display:flex; align-items:center; justify-content:center; gap:8px; padding:8px 16px 8px 24px; border-radius:12px;
+  background:linear-gradient(to bottom, var(--cta-face,#fff), var(--cta-face-end,#f0f0f0)); color:#111114; font:700 20px/1.4 var(--font-expanded); white-space:nowrap; }
+.ft-cta-02-btn-face img { width:32px; height:32px; }
+.ft-cta-02-btn2 { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:14px 17px; border-radius:16px;
+  background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2); -webkit-backdrop-filter:blur(5px); backdrop-filter:blur(5px);
+  color:var(--ink-nav,#d4cfcd); text-decoration:none; font:600 20px/1.4 var(--font-expanded); white-space:nowrap; }
+.ft-cta-02-btn:hover .ft-cta-02-btn-face { background:#fff; }
+.ft-cta-02-btn2:hover { background:rgba(255,255,255,.14); color:#fff; }
+.ft-cta-02-btn:focus-visible, .ft-cta-02-btn2:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+@media (max-width: 1023px) { .ft-cta-02-title { font-size:40px; line-height:48px; } }
+@media (max-width: 767px) {
+  .ft-cta-02 { min-height:612px; padding:48px 16px; }
+  .ft-cta-02-card { padding:48px 16px 24px; gap:12px; border-color:rgba(148,202,255,.25); }
+  .ft-cta-02-icon { width:84px; height:72px; }
+  .ft-cta-02-title { font-size:32px; line-height:40px; }
+  .ft-cta-02-text { font-size:16px; }
+  .ft-cta-02-actions { width:100%; flex-direction:column; gap:12px; margin-top:16px; }
+  .ft-cta-02-btn, .ft-cta-02-btn2 { width:100%; }
+  .ft-cta-02-btn-face { width:100%; font-size:18px; }
+  .ft-cta-02-btn-face img { width:28px; height:28px; }
+  .ft-cta-02-btn2 { font-size:18px; white-space:normal; }
+}
+@media (prefers-reduced-motion: reduce) { .ft-cta-02 * { transition:none !important; animation:none !important; } }
