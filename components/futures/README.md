@@ -13,6 +13,16 @@ Futures only. Never use these styles, buttons, accents or motion for another bra
 | [Standard header and footer](./standard-shell/) | approved | header,footer | [open](./standard-shell/Tradeify-Futures-Standard-Header-and-Footer.html) |
 | [Verified payouts](./verified-payouts/) | draft |  | [open](./verified-payouts/Tradeify-Futures-Verified-Payouts.html) |
 
+## Shared pills
+
+In `_shared/components.css`, measured on tradeify.co on 2026-12-30:
+
+- `tf-eyebrow`: the green section label above a heading ("HOW IT WORKS"). Add it next to a template's own badge class.
+- `tf-pill-solid`: the solid green step pill ("Today").
+- `tf-chip`: the small grey tag for plan attributes (see [Chip](./chip/)).
+
+Don't make a new pill style in a template. Use one of these.
+
 ## Motion
 
 All Futures motion, its timings and the motion tokens in `_shared/tokens.css` are listed in [docs/motion.md](../../docs/motion.md).
@@ -23,8 +33,6 @@ All Futures motion, its timings and the motion tokens in `_shared/tokens.css` ar
 
 | Template | Status | Core | Preview |
 |---|---|---|---|
-| [Announcement 01](./announcement-01/) | draft |  | [open](./announcement-01/index.html) |
-| [Announcement 02](./announcement-02/) | draft |  | [open](./announcement-02/index.html) |
 | [Announcement 03](./announcement-03/) | draft |  | [open](./announcement-03/index.html) |
 | [Announcement 04](./announcement-04/) | draft |  | [open](./announcement-04/index.html) |
 | [Comparison 01](./comparison-01/) | draft |  | [open](./comparison-01/index.html) |
@@ -77,9 +85,6 @@ All Futures motion, its timings and the motion tokens in `_shared/tokens.css` ar
 | [How It Works 03](./how-it-works-03/) | draft |  | [open](./how-it-works-03/index.html) |
 | [How It Works 04](./how-it-works-04/) | draft |  | [open](./how-it-works-04/index.html) |
 | [How It Works 05](./how-it-works-05/) | draft |  | [open](./how-it-works-05/index.html) |
-| [Nav 01](./nav-01/) | draft |  | [open](./nav-01/index.html) |
-| [Nav 02](./nav-02/) | draft |  | [open](./nav-02/index.html) |
-| [Nav 03](./nav-03/) | draft |  | [open](./nav-03/index.html) |
 | [Other 01](./other-01/) | draft |  | [open](./other-01/index.html) |
 | [Other 02](./other-02/) | draft |  | [open](./other-02/index.html) |
 | [Other 03](./other-03/) | draft |  | [open](./other-03/index.html) |
