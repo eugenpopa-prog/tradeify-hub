@@ -1,3 +1,12 @@
-/* Numbers (prices, payouts, stats, table values) use Tradeify Metric, falling back to Mona Sans. See docs/fonts.md. */
-:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", MonasansVF, Arial, sans-serif; }
-.tf-price, .tf-price-now, .tf-price-was, .hub-num { font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none; }
+/* Tradeify Metric: the numbers font for every Tradeify product. See docs/fonts.md and AGENTS.md.
+   Numbers that change or line up (prices, old prices, P&L, balances, payouts, percentages, stats,
+   table and rule values, counters, tickers) use it. Headings, body text, labels and buttons stay in Mona Sans.
+   No font files here: without the font installed, numbers fall back to the element's own Mona Sans stack. */
+:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", MonasansVF, Monasans, "Mona Sans VF", "Mona Sans", Arial, sans-serif; }
+.tf-price, .tf-price-now, .tf-price-was, .hub-num {
+  font-family: "Tradeify Metric", "Tradeify Metric VF", Monasansexpanded, "Mona Sans", Arial, sans-serif !important;
+  font-variant-numeric: tabular-nums; font-kerning: none;
+}
+.hub-num { font-family: var(--font-metric) !important; }
+/* A label inside a number (USD, / month, days) goes back to Mona Sans. */
+.hub-unit { font-family: var(--font-sans, MonasansVF, "Mona Sans", Arial, sans-serif) !important; font-kerning: auto; }

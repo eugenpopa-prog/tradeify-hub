@@ -1,3 +1,24 @@
-/* Numbers (prices, payouts, stats, table values) use Tradeify Metric, falling back to Mona Sans. See docs/fonts.md. */
-:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", MonasansVF, Arial, sans-serif; }
-.tp-ticker-price, .tp-ticker-up, .tp-ticker-down, .tp-market-price, .tp-market-chip, .tp-figure, .tp-payout-value, .tp-payout-delta, .tp-volume-value, .tp-volume-delta, .tp-card-value, .tp-axis, .tp-tip, .tp-change, .hub-num, number-flow-react, #pricing dd, #pricing .text-\[1\.75rem\], #pricing [role=radiogroup] .col-start-1 { font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none; }
+/* Tradeify Metric: the numbers font for every Tradeify product. See docs/fonts.md and AGENTS.md.
+   Numbers that change or line up (prices, old prices, P&L, balances, payouts, percentages, stats,
+   table and rule values, counters, tickers) use it. Headings, body text, labels and buttons stay in Mona Sans.
+   No font files here: without the font installed, numbers fall back to the element's own Mona Sans stack. */
+:root {
+  --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", monaSans, ui-sans-serif, system-ui, sans-serif;
+  --font-metric-expanded: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans Expanded", "Mona Sans", monaSans, ui-sans-serif, sans-serif;
+  /* site pages (live stylesheet): monaSans first */
+  --font-metric-site: "Tradeify Metric", "Tradeify Metric VF", var(--font-mona-sans, monaSans), "Mona Sans", ui-sans-serif, system-ui, sans-serif;
+}
+/* Social templates */
+.tp-change, .tp-payout-delta, .tp-volume-delta, .tp-card-value, .tp-axis, .tp-tip, .hub-num {
+  font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none;
+}
+.tp-figure, .tp-ticker-price, .tp-ticker-up, .tp-ticker-down, .tp-market-price, .tp-market-chip, .tp-payout-value, .tp-volume-value {
+  font-family: var(--font-metric-expanded) !important; font-variant-numeric: tabular-nums; font-kerning: none;
+}
+/* Metric comes in 400 to 700 */
+.tp-figure, .tp-market-price, .tp-payout-value { font-weight: 700 !important; }
+/* Site pages: pricing values, prices that roll, toggle values, market counts */
+number-flow-react, #pricing dd, #pricing [role=radiogroup] .col-start-1, .market-disc-more, .market-card[data-more] .market-card-face, :where(main, header, footer, [data-top-bar]) .hub-num {
+  font-family: var(--font-metric-site) !important; font-variant-numeric: tabular-nums; font-kerning: none;
+}
+.hub-unit { font-family: var(--font-sans, "Mona Sans", monaSans, sans-serif) !important; font-kerning: auto; }
