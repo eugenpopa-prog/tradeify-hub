@@ -784,7 +784,17 @@
 :is(#pricing-b,#pricing-opt-b) .tdf-tabs::before,:is(#pricing-b,#pricing-opt-b) .tdf-tabs::after{display:none!important}
 :is(#pricing-b,#pricing-opt-b) .tdf-tabs>button[role=tab]:nth-of-type(2){position:relative;margin-left:17px!important}
 :is(#pricing-b,#pricing-opt-b) .tdf-tabs>button[role=tab]:nth-of-type(2)::before{content:"";position:absolute;left:-9px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.14);pointer-events:none}
-</style></head>
+</style><style id="tradeify-metric">
+/* Tradeify Metric: the numbers font for every Tradeify product (AGENTS.md, docs/fonts.md).
+   Every price, rule value, total and counter on this card. Mona Sans is the fallback, so numbers look the same until the font is installed.
+   Overrides the prototype's resets in the growth chart and the Miami summary, which had put those numbers back in Mona Sans. */
+.font-metric, .tdf-g .font-metric, aside[aria-label="Miami account summary"] dl dd .font-metric {
+  font-family: tradeifyMetric, "Tradeify Metric", "Tradeify Metric VF", var(--font-mona-sans) !important;
+  font-variant-numeric: tabular-nums !important;
+  font-kerning: none !important;
+}
+</style>
+</head>
 <body>
 <p id="tdf-font-note" style="margin:0;padding:8px 16px;background:#3a2a00;color:#ffd27a;font:500 13px/18px Arial,sans-serif;text-align:center">Stand-in font (Arial). The real fonts, Mona Sans and Tradeify Metric, are licensed and not stored in this repo.</p>
 <div id="root"><script>try{if(!sessionStorage.getItem("tradeify-pricing-light")&&window.WebGLRenderingContext)document.documentElement.dataset.pricingLight="off"}catch(e){}</script><script>try{if(!sessionStorage.getItem("tradeify-pricing-light")&&window.WebGLRenderingContext)document.documentElement.dataset.pricingLight="off"}catch(e){}</script></div>

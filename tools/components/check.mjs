@@ -104,8 +104,18 @@ const scan = () => {
     const fam = getComputedStyle(b.el).fontFamily.split(',').map((s) => s.trim().replace(/["']/g, ''));
     const first = fam.find((f) => loaded.has(f.toLowerCase()) || generic.test(f));
     if (!first || generic.test(first)) missing.add(fam[0]);
-    if (NUM.test(b.t) && !b.el.closest('a,button,[role=tab],[role=radio]') && !/tradeify metric/i.test(fam[0])) numbersOff.add(b.t); // button labels like "Buy 5K" are not figures
+    const metric = /tradeify metric/i.test(fam[0]);
+    // headings, buttons and labels stay in Mona Sans (AGENTS.md: Tradeify Metric rule)
+    if (NUM.test(b.t) && !b.el.closest('a,button,[role=tab],[role=radio],[aria-current],h1,h2,h3,h4,h5,h6') && !metric) numbersOff.add(b.t);
+    if (metric) {
+      const cs = getComputedStyle(b.el);
+      if (+cs.fontWeight > 700 || +cs.fontWeight < 400) numbersOff.add(`${b.t} (weight ${cs.fontWeight}; Metric is 400 to 700)`);
+      if (!/tabular-nums/.test(cs.fontVariantNumeric) || cs.fontKerning !== 'none') numbersOff.add(`${b.t} (needs tabular-nums and font-kerning: none)`);
+      if (/(^|\s)-[$€£]?\d/.test(b.t)) numbersOff.add(`${b.t} (use a true minus −)`);
+    }
   }
+  for (const el of document.querySelectorAll('input,textarea,[contenteditable]'))
+    if (/tradeify metric/i.test(getComputedStyle(el).fontFamily.split(',')[0])) numbersOff.add('typed text in Tradeify Metric: ' + (el.name || el.id || el.tagName.toLowerCase()));
   return { over: [...over], wide, missingFonts: [...missing].filter((f) => !/tradeify metric/i.test(f)), numbersOff: [...numbersOff], hubFont: document.documentElement.getAttribute('data-hub-font') };
 };
 
@@ -193,7 +203,7 @@ for (const c of comps) {
   const fontMiss = new Set(Object.values(res.widths).flatMap((w) => w.missingFonts));
   const numOff = new Set(Object.values(res.widths).flatMap((w) => w.numbersOff));
   const bad = Object.entries(res.widths).filter(([, w]) => w.issues.length);
-  console.log(`${bad.length ? 'FAIL' : 'ok  '} ${res.id} (${c.status})${fontMiss.size ? '  fonts not loaded: ' + [...fontMiss].join(', ') : ''}${numOff.size ? `  numbers not in Metric: ${numOff.size}` : ''}`);
+  console.log(`${bad.length ? 'FAIL' : 'ok  '} ${res.id} (${c.status})${fontMiss.size ? '  fonts not loaded: ' + [...fontMiss].join(', ') : ''}${numOff.size ? `  number font issues: ${numOff.size}` : ''}`);
   for (const [w, r] of bad) for (const i of r.issues.slice(0, 6)) console.log(`       ${w}px  ${i}`);
   res.fontsNotLoaded = [...fontMiss]; res.numbersNotMetric = [...numOff];
   report.push(res);

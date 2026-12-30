@@ -53,4 +53,8 @@ Production serves `fonts.css`, `fallback.css` and the `webfonts/` folder from th
 
 ### In this hub
 
-No font files are kept here. Pricing v2 names Tradeify Metric for its prices and rule values. You'll see it there once you install the font from the link above. Otherwise those numbers fall back to the stand-in font. The landing page doesn't host the web files on their own, so a component can't load the font from it.
+Tradeify Metric is the numbers font for every brand: Futures, Perps and FX. The full rule is in AGENTS.md.
+
+- Each brand's `components/<brand>/_shared/numbers.css` puts its number elements in Tradeify Metric. The fallback is that element's own Mona Sans stack (body, Display or Expanded), so nothing moves when the font isn't installed. Add `hub-num` to a new number, and `hub-unit` to a label inside it.
+- Futures Pricing v2 is a standalone page with its own styles, so it has `<style id="tradeify-metric">` in its head.
+- No font files are kept here. Install the font from the link above to see it. The landing page doesn't host the web files on their own, so a component can't load the font from it.

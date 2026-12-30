@@ -1,3 +1,14 @@
-/* Numbers (prices, payouts, stats, table values) use Tradeify Metric, falling back to Mona Sans. See docs/fonts.md. */
-:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", MonasansVF, Arial, sans-serif; }
-.tfx-price__fee b, .tfx-price__size b, .tfx-price__row dd, .tfx-datarow__price, .tfx-datarow__chg, .tfx-datarow__value, .tfx-stat__value, .tfx-glass strong, .tfx-pagination a, .tfx-pagination span, .hub-num { font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none; }
+/* Tradeify Metric: the numbers font for every Tradeify product. See docs/fonts.md and AGENTS.md.
+   Numbers that change or line up (prices, old prices, P&L, balances, payouts, percentages, stats,
+   table and rule values, counters, tickers) use it. Headings, body text, labels and buttons stay in Mona Sans.
+   No font files here: without the font installed, numbers fall back to the element's own Mona Sans stack. */
+:root { --font-metric: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans", "Mona Sans VF", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.tfx-price__fee b, .tfx-price__row dd, .tfx-datarow__price, .tfx-datarow__chg, .tfx-datarow__value, .tfx-stat__value, .tfx-glass strong, .hub-num {
+  font-family: var(--font-metric) !important; font-variant-numeric: tabular-nums; font-kerning: none;
+}
+/* Account sizes in the price card use the display width (Mona Sans Display), so they fall back to it. */
+.tfx-price__size b {
+  font-family: "Tradeify Metric", "Tradeify Metric VF", "Mona Sans Display", "Mona Sans", "Mona Sans VF", ui-sans-serif, system-ui, sans-serif !important;
+  font-variant-numeric: tabular-nums; font-kerning: none;
+}
+.hub-unit { font-family: var(--font-sans) !important; font-kerning: auto; }
