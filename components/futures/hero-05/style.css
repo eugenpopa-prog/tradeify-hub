@@ -54,3 +54,4 @@
   .ft-hero-05-photo--l{order:2;margin-top:40px}
 }
 @media (prefers-reduced-motion:reduce){.ft-hero-05 *{transition:none!important;animation:none!important}}
+.ft-hero-05-num { font-variant-numeric:tabular-nums; font-kerning:none; }
