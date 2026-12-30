@@ -10,3 +10,7 @@ A proof strip, close to Stats 01 with more room around it and a visible divider:
 Placeholders: review-site rating row, three award badges (wreath, awarder logo, award title), and every stat value ("$XXXM+", "X%", "XX,XXX+"): Figma shows real-looking figures; put in current, confirmed numbers only.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

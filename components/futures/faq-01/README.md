@@ -10,3 +10,11 @@ A full FAQ for the affiliate program: headline, intro, seven questions that open
 **Placeholders:** commission rates (`XX%`, `X%`), payout threshold (`$X,XXX`), payout day and lock period (`XX`): fill from the current affiliate terms as snapshots. 3D artwork: headset and chat icon. Help Center and Discord buttons link to `#`.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

@@ -10,3 +10,7 @@ Minimal top navigation: logo on the left, the compact Get funded button on the r
 Placeholders: Tradeify Futures logo (placeholder box) and the menu links, which are not in the Figma desktop symbol (the mobile symbol shows a menu button).
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

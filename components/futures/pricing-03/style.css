@@ -42,7 +42,7 @@
 .ft-pricing-03-actions { padding:16px 14px 20px; display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:auto; }
 .ft-pricing-03-link { min-height:44px; display:inline-flex; align-items:center; font:600 13px/18px var(--font-sans); color:var(--ink-white); text-decoration:underline; text-underline-offset:3px; }
 .ft-pricing-03-cta { align-self:stretch; }
-.ft-pricing-03-cta .tf-cta-face { flex:1; justify-content:center; font-size:15px; padding:12px; }
+.ft-pricing-03-cta .pp-btn-face { flex:1; justify-content:center; font-size:15px; padding:12px; }
 .ft-pricing-03-foot { width:100%; margin-top:32px; padding-top:20px; border-top:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
 .ft-pricing-03-pay { width:220px; height:26px; display:grid; place-items:center; border-radius:4px; background:var(--surface-card); border:1px solid var(--line); font:500 10px/1 var(--font-sans); color:var(--ink-subtle); pointer-events:none; }
 .ft-pricing-03-chips { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }

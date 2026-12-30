@@ -13,6 +13,10 @@ Futures only. Never use these styles, buttons, accents or motion for another bra
 | [Standard header and footer](./standard-shell/) | approved | header,footer | [open](./standard-shell/Tradeify-Futures-Standard-Header-and-Footer.html) |
 | [Verified payouts](./verified-payouts/) | draft |  | [open](./verified-payouts/Tradeify-Futures-Verified-Payouts.html) |
 
+## Motion
+
+All Futures motion, its timings and the motion tokens in `_shared/tokens.css` are listed in [docs/motion.md](../../docs/motion.md).
+
 ## Section templates (from Figma)
 
 78 section templates from Figma (Tradeify – Marketing, section templates), added 2026-12-30. Each is one responsive section: the desktop and mobile Figma versions in the same markup, with its own `style.css`. All are drafts. Photos and artwork are labelled placeholder boxes; prices, stats, quotes and names are placeholders unless they are product terms (each README lists what still needs real content and what needs a compliance check).

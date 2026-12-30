@@ -33,6 +33,8 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | Component library | `components/futures`, `components/perps`, `components/fx`, one folder per brand. [Gallery](../gallery/index.html), rules in [components.md](components.md) |
 | Component checks and pictures | `tools/components/check.mjs` and the **Component checks** GitHub workflow |
 | Fonts (Tradeify Metric for numbers, download links) | `docs/fonts.md` |
+| Real numbers: data file, apply script, how to refresh | `docs/numbers.md` |
+| Motion: every animation, its timing and file; motion tokens; ideas from the Terminal landing | `docs/motion.md` |
 
 ## What worked
 

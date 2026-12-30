@@ -13,7 +13,7 @@
 .ft-faq-01-q::-webkit-details-marker { display: none; }
 .ft-faq-01-q:hover { color: var(--ink); }
 .ft-faq-01-q:focus-visible { outline: 2px solid #00ff51; outline-offset: 2px; }
-.ft-faq-01-chev { flex: none; color: var(--ink-subtle); transform: rotate(180deg); transition: transform 0.2s ease; }
+.ft-faq-01-chev { flex: none; color: var(--ink-subtle); transform: rotate(180deg); transition: transform var(--tf-dur-menu) ease; }
 .ft-faq-01-item[open] .ft-faq-01-chev { transform: none; }
 .ft-faq-01-a { padding: 20px 0; border-top: 1px solid #2f2c2d; font: 500 16px/24px var(--font-sans); color: var(--ink-subtle); }
 .ft-faq-01-a ul { margin: 0; padding-left: 16px; }

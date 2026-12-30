@@ -10,3 +10,7 @@ A short proof band: review rating on top, a payout headline, then a row of payou
 **Placeholders:** review site rating word, stars and logo; rating, review count and total payout figures (`X.X`, `X,XXX`, `$XXX million`); every payout certificate image. Fill these from the live, verified figures only.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

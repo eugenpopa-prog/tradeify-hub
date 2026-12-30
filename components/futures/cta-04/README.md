@@ -10,3 +10,7 @@ An ambassador call to action: badge, heading with a trader count, one line of te
 Placeholders: three athlete video cards (photo or video still, with a play icon on top; the play icons are decorative until real videos are wired). Trader count "XX,XXX+" (Figma shows a real-looking figure; use the current confirmed number). Button links to `#`.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

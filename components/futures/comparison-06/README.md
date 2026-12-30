@@ -10,3 +10,7 @@
 The figures (£5,000+, up to $750K, 90%) are the Figma copy, a snapshot: check them before use. The Figma button carries sale wording; the hub uses plain "Get funded".
 
 Placeholders: Tradeify logo (top of the green card). Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

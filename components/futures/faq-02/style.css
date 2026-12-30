@@ -11,7 +11,7 @@
 .ft-faq-02-q { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); min-height: 44px; padding: 20px 0; cursor: pointer; list-style: none; font: 600 16px/1.5 var(--font-sans); color: var(--ink-white); border-radius: 8px 8px 0 0; }
 .ft-faq-02-q::-webkit-details-marker { display: none; }
 .ft-faq-02-q:focus-visible { outline: 2px solid #00ff51; outline-offset: 2px; }
-.ft-faq-02-chev { flex: none; color: var(--ink-subtle); transition: transform 0.2s ease; }
+.ft-faq-02-chev { flex: none; color: var(--ink-subtle); transition: transform var(--tf-dur-menu) ease; }
 .ft-faq-02-item[open] .ft-faq-02-chev { transform: rotate(180deg); }
 .ft-faq-02-a { padding: 0 0 20px; margin-top: -4px; max-width: 760px; font: 500 16px/24px var(--font-sans); color: var(--ink-subtle); }
 

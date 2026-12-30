@@ -10,3 +10,7 @@ Top navigation: logo, four text links, "Sign in" and the compact Get funded butt
 Placeholders: Tradeify Futures logo (placeholder box; use the brand logo file from the design system) and the link targets.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

@@ -38,8 +38,8 @@
 .ft-comparison-09-claim { margin:40px 0 0; max-width:620px; text-align:center; font:600 28px/34px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); }
 .ft-comparison-09-fine { margin:0; max-width:660px; text-align:center; font:400 12px/18px var(--font-sans); color:var(--ink-subtle); }
 .ft-comparison-09-cta { margin-top:8px; }
-.ft-comparison-09-cta .tf-cta-face { font-size:18px; line-height:24px; padding:14px 20px 14px 24px; }
-.ft-comparison-09-cta .tf-cta-face img { width:24px; height:24px; }
+.ft-comparison-09-cta .pp-btn-face { font-size:18px; line-height:24px; padding:14px 20px 14px 24px; }
+.ft-comparison-09-cta .pp-btn-face img { width:24px; height:24px; }
 .ft-comparison-09 a:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
 
 @media (max-width: 1199px) { .ft-comparison-09 { padding:72px 40px; } }

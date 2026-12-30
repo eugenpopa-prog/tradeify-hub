@@ -10,3 +10,7 @@ Video testimonials: a review-site rating, the headline with arrows, then a row o
 **Placeholders:** review site stars and logo; every card's video still, stars, trader name and video. Only use traders who agreed to appear, with verified payouts.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

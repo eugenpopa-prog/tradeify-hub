@@ -10,3 +10,7 @@ Ambassador hero: badge, three-line headline, two-line benefit text, the Get fund
 Placeholders: ambassador photo (the payout card and phone are part of the photo in Figma), ambassador name in the badge, quote, name and title in the quote card.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

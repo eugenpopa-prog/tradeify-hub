@@ -10,3 +10,7 @@ A partner-program stat bar: one navy card with four stats, each with a small ico
 Placeholders: every value ("XXX+" partners, "$XXX" average order, "X%" on resets and fees, "Up to XX%+" commission): Figma shows real-looking figures; put in current, confirmed partner-program numbers only.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

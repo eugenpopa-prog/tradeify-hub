@@ -10,3 +10,7 @@ Campaign top navigation with rounded bottom corners: logo, three in-page links (
 Placeholders: Tradeify Futures logo (placeholder box) and the link targets.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

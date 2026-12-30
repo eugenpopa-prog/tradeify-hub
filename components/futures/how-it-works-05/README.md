@@ -10,3 +10,7 @@ Three steps from challenge to payout: badge, headline, then three cards with a p
 **Placeholders:** the three step photos with their overlay chips (account sizes, profit target bar, payout approved amount and time); payout time (`XX` hours), fill from the current offer as a snapshot.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

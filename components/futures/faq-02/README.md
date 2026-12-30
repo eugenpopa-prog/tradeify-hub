@@ -10,3 +10,7 @@ A short, plain FAQ: badge, headline and six questions that open and close, no ex
 **Placeholders:** every answer (the Figma shows questions only). The last question named two competitors in the Figma; it now reads "other prop firms"; check with legal before naming any.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

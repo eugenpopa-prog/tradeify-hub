@@ -11,11 +11,11 @@
 .ft-nav-02-links a,.ft-nav-02-signin{display:inline-flex;align-items:center;min-height:44px;font:400 16px/20px var(--font-sans);color:var(--ink-nav);text-decoration:none;white-space:nowrap}
 .ft-nav-02-links a:hover,.ft-nav-02-signin:hover{color:#fff}
 .ft-nav-02-actions{display:flex;align-items:center;justify-content:flex-end;gap:24px;flex:none}
-.ft-nav-02-cta .tf-cta-face{font-size:18px;line-height:24px;padding:12px 20px 12px 24px;border-radius:12px}
-.ft-nav-02-cta .tf-cta-face img{width:24px;height:24px}
+.ft-nav-02-cta .pp-btn-face{font-size:18px;line-height:24px;padding:12px 20px 12px 24px;border-radius:12px}
+.ft-nav-02-cta .pp-btn-face img{width:24px;height:24px}
 .ft-nav-02-signin-icon{display:none;align-items:center;justify-content:center;width:44px;height:44px;color:#fff;border-radius:8px}
 .ft-nav-02-burger{display:none;flex:none;flex-direction:column;justify-content:center;gap:7px;width:44px;height:44px;padding:0 9px;border:0;border-radius:8px;background:none;cursor:pointer}
-.ft-nav-02-burger span{display:block;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+.ft-nav-02-burger span{display:block;height:2px;border-radius:2px;background:#fff;transition:transform var(--tf-dur-menu),opacity var(--tf-dur-menu)}
 .ft-nav-02-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(9px) rotate(45deg)}
 .ft-nav-02-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
 .ft-nav-02-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
@@ -38,8 +38,8 @@
   .ft-nav-02-ph{width:123px;height:18px;font-size:9px;line-height:11px}
   .ft-nav-02-actions{gap:4px}
   .ft-nav-02-signin-icon{display:flex}
-  .ft-nav-02-cta .tf-cta-face{font-size:14px;line-height:20px;padding:8px 12px 8px 16px}
-  .ft-nav-02-cta .tf-cta-face img{width:20px;height:20px}
+  .ft-nav-02-cta .pp-btn-face{font-size:14px;line-height:20px;padding:8px 12px 8px 16px}
+  .ft-nav-02-cta .pp-btn-face img{width:20px;height:20px}
 }
 @media (max-width:359px){.ft-nav-02-ph{width:96px}}
 @media (prefers-reduced-motion:reduce){.ft-nav-02 *{transition:none!important;animation:none!important}}

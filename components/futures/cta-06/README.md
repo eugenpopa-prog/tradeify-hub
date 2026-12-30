@@ -10,3 +10,7 @@ An athlete call to action: a dark green card with the athlete photo on the left 
 Placeholders: athlete photo (488 × 534 px on desktop, square on mobile), rating badge (135 × 65 px; use the real review-site badge only if licensed), trader count "XX,XXX+". Button links to `#`.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

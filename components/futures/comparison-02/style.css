@@ -27,8 +27,8 @@
 .ft-comparison-02-col--them .ft-comparison-02-cell:last-child { border-bottom-right-radius:14px; }
 .ft-comparison-02-colhead { margin:0; }
 .ft-comparison-02-note { margin:0; max-width:960px; text-align:center; font:500 12px/1.5 var(--font-sans); color:var(--ink-subtle); }
-.ft-comparison-02-cta .tf-cta-face { font-size:18px; line-height:24px; padding:14px 20px 14px 24px; }
-.ft-comparison-02-cta .tf-cta-face img { width:24px; height:24px; }
+.ft-comparison-02-cta .pp-btn-face { font-size:18px; line-height:24px; padding:14px 20px 14px 24px; }
+.ft-comparison-02-cta .pp-btn-face img { width:24px; height:24px; }
 .ft-comparison-02 a:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
 
 @media (max-width: 1199px) {

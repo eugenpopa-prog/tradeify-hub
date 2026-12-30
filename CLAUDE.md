@@ -8,7 +8,7 @@ Read these before any work:
 - [docs/HANDOFF.md](docs/HANDOFF.md): the owner's standing rules, where things are, and mistakes not to repeat.
 - [docs/components.md](docs/components.md): the component library, one folder per brand.
 - [docs/build-a-page.md](docs/build-a-page.md): how to build a new page.
-- [docs/qa-resize-and-tap.md](docs/qa-resize-and-tap.md) and [docs/fonts.md](docs/fonts.md).
+- [docs/qa-resize-and-tap.md](docs/qa-resize-and-tap.md) [docs/fonts.md](docs/fonts.md) and [docs/motion.md](docs/motion.md).
 - [docs/claude-code.md](docs/claude-code.md): commands (/new-page, /add-component, /check, /review, /handoff) and the guards that block rule breaks.
 
 ## Rules that always apply

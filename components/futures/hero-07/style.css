@@ -13,8 +13,8 @@
 .ft-hero-07-title em{display:block;font-style:normal;color:var(--money-green);-webkit-text-fill-color:var(--money-green)}
 .ft-hero-07-lede{margin:8px 0 0;font:500 16px/1.5 var(--font-sans);color:rgba(255,255,255,.8)}
 .ft-hero-07-actions{margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
-.ft-hero-07-cta .tf-cta-face{font:700 20px/1.4 var(--font-expanded);padding:8px 16px 8px 24px;gap:8px}
-.ft-hero-07-cta .tf-cta-face img{width:32px;height:32px;margin:0}
+.ft-hero-07-cta .pp-btn-face{font:700 20px/1.4 var(--font-expanded);padding:8px 16px 8px 24px;gap:8px}
+.ft-hero-07-cta .pp-btn-face img{width:32px;height:32px;margin:0}
 .ft-hero-07-btn2{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 32px;border:1px solid rgba(255,255,255,.2);border-radius:16px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);
   font:600 20px/1.4 var(--font-expanded);color:#fff;text-decoration:none;white-space:nowrap}
 .ft-hero-07-btn2:hover{background:rgba(255,255,255,.12)}
@@ -51,7 +51,7 @@
   .ft-hero-07-title{font-size:32px;line-height:40px}
   .ft-hero-07-actions{flex-direction:column;align-items:stretch;width:100%}
   .ft-hero-07-cta{display:flex}
-  .ft-hero-07-cta .tf-cta-face{flex:1;justify-content:center}
+  .ft-hero-07-cta .pp-btn-face{flex:1;justify-content:center}
   .ft-hero-07-btn2{border-radius:12px}
   .ft-hero-07-visual{position:relative;left:auto;top:auto;width:auto;opacity:1;margin:0 -2px}
   .ft-hero-07-frame{aspect-ratio:386/197;padding:3px;border-radius:8px}

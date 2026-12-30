@@ -10,3 +10,7 @@
 Prices: the Figma shows sale prices, struck-out prices, sale codes and a "Buy 5 accounts, save 5%" bundle line. The hub holds none of these: each evaluation price and reset fee is "$XX", and the bundle line and its gift artwork are left out. Fill in full prices from the live pricing page when you use it (prices are snapshots). The rule values are the Figma copy for the Select plan, also a snapshot. The pickers and consistency switches show the selected state only; they don't change the cards (no script in the template). The light beam at the top is a CSS approximation.
 
 Placeholders: platform logos (small circles), payment method logos, all prices "$XX". Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

@@ -10,3 +10,7 @@ Brand-green ticker bar: short selling points in dark uppercase text, separated b
 Placeholders: the five selling points are Figma sample copy (including "up to `$20K` / month"); check them against current rules before use.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

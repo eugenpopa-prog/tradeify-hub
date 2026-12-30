@@ -10,3 +10,7 @@ Three steps to a payout: a badge, a headline, three cards (photo on top, a green
 **Placeholders:** the three step photos (each with its overlay chips: account created, funded balance, payout amounts); day counts (`X`), capital (`$XXXk`) and profit split (`XX%`): fill from the current offer and treat them as snapshots. The Figma button carried a discount label; it was removed. Button links to `#`.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

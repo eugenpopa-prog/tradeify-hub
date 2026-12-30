@@ -10,3 +10,7 @@ Review band: badge, headline and subline, then the review-site score on the left
 **Placeholders:** review site score word, stars, review count (`X,XXX`) and logo; every review (stars, title, quote, trader name, date). Use real, verified reviews only, never written ones. The "Based on" link points to `#`.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).

@@ -10,3 +10,7 @@ A split call to action for Tradeify Elite: badge, two-tone heading, one paragrap
 Placeholders: 3D artwork (lock on a dark ribbon, 341 px square). The figures "5 approved payouts" and "$18,000 per account" are product terms from the Figma copy; confirm they are current before use. Button links to `#`.
 
 Futures only: not for Perps or FX.
+
+## Numbers
+
+Figures marked `data-num` are filled from `data/futures-numbers.json` by `tools/numbers/apply.mjs`. Ones still empty in the data file keep their X placeholder. See [docs/numbers.md](../../../docs/numbers.md).

@@ -10,3 +10,7 @@ A plain futures-basics FAQ: headline and six questions, the first one open. Each
 **Placeholders:** five of the six answers (the Figma only had the first). The first answer is copied from the Figma; have compliance check its wording before use.
 
 Futures only: not for Perps or FX.
+
+## Motion
+
+See [docs/motion.md](../../../docs/motion.md#futures).
