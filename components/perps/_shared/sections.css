@@ -1,0 +1,53 @@
+/* Perps sections built in the hub (Trade perps 24/7 test page, 2026-12-30): 24-hour band, benefit cards, numbers band,
+   testimonial placeholder, closing dial. Live tokens only (colours, borders, spacing); type comes from the live classes. */
+/* Page layout for "Trade perps 24/7". Live tokens only (colours, borders, spacing); type uses the live classes. */
+.hub-wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.hub-hero{padding-top:calc(var(--header-height) + 4rem);padding-bottom:var(--section-space)}
+@media (min-width:768px){.hub-hero{padding-top:calc(var(--header-height) + 6rem)}}
+.hub-hero-sky{background:radial-gradient(60% 55% at 50% 0%, color-mix(in oklab, var(--brand) 22%, transparent), transparent 70%),radial-gradient(40% 35% at 80% 20%, color-mix(in oklab, var(--brand-accent) 10%, transparent), transparent 70%)}
+.hub-h1{max-width:21ch}
+.hub-lede{max-width:40ch;margin-top:1rem}
+@media (min-width:768px){.hub-lede{margin-top:1.5rem}}
+.hub-actions{margin-top:2rem;display:flex;flex-direction:column;align-items:stretch;gap:.75rem;width:100%}
+@media (min-width:768px){.hub-actions{flex-direction:row;align-items:center;justify-content:center;gap:1.5rem;width:auto}}
+.hub-card{position:relative;border-radius:1rem;background:var(--background-primary);box-shadow:inset 0 0 0 1px var(--border)}
+/* 24-hour band */
+.hub-day{margin-top:3rem;width:100%;max-width:48rem;padding:1.25rem;text-align:left}
+@media (min-width:768px){.hub-day{margin-top:4rem;padding:1.5rem 2rem 1.75rem}}
+.hub-day-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem;margin-bottom:1.25rem}
+.hub-day-grid{display:grid;grid-template-columns:5.5rem minmax(0,1fr);column-gap:.75rem;row-gap:.625rem;align-items:center}
+@media (min-width:768px){.hub-day-grid{grid-template-columns:7.5rem minmax(0,1fr)}}
+.hub-track{position:relative;height:.625rem;border-radius:999px;background:var(--background-secondary)}
+.hub-seg{position:absolute;top:0;bottom:0;border-radius:999px;left:calc(var(--a) / 24 * 100%);width:calc((var(--b) - var(--a)) / 24 * 100%);background:color-mix(in oklab, var(--foreground-primary) 28%, transparent)}
+.hub-seg[data-open]{background:linear-gradient(90deg,var(--brand),var(--brand-accent));box-shadow:0 0 12px color-mix(in oklab, var(--brand) 55%, transparent)}
+.hub-axis{position:relative;height:1.25rem;margin-top:.25rem}
+.hub-axis span{position:absolute;top:0;transform:translateX(-50%)}
+.hub-axis span:first-child{transform:none}.hub-axis span:last-child{transform:translateX(-100%)}
+.hub-day-body{position:relative}
+.hub-nowlayer{position:absolute;top:0;bottom:1.5rem;left:6.25rem;right:0;pointer-events:none}
+@media (min-width:768px){.hub-nowlayer{left:8.25rem}}
+.hub-now{position:absolute;top:-.375rem;bottom:-.375rem;width:2px;margin-left:-1px;border-radius:2px;background:var(--foreground-primary);left:calc(var(--now,12) / 24 * 100%);pointer-events:none}
+/* benefits, numbers, testimonial */
+.hub-section{padding-block:var(--section-space)}
+.hub-band{padding-block:0}
+.hub-grid3{display:grid;gap:.75rem;margin-top:2rem}
+@media (min-width:768px){.hub-grid3{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:3rem}}
+.hub-benefit{padding:1.5rem 1.25rem}
+@media (min-width:1024px){.hub-benefit{padding:1.75rem 1.5rem}}
+@media (min-width:80rem){.hub-benefit h3{font-size:1.5rem;line-height:1.33333}}
+.hub-benefit-icon{display:block;margin-bottom:.75rem}
+.hub-benefit-icon svg{width:1.5rem;height:1.5rem}
+.hub-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid var(--border)}
+@media (min-width:768px){.hub-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hub-stat{display:flex;flex-direction:column-reverse;gap:.25rem;padding:1.5rem 1rem}
+.hub-stat+.hub-stat{box-shadow:inset 1px 0 0 var(--border)}
+@media (max-width:767px){.hub-stat:nth-child(3){box-shadow:none}.hub-stat:nth-child(n+3){border-top:1px solid var(--border)}}
+@media (min-width:768px){.hub-stat{padding:2.5rem 1.5rem}}
+
+.hub-dial-sweep{transform-box:view-box;transform-origin:960px 1260px;animation:hub-dial-turn 22s ease-in-out infinite alternate}
+.hub-dial-breathe{animation:hub-dial-breathe 9s ease-in-out infinite alternate}
+@keyframes hub-dial-turn{from{transform:rotate(25deg)}to{transform:rotate(155deg)}}
+@keyframes hub-dial-breathe{from{opacity:.8}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.hub-dial-sweep,.hub-dial-breathe{animation:none}}
+.hub-quote{max-width:44rem;margin-inline:auto;padding:2rem 1.5rem;border:1px dashed color-mix(in oklab, var(--foreground-primary) 22%, transparent);background:none;box-shadow:none}
+@media (min-width:768px){.hub-quote{padding:3rem}}

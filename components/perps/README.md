@@ -20,3 +20,11 @@ Perps only. Never use these styles, buttons, accents or motion for another brand
 | [Volume card](./volume-card/) | draft |  | [open](./volume-card/index.html) |
 
 All of them are in the [gallery](../../gallery/index.html).
+
+## Site pages vs. social templates
+
+**For site pages** (these are on the live tradeifyperps.co and match it): `product-switcher`, `header`, `hero`, `get-funded`, `pricing`, `markets`, `final-cta`, `footer`. Every page loads `_shared/interactions.js`, which runs the live interactions (glow button light, pricing toggles and card flip, tips, mobile menu, markets reveal and list).
+
+**Social templates only** (from the Perps design system / Figma asset kit, not used on the live site): `pill`, `overline`, `feature-list`, `stat-card`, `market-card`, `ticker-chip`, `payout-card`, `volume-card`, `testimonial`, `social-post`. Don't put these on a site page: the live site has no pill overlines, kickers or sparkline cards.
+
+The live stylesheet (`_shared/live.css`) is a snapshot. The site redeploys often; if a captured section looks wrong, re-capture the stylesheet first (2026-12-29: a deploy added the phone hero height rule).

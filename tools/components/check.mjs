@@ -67,7 +67,19 @@ const scan = () => {
     const el = n.parentElement;
     if (!n.textContent.trim() || !shown(el) || clipped(el) || el.closest('#hub-font-note,script,style,noscript')) continue;
     const range = document.createRange(); range.selectNodeContents(n);
-    for (const b of range.getClientRects()) if (b.width > 1 && b.height > 1) boxes.push({ t: n.textContent.trim().slice(0, 28), el, x: b.left, y: b.top + scrollY, r: b.right, b: b.bottom + scrollY });
+    // Text scrolled inside a box that hides overflow (a ticker, a carousel) is cut at that box's edge.
+    let clip = null;
+    for (let a = el; a && a !== document.body; a = a.parentElement) {
+      const cs = getComputedStyle(a);
+      if (cs.overflowX === 'visible' && cs.overflowY === 'visible') continue;
+      const r = a.getBoundingClientRect();
+      clip = clip ? { l: Math.max(clip.l, r.left), t: Math.max(clip.t, r.top), r: Math.min(clip.r, r.right), b: Math.min(clip.b, r.bottom) } : { l: r.left, t: r.top, r: r.right, b: r.bottom };
+    }
+    for (const b0 of range.getClientRects()) {
+      const b = clip ? { left: Math.max(b0.left, clip.l), top: Math.max(b0.top, clip.t), right: Math.min(b0.right, clip.r), bottom: Math.min(b0.bottom, clip.b) } : b0;
+      const w = b.right - b.left, h = b.bottom - b.top;
+      if (w > 1 && h > 1) boxes.push({ t: n.textContent.trim().slice(0, 28), el, x: b.left, y: b.top + scrollY, r: b.right, b: b.bottom + scrollY });
+    }
   }
   const over = new Set();
   for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) {

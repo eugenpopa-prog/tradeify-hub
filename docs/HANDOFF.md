@@ -61,6 +61,9 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | A space next to a number vanished ("90/10split"): in a flex row, loose text beside a `hub-num` span loses its leading or trailing space. | Wrap the text next to a number in its own `<span>` (or use a non-breaking space). Check the rendered text, not the source. |
 | The owner kept having to ask "double check". | Do the resize, tap, hover and font checks before saying it's done, and say what couldn't be checked. |
 | Said every width passed while the check had flagged a real overlap. | Read every flagged line and the end of the output. A script that stops early has not passed. |
+| A test page used design-system social pieces (pill overline, kickers, sparkline cards) that the live site never shows, and static buttons with none of the live interactions. | Build site pages only from components captured from the live site. Load `_shared/interactions.js`. Test hover, toggles, flips, tips, menus and dialogs against live, not just layout. |
+| The live stylesheet snapshot went stale after a deploy, so a new section collapsed on phones (hero photo 0 px tall). | When a captured section looks wrong, re-capture the stylesheet from the live page before patching anything. |
+| A CSS trimming script split selectors at escaped commas (`\,` inside class names) and dropped rules. | Split selectors only at unescaped commas; compare the trimmed page with the full one at every width. |
 | An artifact had been edited and made public between two saves. | Fetch the current version and sharing state before every save. Compare, and keep changes that aren't yours. |
 | Several rounds spent on invented visuals. | Look at live and at strong references first, then show one idea that says something about the content. |
 
