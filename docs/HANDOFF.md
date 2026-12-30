@@ -37,6 +37,7 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | Component checks and pictures | `tools/components/check.mjs` and the **Component checks** GitHub workflow |
 | Fonts (Tradeify Metric for numbers, download links) | `docs/fonts.md` |
 | Real numbers: data file, apply script, how to refresh | `docs/numbers.md` |
+| 8 Reasons prototype, synced with the homepage on December 30, 2026 (from Long Form V1, v78 ZIP) | Artifact `baf950df-8133-48a2-8901-4f6460617e50` ("8 Reasons to Choose Tradeify"), owner-only until shared. Source ZIP: `Tradeify-Long-Form-V1-V2-Sites-v78` in Eugen's Downloads. |
 | Live sections (pricing, offer banner, menu link, payout figure): rule, data file, checks | `docs/live-sections.md`, `data/futures-live.json`, `tools/live/` |
 | Motion: every animation, its timing and file; motion tokens; ideas from the Terminal landing | `docs/motion.md` |
 
@@ -63,6 +64,11 @@ Read this at the start of a new chat about Tradeify pages or components. Last up
 | A saved prototype carried licensed fonts as base64 (in CSS and in JS `FontFace` calls) and a first-paint copy of the page with old sale codes. | Before adding a saved page to the hub, search it for `font/woff`, `FontFace`, sale codes and "% off", including text the app later replaces. |
 | A space next to a number vanished ("90/10split"): in a flex row, loose text beside a `hub-num` span loses its leading or trailing space. | Wrap the text next to a number in its own `<span>` (or use a non-breaking space). Check the rendered text, not the source. |
 | tradeify.co/8-reasons shipped with copied pricing: 7 of 16 plan buttons were retired, old Growth prices, Terminal "Sold Out", $480M+ instead of $500M+, and "Get funded" sent people to the homepage without campaign tags. | Treat pricing, the offer banner, the menu link and the payout figure as live sections: take them from the homepage. Run `tools/live/check.mjs` before handoff and `tools/live/compare.mjs` on the live page before confirming. |
+| The 8 Reasons prototype kept November's countdown top bar after the promo ended. It hid the product tabs on desktop, left an empty green block on tablet, and still said "Tradeify FX" and code NOV. | The top bar is a live section: match the homepage at 1440, 992, 768 and 390 (see live-sections.md, Header). `tools/live/check.mjs` now flags ended offers, the countdown bar and old tab labels. |
+| Called Miami "retired" because its old plan links were dead. It was live with new links. | Read the homepage pricing data (`tradeifyPricingABTestBPlanData`), not the links. |
+| Copy still said "Growth" and "35% once funded" after the plan became Growth Gauntlet (40%). | Plan names and rules in the copy are a live section. Recheck them whenever pricing changes. |
+| Menu links wrapped onto two lines and touched "Sign in" at 992–1279 px. | 13px links, `white-space: nowrap`, 12px gaps at that range. Check the gap to "Sign in". |
+| The pricing frame in the artifact viewer showed a system font: a blocked `@font-face` beat the local one. | Rename the remote `@font-face` families and point them at fonts the page already embeds (live-sections.md, step 4). |
 | The owner kept having to ask "double check". | Do the resize, tap, hover and font checks before saying it's done, and say what couldn't be checked. |
 | Said every width passed while the check had flagged a real overlap. | Read every flagged line and the end of the output. A script that stops early has not passed. |
 | A test page used design-system social pieces (pill overline, kickers, sparkline cards) that the live site never shows, and static buttons with none of the live interactions. | Build site pages only from components captured from the live site. Load `_shared/interactions.js`. Test hover, toggles, flips, tips, menus and dialogs against live, not just layout. |

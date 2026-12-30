@@ -49,6 +49,8 @@ function read() {
     pricingText: ptext,
     planLinks: pricing ? [...pricing.querySelectorAll('a[href*="plan_id="]')].map((a) => new URL(a.href).searchParams.get('plan_id')) : [],
     menuCta: links.filter((l) => /get funded|^pricing$/i.test(l.text)).map((l) => l.href),
+    fxTab: (links.find((l) => /tradeifyfx\.co/.test(l.href) && l.text && l.text.length < 24) || {}).text?.replace(/\bNew\b/, '').trim() || null,
+    countdown: !!document.querySelector('#tf-cd:not([hidden]), .tf-rail-cd') && [...document.querySelectorAll('#tf-cd, .tf-rail-cd')].some((e) => e.getBoundingClientRect().height > 0),
   };
 }
 
@@ -105,6 +107,9 @@ try {
 
     const homeLinks = pg.menuCta.filter((h) => /tradeify\.co\/?#pricing$|^\/#pricing$/.test(h));
     row('Menu "Get funded" link', !(pg.hasPricing && homeLinks.length), pg.hasPricing && homeLinks.length ? `goes to ${homeLinks[0]}: the homepage, and drops campaign tags. Should be #pricing on this page.` : `goes to ${pg.menuCta[0] ?? 'not found'}`);
+
+    row('Product tab label', !pg.fxTab || pg.fxTab === home.fxTab, `page "${pg.fxTab ?? 'none'}", homepage "${home.fxTab ?? 'none'}"`);
+    row('Top bar has no countdown (like the homepage)', pg.countdown === home.countdown, `page ${pg.countdown ? 'shows a countdown' : 'no countdown'}, homepage ${home.countdown ? 'shows a countdown' : 'no countdown'}`);
 
     const norm = (t) => t.split(/\s[·|–-]\s/)[0].trim().toLowerCase();
     const lev = (a, b) => { const d = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { let prev = d[0]; d[0] = i; for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; } } return d[b.length]; };

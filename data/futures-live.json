@@ -35,26 +35,53 @@
       "what": "Total paid out (for example $500M+).",
       "use": "The paid_out value in data/futures-numbers.json, through data-num=\"paid_out\". Never type it by hand.",
       "repo_stand_ins": []
+    },
+    "header": {
+      "what": "The top bar: product tabs, offer line and the \"Use code\" chip, plus the menu under it.",
+      "use": "The homepage layout at every width. Desktop (992+): one 55px row with the tabs left, the offer in the middle and the code chip right. Tablet (480-991): tabs fill the row in equal columns, offer line and code chip under them. Phone (<480): tabs, then a scrolling offer line and the code chip. No countdown unless the homepage shows one.",
+      "tabs": [
+        "Futures",
+        "Perps",
+        "Forex"
+      ],
+      "repo_stand_ins": [
+        "standard-shell"
+      ]
+    },
+    "plan_copy": {
+      "what": "Plan names and rules written in the page copy (reason cards, FAQ, comparisons).",
+      "use": "Same names and numbers as the homepage pricing data. Check them whenever pricing changes: a renamed plan or a changed consistency rule makes the copy wrong even when the pricing section is right.",
+      "repo_stand_ins": []
     }
   },
   "exceptions": "A page can differ from the homepage only with Tradeify's written ok. Mark the section with data-live-exception=\"<section>: <who approved, where, date>\", e.g. data-live-exception=\"offer_banner: Josh, #tradeify-marketing-design, 2027-01-05\".",
   "plans": {
-    "source": "Cassel's QA of tradeify.co/8-reasons against the homepage, 2026-12-30",
+    "source": "tradeify.co pricing data (window.tradeifyPricingABTestBPlanData and tradeifyPricingABTestBSettings), read 2026-12-30",
     "active": [
       "Growth Gauntlet",
       "Select",
-      "Lightning"
+      "Lightning",
+      "Miami"
     ],
     "retired": [
       "Growth (the old plan, replaced by Growth Gauntlet)"
     ],
     "to_confirm": [
-      "Miami: the 8-reasons Miami buttons say discontinued; the homepage still names Miami. Check before using.",
-      "Advanced: named on the homepage, not in the hub yet."
+      "Lightning consistency: homepage shows 20%; older copy says 20% / 25% / 30% by payout. Confirm with Tradeify."
     ],
     "platforms_offered": [
-      "Tradeify Terminal"
-    ]
+      "Tradovate",
+      "Tradeify Terminal",
+      "Tradesea (Select, Lightning)",
+      "WealthCharts (Select, Lightning)"
+    ],
+    "facts": {
+      "growth_gauntlet": "One day to pass, up to 5 payouts. Funded payout consistency 40%. No consistency rule in the test.",
+      "select": "40% consistency in the evaluation, none once funded. Daily payouts.",
+      "lightning": "Instant funded. 20% consistency.",
+      "miami": "Static drawdown, no consistency rule, anytime payouts. Default tab on the homepage (Dec 30)."
+    },
+    "note": "Miami was briefly marked retired after the 8-reasons QA: its old plan links were dead, but the plan itself is live with new links. Dead links mean old IDs, not a retired plan. Check the homepage data, never the links."
   },
   "max_age_days": 14
 }

@@ -93,6 +93,32 @@ for (const abs of files) {
     }
   }
 
+  // 2d2. Offer banner that has already ended (a stale promo left in the page).
+  for (const m of html.matchAll(/data-(?:promo-expires|end)=["'](\d{4}-\d{2}-\d{2}T[\d:.]+Z?)["']/g)) {
+    if (Date.parse(m[1]) < Date.now()) fail(rel, `has an offer that ended on ${m[1]}. Use the homepage banner as it is today.`);
+  }
+
+  // 2d3. Header: the homepage has no countdown version of the top bar. The old one hid the product tabs on desktop
+  // and left an empty block on tablet (8 Reasons, Dec 2026).
+  if (isPage && (/class=["'][^"']*\btf-rail-promo\b/.test(html) || /\bid=["']tf-cd["']/.test(html)) && !/data-live-exception=["']header:/i.test(html)) {
+    warn(rel, 'uses the countdown version of the top bar (tf-rail-promo / #tf-cd). The homepage shows product tabs, offer line and code chip instead. See docs/live-sections.md (Header).');
+  }
+
+  // 2d4. Product tab labels must match the homepage (data/futures-live.json, sections.header.tabs).
+  const tabs = live.sections.header?.tabs || [];
+  for (const m of html.matchAll(/<a\b[^>]*href=["'][^"']*tradeifyfx\.co[^"']*["'][^>]*>([\s\S]{0,300}?)<\/a>/g)) {
+    const label = m[1].replace(/<[^>]+>/g, ' ').replace(/\bNew\b/g, ' ').replace(/\s+/g, ' ').trim();
+    if (label && label.length < 30 && tabs.length && !tabs.includes(label) && /^Tradeify FX$/i.test(label)) {
+      fail(rel, `product tab says "${label}", the homepage says "${tabs[2] || 'Forex'}".`);
+    }
+  }
+
+  // 2d5. Plan names in the copy: the old "Growth" plan is now "Growth Gauntlet".
+  if (isPage && (brand === 'futures' || pageArg)) {
+    const old = [...text.matchAll(/\bGrowth\b(?!\s+Gauntlet)(?!\s+(?:Sans|Display|page|journey))(?!,\s*Advanced)/g)].length;
+    if (old) warn(rel, `names the old "Growth" plan ${old} time(s) in the copy. The homepage sells "Growth Gauntlet": check plan names and rules (data/futures-live.json, plans). Legal disclosures can keep their wording.`);
+  }
+
   // 2e. Tab title almost the same as the main heading, but not quite: likely a typo (catches "8 Reason" vs "8 Reasons").
   const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1];
   const h1 = (html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || [])[1];
