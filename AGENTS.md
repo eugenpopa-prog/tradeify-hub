@@ -22,3 +22,7 @@ Every animation is listed in [docs/motion.md](docs/motion.md) with its timing an
 ## Real numbers
 
 Components take real figures from `data/<brand>-numbers.json` through `data-num`. Refresh the file and run `tools/numbers/apply.mjs` before building an artifact. See [docs/numbers.md](docs/numbers.md).
+
+## Live sections
+
+Pricing, the top offer banner, the menu "Get funded" link and the payout figure always match the tradeify.co homepage, unless Tradeify says otherwise in writing (Josh, December 30, 2026). Pages use stand-ins and point to the homepage pieces; never copy plan links, prices or codes. Run `node tools/live/check.mjs` before handoff. See [docs/live-sections.md](docs/live-sections.md).

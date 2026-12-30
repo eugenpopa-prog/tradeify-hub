@@ -1,5 +1,7 @@
 # Futures · Price
 
+> **Live section.** On a real page, pricing comes from the homepage pricing section and stays in sync with it (Josh, December 30, 2026: unless Tradeify says otherwise). This component is a stand-in for design and previews. Don't ship its plans, prices or plan links. See [docs/live-sections.md](../../../docs/live-sections.md).
+
 **Status: draft** · Brand: Futures only · Updated 2026-12-29
 
 - Preview: [index.html](./index.html). Serve the repo over localhost (for example `python3 -m http.server`) and open it.

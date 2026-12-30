@@ -25,7 +25,7 @@ const card = (c) => {
   return `<li class="card" data-brand="${c.brand}" data-status="${c.status}">
   <a class="thumb" href="${dir}${esc(c.preview)}">${c.hasShot ? `<img src="${dir}shots/desktop.png" alt="" loading="lazy">` : '<span>No picture yet</span>'}</a>
   <div class="meta"><h3><a href="${dir}${esc(c.preview)}">${esc(c.title)}</a></h3>
-  <p><span class="status s-${c.status}">${c.status}</span>${core}</p>
+  <p><span class="status s-${c.status}">${c.status}</span>${core}${c.live ? `<span class="live" title="Stand-in. On a real page this comes from the tradeify.co homepage.">Live: ${esc(c.live)} from homepage</span>` : ''}</p>
   <p class="links"><a href="${dir}README.md">Note</a> · <a href="${dir}shots/desktop.png">Desktop</a> · <a href="${dir}shots/mobile.png">Mobile</a></p></div>
 </li>`;
 };
@@ -56,6 +56,7 @@ section{max-width:1240px;margin:auto;padding:8px 24px 32px}h2{font-size:20px;mar
 .status,.core{font-size:12px;border-radius:999px;padding:2px 8px;border:1px solid var(--line)}
 .s-approved{background:#123d22;border-color:#1f6b3a;color:#b9f3c9}.s-draft{background:#3a3212;border-color:#6b5a1f;color:#f3e3b9}.s-outdated{background:#3d1a1a;border-color:#6b2a2a;color:#f3c0c0}
 .core{color:var(--mut)}
+.live{font-size:12px;border-radius:999px;padding:2px 8px;border:1px solid #1f4f6b;background:#12303d;color:#b9e3f3}
 .hide{display:none}
 </style></head><body>
 <header><h1>Tradeify components</h1>

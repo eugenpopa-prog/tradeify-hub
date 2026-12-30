@@ -1,5 +1,7 @@
 # Futures Pricing v2
 
+> **Live section.** On a real page, pricing comes from the homepage pricing section and stays in sync with it (Josh, December 30, 2026: unless Tradeify says otherwise). This component is a stand-in for design and previews. Don't ship its plans, prices or plan links. See [docs/live-sections.md](../../../docs/live-sections.md).
+
 The "Choose your account" pricing prototype ("Pricing Options Updates + Mobile"). It shows option B: plan tabs (Growth Gauntlet, Select, Lightning, Miami), a platform picker, an account-size slider, the evaluation and funded rules, and a summary card with the price, bundle switch and checkout button.
 
 [Tradeify-Futures-Pricing-v2.html](./Tradeify-Futures-Pricing-v2.html) is one file: images, styles and the app script are inside it. It needs no network except for the checkout links (app-f.tradeify.co). Serve it over localhost or HTTPS and open it directly.

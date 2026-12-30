@@ -36,3 +36,4 @@ Use MIS-104 as a clean-start exercise. Give a colleague or Claude/Codex the Perp
 ## QA
 
 - [Resizes and taps](docs/qa-resize-and-tap.md): widths to check and a console check for buttons that something covers.
+- [Live sections](docs/live-sections.md): pricing, the offer banner, the menu link and the payout figure always match the tradeify.co homepage. Checks: `tools/live/check.mjs` and `tools/live/compare.mjs`.

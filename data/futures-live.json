@@ -1,0 +1,87 @@
+{
+  "brand": "futures",
+  "checked": "2026-12-30",
+  "rule": "Josh Rodin, 2026-12-30: the plans/pricing section and the top banner discount are always synced with the homepage, unless Tradeify says otherwise. An exception needs a written ok from Tradeify, recorded on the page with data-live-exception (see docs/live-sections.md).",
+  "note": "Live sections: parts of a landing page that must always match the tradeify.co homepage. The repo never holds its own copy of them. Pages show a stand-in, and the handoff tells the developer to use the homepage piece. No sale prices, codes, deadlines or checkout links here. See docs/live-sections.md.",
+  "home": "https://tradeify.co/",
+  "sections": {
+    "pricing": {
+      "what": "The plans and pricing section (\"Choose your account\").",
+      "use": "The homepage pricing section (Webflow component), with its own plan buttons. Never rebuild it or copy plan links. Josh's rule: always synced with the homepage unless Tradeify says otherwise.",
+      "repo_stand_ins": [
+        "pricing-v2",
+        "pricing-01",
+        "pricing-02",
+        "pricing-03",
+        "pricing-04",
+        "price"
+      ]
+    },
+    "offer_banner": {
+      "what": "The promo banner at the top of the page (discount, code, end date).",
+      "use": "The homepage banner, as it is that day: same discount, code and end date. Josh's rule: always synced with the homepage unless Tradeify says otherwise.",
+      "repo_stand_ins": [
+        "standard-shell"
+      ]
+    },
+    "menu_cta": {
+      "what": "\"Get funded\" and \"Pricing\" in the top menu.",
+      "use": "On a page with its own pricing section: #pricing on the same page, so campaign tags stay. On a page without one: the homepage pricing link, with the campaign tags passed on.",
+      "repo_stand_ins": [
+        "standard-shell"
+      ]
+    },
+    "payout_figure": {
+      "what": "Total paid out (for example $500M+).",
+      "use": "The paid_out value in data/futures-numbers.json, through data-num=\"paid_out\". Never type it by hand.",
+      "repo_stand_ins": []
+    },
+    "header": {
+      "what": "The top bar: product tabs, offer line and the \"Use code\" chip, plus the menu under it.",
+      "use": "The homepage layout at every width. Desktop (992+): one 55px row with the tabs left, the offer in the middle and the code chip right. Tablet (480-991): tabs fill the row in equal columns, offer line and code chip under them. Phone (<480): tabs, then a scrolling offer line and the code chip. No countdown unless the homepage shows one.",
+      "tabs": [
+        "Futures",
+        "Perps",
+        "Forex"
+      ],
+      "repo_stand_ins": [
+        "standard-shell"
+      ]
+    },
+    "plan_copy": {
+      "what": "Plan names and rules written in the page copy (reason cards, FAQ, comparisons).",
+      "use": "Same names and numbers as the homepage pricing data. Check them whenever pricing changes: a renamed plan or a changed consistency rule makes the copy wrong even when the pricing section is right.",
+      "repo_stand_ins": []
+    }
+  },
+  "exceptions": "A page can differ from the homepage only with Tradeify's written ok. Mark the section with data-live-exception=\"<section>: <who approved, where, date>\", e.g. data-live-exception=\"offer_banner: Josh, #tradeify-marketing-design, 2027-01-05\".",
+  "plans": {
+    "source": "tradeify.co pricing data (window.tradeifyPricingABTestBPlanData and tradeifyPricingABTestBSettings), read 2026-12-30",
+    "active": [
+      "Growth Gauntlet",
+      "Select",
+      "Lightning",
+      "Miami"
+    ],
+    "retired": [
+      "Growth (the old plan, replaced by Growth Gauntlet)"
+    ],
+    "to_confirm": [
+      "Lightning consistency: homepage shows 20%; older copy says 20% / 25% / 30% by payout. Confirm with Tradeify."
+    ],
+    "platforms_offered": [
+      "Tradovate",
+      "Tradeify Terminal",
+      "Tradesea (Select, Lightning)",
+      "WealthCharts (Select, Lightning)"
+    ],
+    "facts": {
+      "growth_gauntlet": "One day to pass, up to 5 payouts. Funded payout consistency 40%. No consistency rule in the test.",
+      "select": "40% consistency in the evaluation, none once funded. Daily payouts.",
+      "lightning": "Instant funded. 20% consistency.",
+      "miami": "Static drawdown, no consistency rule, anytime payouts. Default tab on the homepage (Dec 30)."
+    },
+    "note": "Miami was briefly marked retired after the 8-reasons QA: its old plan links were dead, but the plan itself is live with new links. Dead links mean old IDs, not a retired plan. Check the homepage data, never the links."
+  },
+  "max_age_days": 14
+}
