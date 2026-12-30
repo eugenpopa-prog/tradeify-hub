@@ -12,6 +12,8 @@ Real figures live in one data file per brand: `data/futures-numbers.json` (Perps
 
 A scheduled job compares the file with tradeify.co on January 2, 2027. It asks before changing any number.
 
+Plans, the offer banner and the menu link are tracked in `data/futures-live.json`: see [live-sections.md](live-sections.md).
+
 ## Rules
 
 - **Full prices only.** No sale prices, codes, struck-out prices or deadlines. Prices are snapshots.

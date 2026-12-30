@@ -4,7 +4,7 @@
 name: Component checks
 on:
   pull_request:
-    paths: ['components/**', 'pages/**', 'tools/components/**', 'gallery/**']
+    paths: ['components/**', 'pages/**', 'tools/components/**', 'tools/live/**', 'data/**', 'gallery/**']
   workflow_dispatch:
     inputs:
       commit_shots:
@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Live sections (pricing, offer banner, menu link, payout figure)
+        run: node tools/live/check.mjs
       - name: Install Playwright
         working-directory: tools/components
         run: npm install && npx playwright install --with-deps chromium

@@ -30,6 +30,7 @@ New pages go in `pages/<brand>/<page-name>/index.html`. Keep the header and foot
 5. Content:
    - Numbers (prices, payouts, stats, table values) use Tradeify Metric, falling back to Mona Sans: give them the `hub-num` class or use the brand's `numbers.css` selectors.
    - Full prices only. No sale prices, codes or "% off" in the repo. Prices are snapshots: check them against production.
+   - **Live sections:** pricing, the offer banner, the menu "Get funded" link and the payout figure always come from the homepage (Josh's rule, unless Tradeify says otherwise). Keep the starter's `#pricing` slot and links, use `data-num` for figures, and never copy plan links. See [live-sections.md](live-sections.md).
    - No customer images, trader photos or payout certificates in the repo. Load approved images from the production CDN.
    - Short, plain copy, in sentence case.
 6. Decorative layers (glows, gradients, textures) get `pointer-events: none`.
@@ -42,7 +43,13 @@ cd tools/components
 node check.mjs --page pages/<brand>/<page-name>/index.html --shots
 ```
 
-This runs the [resize and tap check](qa-resize-and-tap.md) at every width: overlapping text, sideways scrolling, blocked taps, fonts that didn't load, and numbers not in Tradeify Metric. It also saves desktop and mobile pictures next to the page.
+Then the live sections check (no install needed):
+
+```sh
+node tools/live/check.mjs --page pages/<brand>/<page-name>/index.html --strict
+```
+
+The first command runs the [resize and tap check](qa-resize-and-tap.md) at every width: overlapping text, sideways scrolling, blocked taps, fonts that didn't load, and numbers not in Tradeify Metric. It also saves desktop and mobile pictures next to the page.
 
 Then:
 
@@ -59,6 +66,7 @@ In the pull request, say:
 - what the page is, its brand and its sections, with the components used
 - what matched live, at which widths
 - what you couldn't check, and why
+- which live sections the page uses (pricing, offer banner, menu link, payout figure) and that they must come from the homepage, plus any written exception
 - any open decisions
 
 Add a line to [HANDOFF.md](HANDOFF.md) when the work taught something new.

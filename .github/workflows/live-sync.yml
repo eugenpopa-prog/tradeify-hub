@@ -1,0 +1,35 @@
+# Compares the tradeify.co homepage with the hub's data files every Monday, and fails if they drifted
+# (payout figure, plans). Run it by hand with a page URL to compare a live landing page with the homepage
+# (offer banner, pricing, plan buttons, menu link, payout figure, tab title).
+# Read only: never clicks, never opens checkout links, never changes files. See docs/live-sections.md.
+name: Live sync
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      page:
+        description: Live landing page to compare with the homepage (for example https://tradeify.co/8-reasons). Empty = homepage only.
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        working-directory: tools/components
+        run: npm install && npx playwright install --with-deps chromium
+      - name: Data files fresh enough
+        run: node tools/live/check.mjs --strict
+      - name: Compare with tradeify.co
+        env:
+          PAGE: ${{ inputs.page }}
+        run: |
+          if [ -n "$PAGE" ]; then node tools/live/compare.mjs "$PAGE"; else node tools/live/compare.mjs --home-only; fi

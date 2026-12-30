@@ -1,5 +1,7 @@
 # Standard Futures header and footer
 
+> **Live section: menu link.** On a page with its own pricing section, "Get funded" and "Pricing" go to `#pricing` on that page, so visitors and campaign tags stay. The Futures starter does this already. Production also shows the homepage offer banner above this header. See [docs/live-sections.md](../../../docs/live-sections.md).
+
 The approved non-seasonal version. [Review both together](https://tradeify-futures-standard-shell.eugenpopa.chatgpt.site). It replaced the holiday header and footer, which were removed on December 29, 2026 because they carried the December sale.
 
 - [Header only](./Tradeify-Futures-Standard-Header.html): regular logo from the Futures design system, product links, original navigation and mobile menu, and the approved Get funded glow. No seasonal promotion.

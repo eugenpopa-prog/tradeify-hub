@@ -1,0 +1,60 @@
+{
+  "brand": "futures",
+  "checked": "2026-12-30",
+  "rule": "Josh Rodin, 2026-12-30: the plans/pricing section and the top banner discount are always synced with the homepage, unless Tradeify says otherwise. An exception needs a written ok from Tradeify, recorded on the page with data-live-exception (see docs/live-sections.md).",
+  "note": "Live sections: parts of a landing page that must always match the tradeify.co homepage. The repo never holds its own copy of them. Pages show a stand-in, and the handoff tells the developer to use the homepage piece. No sale prices, codes, deadlines or checkout links here. See docs/live-sections.md.",
+  "home": "https://tradeify.co/",
+  "sections": {
+    "pricing": {
+      "what": "The plans and pricing section (\"Choose your account\").",
+      "use": "The homepage pricing section (Webflow component), with its own plan buttons. Never rebuild it or copy plan links. Josh's rule: always synced with the homepage unless Tradeify says otherwise.",
+      "repo_stand_ins": [
+        "pricing-v2",
+        "pricing-01",
+        "pricing-02",
+        "pricing-03",
+        "pricing-04",
+        "price"
+      ]
+    },
+    "offer_banner": {
+      "what": "The promo banner at the top of the page (discount, code, end date).",
+      "use": "The homepage banner, as it is that day: same discount, code and end date. Josh's rule: always synced with the homepage unless Tradeify says otherwise.",
+      "repo_stand_ins": [
+        "standard-shell"
+      ]
+    },
+    "menu_cta": {
+      "what": "\"Get funded\" and \"Pricing\" in the top menu.",
+      "use": "On a page with its own pricing section: #pricing on the same page, so campaign tags stay. On a page without one: the homepage pricing link, with the campaign tags passed on.",
+      "repo_stand_ins": [
+        "standard-shell"
+      ]
+    },
+    "payout_figure": {
+      "what": "Total paid out (for example $500M+).",
+      "use": "The paid_out value in data/futures-numbers.json, through data-num=\"paid_out\". Never type it by hand.",
+      "repo_stand_ins": []
+    }
+  },
+  "exceptions": "A page can differ from the homepage only with Tradeify's written ok. Mark the section with data-live-exception=\"<section>: <who approved, where, date>\", e.g. data-live-exception=\"offer_banner: Josh, #tradeify-marketing-design, 2027-01-05\".",
+  "plans": {
+    "source": "Cassel's QA of tradeify.co/8-reasons against the homepage, 2026-12-30",
+    "active": [
+      "Growth Gauntlet",
+      "Select",
+      "Lightning"
+    ],
+    "retired": [
+      "Growth (the old plan, replaced by Growth Gauntlet)"
+    ],
+    "to_confirm": [
+      "Miami: the 8-reasons Miami buttons say discontinued; the homepage still names Miami. Check before using.",
+      "Advanced: named on the homepage, not in the hub yet."
+    ],
+    "platforms_offered": [
+      "Tradeify Terminal"
+    ]
+  },
+  "max_age_days": 14
+}
