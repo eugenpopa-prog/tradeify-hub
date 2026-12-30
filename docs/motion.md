@@ -24,7 +24,7 @@ In `components/futures/_shared/tokens.css`. Every Futures template loads this fi
 | Token | Value | Used for |
 |---|---|---|
 | `--tf-dur-fast` | .15s | Presses |
-| `--tf-dur-menu` | .2s | FAQ chevrons, menus |
+| `--tf-dur-menu` | .2s | Menus and chevrons (for new work) |
 | `--tf-dur` | .3s | Glow button parts (for new work) |
 | `--tf-ease-out` | cubic-bezier(.2,.8,.2,1) | Settling, sliding in |
 | `--tf-ease-snap` | cubic-bezier(.22,1,.36,1) | Quick snaps, header show and hide |
@@ -40,7 +40,6 @@ In `components/futures/_shared/tokens.css`. Every Futures template loads this fi
 | Nav button face | Header button | Hover | `all .2s cubic-bezier(0,.447,.25,1)` | Off | `header/futures-glow.css` |
 | Secondary button | `.tf-btn2` | Hover, focus | Colour change only | n/a | `_shared/buttons.css` |
 | Promo ticker | announcement-03 | Always | 40 s per loop, linear, moves half its width. Pauses on hover | Off | `announcement-03/style.css` |
-| FAQ chevron | faq-01, 02, 03 | Open, close | Rotates, `--tf-dur-menu` ease | Off | `faq-0x/style.css` (token) |
 | Card slider | testimonials-02, 03 | Arrow buttons | Browser smooth scroll | Jumps | `testimonials-0x/index.html` |
 
 All other templates are still. Many have a reduced-motion rule already, so motion can be added later without forgetting it.

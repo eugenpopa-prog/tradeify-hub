@@ -10,3 +10,7 @@ Two cards side by side: "What you get with Tradeify" (green, with checks and a G
 The Figma button carries sale wording; the hub uses plain "Get funded" (no sale wording). Glows are CSS approximations of the Figma vector glows.
 
 Placeholders: Tradeify logo (top of the green card). Futures only: not for Perps or FX.
+
+## Live match (2026-12-30)
+
+Rebuilt to match tradeify.co "We are not like other futures prop firms...", measured at 1440 and 393 px. Tick and cross icons come from the live site (`_shared/assets/tick.svg`, `cross.svg`). The live cards use a glow image; CSS gradients stand in for it. The live button says "Get funded - 30% OFF"; here it says "Get funded" (no sale wording in the hub).

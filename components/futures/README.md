@@ -54,9 +54,6 @@ All Futures motion, its timings and the motion tokens in `_shared/tokens.css` ar
 | [CTA 07](./cta-07/) | draft |  | [open](./cta-07/index.html) |
 | [CTA 08](./cta-08/) | draft |  | [open](./cta-08/index.html) |
 | [CTA 09](./cta-09/) | draft |  | [open](./cta-09/index.html) |
-| [FAQ 01](./faq-01/) | draft |  | [open](./faq-01/index.html) |
-| [FAQ 02](./faq-02/) | draft |  | [open](./faq-02/index.html) |
-| [FAQ 03](./faq-03/) | draft |  | [open](./faq-03/index.html) |
 | [Features 01](./features-01/) | draft |  | [open](./features-01/index.html) |
 | [Features 02](./features-02/) | draft |  | [open](./features-02/index.html) |
 | [Features 03](./features-03/) | draft |  | [open](./features-03/index.html) |
@@ -69,8 +66,6 @@ All Futures motion, its timings and the motion tokens in `_shared/tokens.css` ar
 | [Features 10](./features-10/) | draft |  | [open](./features-10/index.html) |
 | [Features 11](./features-11/) | draft |  | [open](./features-11/index.html) |
 | [Features 12](./features-12/) | draft |  | [open](./features-12/index.html) |
-| [Footer 01](./footer-01/) | draft |  | [open](./footer-01/index.html) |
-| [Footer 02](./footer-02/) | draft |  | [open](./footer-02/index.html) |
 | [Hero 01](./hero-01/) | draft |  | [open](./hero-01/index.html) |
 | [Hero 02](./hero-02/) | draft |  | [open](./hero-02/index.html) |
 | [Hero 03](./hero-03/) | draft |  | [open](./hero-03/index.html) |

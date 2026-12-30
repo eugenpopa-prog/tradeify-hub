@@ -47,3 +47,7 @@ body { margin:0; background:var(--surface,#08080a); color:var(--ink,#f0edec); fo
 /* Solid green step pill, as on tradeify.co ("Today" in How it works). */
 .tf-pill-solid.tf-pill-solid { display:inline-block; padding:6px 10px; border:0; border-radius:100px; background:#00ff51;
   font:500 14px/14px var(--font-sans); color:#04050a; white-space:nowrap; }
+
+/* Real Tradeify Futures logo in a template's logo slot (from tradeify.co). Keeps the slot's width. */
+.tf-logo-slot.tf-logo-slot { display:block; height:auto; padding:0; border:0; background:none; }
+.tf-logo-slot img { display:block; width:100%; height:auto; }
