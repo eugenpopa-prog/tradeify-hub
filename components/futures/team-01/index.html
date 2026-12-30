@@ -9,35 +9,72 @@
 <link rel="stylesheet" href="../_shared/components.css">
 <link rel="stylesheet" href="../_shared/numbers.css">
 <link rel="stylesheet" href="../_shared/fit.css">
+<link rel="stylesheet" href="../_shared/buttons.css">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 <section class="ft-team-01" aria-labelledby="ft-team-01-title">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="ftt-c"><circle cx="12" cy="12" r="12"/></clipPath>
+<symbol id="ftt-us" viewBox="0 0 24 24"><g clip-path="url(#ftt-c)"><rect width="24" height="24" fill="#fff"/><g fill="#d22f27"><rect y="0" width="24" height="2.6"/><rect y="5.2" width="24" height="2.6"/><rect y="10.4" width="24" height="2.6"/><rect y="15.6" width="24" height="2.6"/><rect y="20.8" width="24" height="3.2"/></g><rect width="12" height="13" fill="#1e3a8a"/><g fill="#fff"><circle cx="3" cy="3" r=".8"/><circle cx="7" cy="3" r=".8"/><circle cx="5" cy="6" r=".8"/><circle cx="9" cy="6" r=".8"/><circle cx="3" cy="9" r=".8"/><circle cx="7" cy="9" r=".8"/></g></g></symbol>
+<symbol id="ftt-uk" viewBox="0 0 24 24"><g clip-path="url(#ftt-c)"><rect width="24" height="24" fill="#1e3a8a"/><path d="M0 0l24 24M24 0L0 24" stroke="#fff" stroke-width="5"/><path d="M0 0l24 24M24 0L0 24" stroke="#d22f27" stroke-width="1.8"/><path d="M12 0v24M0 12h24" stroke="#fff" stroke-width="7"/><path d="M12 0v24M0 12h24" stroke="#d22f27" stroke-width="4"/></g></symbol>
+<symbol id="ftt-es" viewBox="0 0 24 24"><g clip-path="url(#ftt-c)"><rect width="24" height="24" fill="#c60b1e"/><rect y="6" width="24" height="12" fill="#ffc400"/></g></symbol>
+<symbol id="ftt-in" viewBox="0 0 24 24"><g clip-path="url(#ftt-c)"><rect width="24" height="8" fill="#ff9933"/><rect y="8" width="24" height="8" fill="#fff"/><rect y="16" width="24" height="8" fill="#138808"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="#000080" stroke-width=".9"/></g></symbol>
+<symbol id="ftt-fr" viewBox="0 0 24 24"><g clip-path="url(#ftt-c)"><rect width="8" height="24" fill="#0055a4"/><rect x="8" width="8" height="24" fill="#fff"/><rect x="16" width="8" height="24" fill="#ef4135"/></g></symbol>
+<symbol id="ftt-pt" viewBox="0 0 24 24"><g clip-path="url(#ftt-c)"><rect width="24" height="24" fill="#da291c"/><rect width="9.6" height="24" fill="#046a38"/><circle cx="9.6" cy="12" r="3.6" fill="#ffe900"/><circle cx="9.6" cy="12" r="2.2" fill="#da291c"/></g></symbol>
+</defs></svg>
   <div class="ft-team-01-top">
-    <div class="ft-team-01-map" aria-hidden="true"><span>Artwork: dotted world map with location tags (California, Florida, United Kingdom)</span></div>
+    <div class="ft-team-01-map">
+      <img class="ft-team-01-dots" src="./world-dots.svg" alt="" width="672" height="564">
+      <span class="ft-team-01-pin ft-team-01-pin--r" style="--x:4.8%;--y:46.6%"><i class="ft-team-01-dot"></i><span class="ft-team-01-tag"><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-us"/></svg>California</span></span>
+      <span class="ft-team-01-pin ft-team-01-pin--r" style="--x:28.4%;--y:50.5%"><i class="ft-team-01-dot"></i><span class="ft-team-01-tag"><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-us"/></svg>Florida</span></span>
+      <span class="ft-team-01-pin ft-team-01-pin--l" style="--x:69.5%;--y:25.4%"><i class="ft-team-01-dot"></i><span class="ft-team-01-tag"><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-uk"/></svg>United Kingdom</span></span>
+    </div>
     <div class="ft-team-01-text">
-      <div class="ft-team-01-head">
-        <h2 id="ft-team-01-title" class="ft-team-01-title"><span class="ft-team-01-accent">24/5 support</span> from a global team</h2>
-        <p class="ft-team-01-lead">Current response time?</p>
-      </div>
+      <ul class="ft-team-01-hellos" aria-label="Languages we speak">
+        <li><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-us"/></svg><span lang="en">Hello</span></li>
+        <li><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-es"/></svg><span lang="es">Hola</span></li>
+        <li><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-in"/></svg><span lang="hi">Namaste</span></li>
+        <li><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-fr"/></svg><span lang="fr">Bonjour</span></li>
+        <li><svg class="ft-team-01-flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#ftt-pt"/></svg><span lang="pt">Olá</span></li>
+      </ul>
+      <h2 id="ft-team-01-title" class="ft-team-01-title"><span class="ft-team-01-accent"><span data-num="support_hours">24/5</span> human support,</span> in any language</h2>
+      <p class="ft-team-01-lead">Talk to actual traders and resolve any issue in minutes.</p>
       <dl class="ft-team-01-stats">
-        <div class="ft-team-01-stat"><dt class="ft-team-01-label">Experts Worldwide</dt><dd class="ft-team-01-value"><span class="hub-num">30</span>+</dd></div>
-        <div class="ft-team-01-stat"><dt class="ft-team-01-label">Years Combined Trading Experience</dt><dd class="ft-team-01-value"><span class="hub-num">10</span>+</dd></div>
-        <div class="ft-team-01-stat"><dt class="ft-team-01-label">Experts Worldwide</dt><dd class="ft-team-01-value"><span class="hub-num">24/5</span></dd></div>
+        <div class="ft-team-01-stat"><dt>Experts Worldwide</dt><dd class="hub-num" data-num="experts">30+</dd></div>
+        <div class="ft-team-01-stat"><dt>Years Trading Experience</dt><dd class="hub-num" data-num="years">10+</dd></div>
       </dl>
+      <a class="tf-btn2 tf-btn2-lg ft-team-01-help" href="#">Get help</a>
     </div>
   </div>
-  <div class="ft-team-01-photos" aria-hidden="true">
-    <div class="ft-team-01-ph"><span>Team photo 1</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 2</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 3</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 4</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 5</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 6</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 7</span></div>
-    <div class="ft-team-01-ph"><span>Team photo 8</span></div>
+  <div class="ft-team-01-carousel">
+    <div class="ft-team-01-nav">
+      <button type="button" class="ft-team-01-arrow" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="ft-team-01-arrow" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <ul class="ft-team-01-track" aria-label="Our support team">
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-1"><span>Team photo 1</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Trader support · Florida</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-2"><span>Team photo 2</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Trader support · California</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-3"><span>Team photo 3</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Head of support · United Kingdom</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-4"><span>Team photo 4</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Trader support · Florida</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-5"><span>Team photo 5</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Payouts · California</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-6"><span>Team photo 6</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Trader support (LATAM) · Florida</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-7"><span>Team photo 7</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Trader support (APAC) · United Kingdom</p></div></li>
+      <li class="ft-team-01-card"><div class="ft-team-01-photo" data-photo="team-8"><span>Team photo 8</span></div><div class="ft-team-01-meta"><h3 class="ft-team-01-name">Team member</h3><p class="ft-team-01-role">Community · Florida</p></div></li>
+    </ul>
   </div>
 </section>
+<script>
+document.querySelectorAll('.ft-team-01-carousel').forEach(function (c) {
+  var t = c.querySelector('.ft-team-01-track');
+  c.querySelectorAll('.ft-team-01-arrow').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var card = t.querySelector('.ft-team-01-card'); var step = card ? card.getBoundingClientRect().width + 32 : 296;
+      t.scrollBy({ left: step * +b.dataset.dir, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  });
+});
+</script>
 <script src="../_shared/preview.js"></script>
 </body>
 </html>
