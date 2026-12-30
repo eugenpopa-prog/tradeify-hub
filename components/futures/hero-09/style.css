@@ -1,0 +1,49 @@
+/* Futures · Hero 09. Futures only. Scoped to .ft-hero-09. */
+.ft-hero-09{position:relative;overflow:hidden;background:#020403;color:var(--ink);font-family:var(--font-sans);isolation:isolate}
+.ft-hero-09 *,.ft-hero-09 *::before,.ft-hero-09 *::after{box-sizing:border-box}
+.ft-hero-09-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(28% 50% at 73% 62%,rgba(0,255,81,.45) 0%,rgba(0,174,60,.15) 50%,transparent 75%),radial-gradient(35% 70% at 75% 25%,rgba(62,113,255,.45) 0%,transparent 75%)}
+.ft-hero-09-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(35% 75% at 74% 45%,#000 0%,transparent 85%);mask-image:radial-gradient(35% 75% at 74% 45%,#000 0%,transparent 85%)}
+.ft-hero-09-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(rgba(2,4,3,0),#020403)}
+.ft-hero-09-inner{position:relative;max-width:1440px;min-height:558px;margin:0 auto;padding:100px 100px;display:flex;align-items:center}
+.ft-hero-09-copy{position:relative;z-index:1;max-width:664px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.ft-hero-09-badge{margin:0;padding:4px 9px;border:.5px solid rgba(255,255,255,.3);border-radius:16px;
+  background:linear-gradient(170deg,rgba(0,255,81,.05) 0%,rgba(0,255,81,.05) 29%,rgba(0,255,81,.1) 69%,rgba(0,255,81,.3) 99%);
+  font:500 14px/20px var(--font-sans);letter-spacing:.06em;text-transform:uppercase;color:#00ff51}
+.ft-hero-09-title{margin:0;font:600 48px/56px var(--font-display);letter-spacing:-.01em;color:#f3f8f4}
+.ft-hero-09-title em{font-style:normal;color:var(--money-green)}
+.ft-hero-09-br{display:none}
+.ft-hero-09-lede{margin:0;max-width:520px;font:500 16px/24px var(--font-sans);color:#c5cec8}
+.ft-hero-09-lede b{font-weight:500;color:#fff}
+.ft-hero-09-actions{padding-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ft-hero-09-cta .tf-cta-face{font-size:18px;line-height:24px;padding:14px 20px 14px 24px}
+.ft-hero-09-cta .tf-cta-face img{width:24px;height:24px}
+.ft-hero-09-btn2{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 24px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);
+  font:600 20px/1.4 var(--font-expanded);color:rgba(255,255,255,.8);text-decoration:none;white-space:nowrap}
+.ft-hero-09-btn2:hover{background:rgba(255,255,255,.12);color:#fff}
+.ft-hero-09 a:focus-visible{outline:2px solid #00ff51;outline-offset:3px}
+.ft-hero-09-ph{display:flex;align-items:center;justify-content:center;background:var(--surface-card);border:1px solid var(--line);color:var(--ink-subtle);font:500 12px/16px var(--font-sans);text-align:center;pointer-events:none}
+.ft-hero-09-art{position:absolute;left:calc(50% + 66px);top:40px;width:min(480px,36vw);aspect-ratio:1;border-radius:16px}
+@media (max-width:1279px){.ft-hero-09-inner{padding:80px 48px}.ft-hero-09-copy{max-width:540px}}
+@media (max-width:991px){
+  .ft-hero-09-copy{max-width:440px}
+  .ft-hero-09-title{font-size:40px;line-height:48px}
+  .ft-hero-09-art{left:auto;right:-40px;top:80px;width:360px}
+}
+/* Mobile, matches the 402 px symbol */
+@media (max-width:767px){
+  .ft-hero-09-bg{background:radial-gradient(70% 22% at 50% 80%,rgba(0,255,81,.4) 0%,transparent 75%),radial-gradient(90% 30% at 50% 66%,rgba(62,113,255,.4) 0%,transparent 75%)}
+  .ft-hero-09-bg::before{-webkit-mask-image:radial-gradient(80% 28% at 50% 72%,#000 0%,transparent 85%);mask-image:radial-gradient(80% 28% at 50% 72%,#000 0%,transparent 85%)}
+  .ft-hero-09-bg::after{display:none}
+  .ft-hero-09-inner{min-height:0;padding:48px 16px 32px;flex-direction:column;align-items:stretch;gap:56px}
+  .ft-hero-09-copy{max-width:none}
+  .ft-hero-09-badge{font-size:13px;letter-spacing:.04em}
+  .ft-hero-09-title{font-size:32px;line-height:40px}
+  .ft-hero-09-br{display:inline}
+  .ft-hero-09-actions{padding-top:8px;flex-direction:column;align-items:stretch;width:100%;gap:8px}
+  .ft-hero-09-cta{display:flex}
+  .ft-hero-09-cta .tf-cta-face{flex:1;justify-content:center}
+  .ft-hero-09-art{position:relative;left:auto;right:auto;top:auto;width:100%;max-width:370px;margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){.ft-hero-09 *{transition:none!important;animation:none!important}}

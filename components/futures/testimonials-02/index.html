@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testimonials 02 · Tradeify Futures</title>
+<link rel="stylesheet" href="../_shared/fonts.css">
+<link rel="stylesheet" href="../_shared/tokens.css">
+<link rel="stylesheet" href="../_shared/components.css">
+<link rel="stylesheet" href="../_shared/numbers.css">
+<link rel="stylesheet" href="../_shared/fit.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<section class="ft-testimonials-02" aria-labelledby="ft-testimonials-02-title">
+  <div class="ft-testimonials-02-head">
+    <p class="ft-testimonials-02-badge">Real switchers</p>
+    <h2 id="ft-testimonials-02-title" class="ft-testimonials-02-title">Why Traders <span class="ft-testimonials-02-green">Choose Tradeify</span></h2>
+    <p class="ft-testimonials-02-sub">From traders who made the switch.</p>
+  </div>
+  <div class="ft-testimonials-02-body">
+    <div class="ft-testimonials-02-score">
+      <p class="ft-testimonials-02-word">Rating word</p>
+      <div class="ft-testimonials-02-ph ft-testimonials-02-stars" aria-hidden="true"><span>Rating stars</span></div>
+      <p class="ft-testimonials-02-based">Based on <a href="#">X,XXX reviews</a></p>
+      <div class="ft-testimonials-02-ph ft-testimonials-02-logo" aria-hidden="true"><span>Review site logo</span></div>
+    </div>
+    <div class="ft-testimonials-02-carousel">
+      <button class="ft-testimonials-02-nav ft-testimonials-02-prev" type="button" aria-label="Previous reviews" aria-controls="ft-testimonials-02-list"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <ul id="ft-testimonials-02-list" class="ft-testimonials-02-list" aria-label="Reviews">
+      <li class="ft-testimonials-02-item">
+        <div class="ft-testimonials-02-ph ft-testimonials-02-istars" aria-hidden="true"><span>Stars</span></div>
+        <p class="ft-testimonials-02-ititle">Review title</p>
+        <p class="ft-testimonials-02-ibody">Quote goes here, cut to two lines.</p>
+        <p class="ft-testimonials-02-imeta"><span class="ft-testimonials-02-iname">Trader name,</span> Date</p>
+      </li>
+      <li class="ft-testimonials-02-item">
+        <div class="ft-testimonials-02-ph ft-testimonials-02-istars" aria-hidden="true"><span>Stars</span></div>
+        <p class="ft-testimonials-02-ititle">Review title</p>
+        <p class="ft-testimonials-02-ibody">Quote goes here, cut to two lines.</p>
+        <p class="ft-testimonials-02-imeta"><span class="ft-testimonials-02-iname">Trader name,</span> Date</p>
+      </li>
+      <li class="ft-testimonials-02-item">
+        <div class="ft-testimonials-02-ph ft-testimonials-02-istars" aria-hidden="true"><span>Stars</span></div>
+        <p class="ft-testimonials-02-ititle">Review title</p>
+        <p class="ft-testimonials-02-ibody">Quote goes here, cut to two lines.</p>
+        <p class="ft-testimonials-02-imeta"><span class="ft-testimonials-02-iname">Trader name,</span> Date</p>
+      </li>
+      <li class="ft-testimonials-02-item">
+        <div class="ft-testimonials-02-ph ft-testimonials-02-istars" aria-hidden="true"><span>Stars</span></div>
+        <p class="ft-testimonials-02-ititle">Review title</p>
+        <p class="ft-testimonials-02-ibody">Quote goes here, cut to two lines.</p>
+        <p class="ft-testimonials-02-imeta"><span class="ft-testimonials-02-iname">Trader name,</span> Date</p>
+      </li>
+      <li class="ft-testimonials-02-item">
+        <div class="ft-testimonials-02-ph ft-testimonials-02-istars" aria-hidden="true"><span>Stars</span></div>
+        <p class="ft-testimonials-02-ititle">Review title</p>
+        <p class="ft-testimonials-02-ibody">Quote goes here, cut to two lines.</p>
+        <p class="ft-testimonials-02-imeta"><span class="ft-testimonials-02-iname">Trader name,</span> Date</p>
+      </li>
+      <li class="ft-testimonials-02-item">
+        <div class="ft-testimonials-02-ph ft-testimonials-02-istars" aria-hidden="true"><span>Stars</span></div>
+        <p class="ft-testimonials-02-ititle">Review title</p>
+        <p class="ft-testimonials-02-ibody">Quote goes here, cut to two lines.</p>
+        <p class="ft-testimonials-02-imeta"><span class="ft-testimonials-02-iname">Trader name,</span> Date</p>
+      </li>
+      </ul>
+      <button class="ft-testimonials-02-nav ft-testimonials-02-next" type="button" aria-label="Next reviews" aria-controls="ft-testimonials-02-list"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <p class="ft-testimonials-02-note">Showing our 4 &amp; 5 star reviews</p>
+    </div>
+  </div>
+</section>
+<script>
+/* Arrows move the review row by one card. */
+document.querySelectorAll('.ft-testimonials-02').forEach(function (s) {
+  var list = s.querySelector('.ft-testimonials-02-list');
+  function step(dir) { var card = list.querySelector('li'); list.scrollBy({ left: dir * (card ? card.offsetWidth + 15 : 300), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+  s.querySelector('.ft-testimonials-02-prev').addEventListener('click', function () { step(-1); });
+  s.querySelector('.ft-testimonials-02-next').addEventListener('click', function () { step(1); });
+});
+</script>
+<script src="../_shared/preview.js"></script>
+</body>
+</html>

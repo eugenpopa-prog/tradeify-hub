@@ -1,0 +1,14 @@
+/* Futures · Announcement 03. Futures only. Scoped to .ft-announcement-03. */
+.ft-announcement-03{position:relative;overflow:hidden;color:#fff;font-family:var(--font-sans)}
+.ft-announcement-03 *,.ft-announcement-03 *::before,.ft-announcement-03 *::after{box-sizing:border-box}
+.ft-announcement-03 .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ft-announcement-03 a:focus-visible{outline:2px solid #00ff51;outline-offset:-2px}
+@media (prefers-reduced-motion:reduce){.ft-announcement-03 *{transition:none!important;animation:none!important}}
+.ft-announcement-03{background:#00ff51;border-top:1px solid rgba(240,255,245,.13);border-bottom:1px solid rgba(240,255,245,.13);color:#021006}
+.ft-announcement-03-track{display:flex;width:max-content;animation:ft-announcement-03-scroll 40s linear infinite}
+.ft-announcement-03:hover .ft-announcement-03-track{animation-play-state:paused}
+.ft-announcement-03-list{list-style:none;margin:0;padding:0;display:flex}
+.ft-announcement-03-list li{display:flex;align-items:center;gap:26px;padding:15px 26px 15px 0;margin-left:26px;font:600 14px/20px var(--font-sans);text-transform:uppercase;white-space:nowrap}
+.ft-announcement-03-list svg{flex:none}
+@keyframes ft-announcement-03-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:767px){.ft-announcement-03-list li{padding-top:16px;padding-bottom:16px}}

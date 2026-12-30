@@ -1,0 +1,49 @@
+/* Futures · CTA 06. Scoped under .ft-cta-06. Futures only. */
+.ft-cta-06 { box-sizing:border-box; padding:116px clamp(24px, 8.33vw, 120px) 100px; background:var(--surface,#08080a); color:var(--ink-white,#fff); font-family:var(--font-sans); }
+.ft-cta-06 *, .ft-cta-06 *::before, .ft-cta-06 *::after { box-sizing:border-box; }
+.ft-cta-06-card { position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; gap:40px; padding-right:64px; min-height:534px;
+  border-radius:24px; border:2px solid #1e516e; background:#00140e; }
+.ft-cta-06-glow { position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(30% 45% at 92% 0%, rgba(3,220,93,.75) 0%, rgba(3,220,93,.15) 55%, transparent 80%),
+    radial-gradient(28% 50% at 4% 100%, rgba(0,255,81,.7) 0%, rgba(3,220,93,.15) 55%, transparent 80%),
+    linear-gradient(90deg, #00140e, #020806 60%, #00140e); }
+.ft-cta-06-photo { flex:none; align-self:stretch; width:488px; min-height:534px; background:var(--surface-card,#111114); border-right:1px solid var(--line);
+  display:flex; align-items:center; justify-content:center; pointer-events:none; }
+.ft-cta-06-ph-label { font:500 12px/16px var(--font-sans); letter-spacing:.04em; text-transform:uppercase; color:var(--ink-subtle,#9a9aa3); text-align:center; }
+.ft-cta-06-copy { flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:flex-start; padding:48px 0; }
+.ft-cta-06-badge { width:135px; height:65px; margin-bottom:20px; border-radius:8px; background:var(--surface-card,#111114); border:1px solid var(--line);
+  display:flex; align-items:center; justify-content:center; }
+.ft-cta-06-badge .ft-cta-06-ph-label { font-size:10px; line-height:12px; }
+.ft-cta-06-title { margin:0 0 20px; max-width:794px; font:600 48px/56px var(--font-display); letter-spacing:-.01em; color:var(--ink-white,#fff); }
+.ft-cta-06-accent { color:var(--money-green,#03dc5d); }
+.ft-cta-06-line { display:block; }
+.ft-cta-06-text { margin:0 0 40px; max-width:794px; font:600 24px/32px var(--font-display); letter-spacing:-.01em; color:var(--ink-white,#fff); }
+.ft-cta-06-btn { position:relative; display:inline-flex; padding:4px; border-radius:16px; text-decoration:none; min-height:44px;
+  border:1px solid transparent; background:linear-gradient(90deg, rgba(3,191,81,0), rgba(3,191,81,.32)) border-box; box-shadow:12px 0 28px -10px rgba(0,255,81,.55); }
+.ft-cta-06-btn:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+.ft-cta-06-btn-face { display:flex; align-items:center; justify-content:center; gap:6px; padding:14px 20px 14px 24px; border-radius:12px; color:var(--on-cta,#171717);
+  background:linear-gradient(90deg, #fff 60%, #ecfff1); font:600 18px/24px var(--font-display); white-space:nowrap; }
+.ft-cta-06-btn-face img { width:24px; height:24px; }
+.ft-cta-06-btn:hover .ft-cta-06-btn-face { background:#fff; }
+@media (max-width: 1199px) {
+  .ft-cta-06-photo { width:38%; }
+  .ft-cta-06-title { font-size:40px; line-height:48px; }
+  .ft-cta-06-text { font-size:20px; line-height:28px; }
+}
+@media (max-width: 767px) {
+  .ft-cta-06 { padding:48px 16px; }
+  .ft-cta-06-card { flex-direction:column-reverse; gap:24px; padding:32px 0 0; min-height:0; }
+  .ft-cta-06-glow { background:
+    radial-gradient(70% 30% at 20% 28%, rgba(0,255,81,.55) 0%, rgba(3,220,93,.12) 55%, transparent 80%),
+    linear-gradient(180deg, #00140e, #020806 70%, #00140e); }
+  .ft-cta-06-copy { align-items:center; text-align:center; padding:0 16px; }
+  .ft-cta-06-badge { margin-bottom:16px; }
+  .ft-cta-06-title { font-size:32px; line-height:40px; margin-bottom:16px; }
+  .ft-cta-06-line { display:inline; }
+  .ft-cta-06-text { font:500 16px/24px var(--font-sans); margin-bottom:24px; }
+  .ft-cta-06-btn { width:100%; }
+  .ft-cta-06-btn-face { width:100%; }
+  .ft-cta-06-photo { width:100%; min-height:0; aspect-ratio:1 / 1; border-right:0; border-top:1px solid var(--line); }
+}
+@media (prefers-reduced-motion: reduce) { .ft-cta-06 * { transition:none !important; animation:none !important; } }

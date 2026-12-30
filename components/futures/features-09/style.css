@@ -1,0 +1,44 @@
+/* Futures · Features 09. Futures only. All classes start with ft-features-09-. */
+.ft-features-09 { background: var(--surface); padding: 120px 144px; display: flex; flex-direction: column; align-items: center; gap: 48px; box-sizing: border-box; }
+.ft-features-09 * { box-sizing: border-box; }
+.ft-features-09-head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.ft-features-09-title { margin: 0; max-width: 554px; font: 600 48px/56px var(--font-display); letter-spacing: -.01em; color: rgba(255,255,255,.8); }
+.ft-features-09-accent { color: var(--money-green); }
+.ft-features-09-lead { margin: 0; max-width: 456px; font: 400 16px/1.5 var(--font-sans); color: var(--ink-subtle); }
+/* Product screenshot frame: glass border with a green glow at the top left, fading into the page at the bottom */
+.ft-features-09-shot { position: relative; width: 100%; max-width: 1030px; aspect-ratio: 1030 / 531; padding: 9px; border-radius: 23px; pointer-events: none;
+  border: 1px solid rgba(255,255,255,.5);
+  background: radial-gradient(60% 90% at 8% 0%, rgba(3,220,93,.55), rgba(16,212,142,.06) 35%, transparent 70%), linear-gradient(140deg, transparent 55%, rgba(9,96,147,.9) 95%); }
+.ft-features-09-shot::after { content: ""; position: absolute; left: -2px; right: -2px; bottom: -2px; height: 40%; background: linear-gradient(to bottom, rgba(8,8,10,0), var(--surface)); }
+.ft-features-09-ph { height: 100%; display: grid; place-items: center; padding: 12px; text-align: center; background: var(--surface-card);
+  border: 1px solid var(--line); border-radius: var(--radius-lg); color: var(--ink-subtle); font: 500 12px/16px var(--font-sans); }
+.ft-features-09-list { list-style: none; margin: 0; padding: 0; width: 100%; max-width: 1200px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.ft-features-09-item { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.ft-features-09-icon { width: 48px; height: 48px; margin-bottom: 20px; display: grid; place-items: center; border-radius: var(--radius-sm); background: #1a1f24;
+  border: 1px solid rgba(255,255,255,.07); box-shadow: .5px 1.5px 1.5px rgba(0,0,0,.45); }
+.ft-features-09-h { margin: 0; font: 600 24px/34px var(--font-expanded);
+  background: linear-gradient(90deg, #ffedd5 0%, #fff 20%, rgba(255,255,255,.75) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.ft-features-09-p { margin: 0; max-width: 346px; font: 500 14px/18px var(--font-sans); color: var(--ink-subtle); }
+.ft-features-09-btn { display: inline-flex; padding: 4px; border-radius: var(--radius-lg); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.24); text-decoration: none; }
+.ft-features-09-btn:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.ft-features-09-btn-face { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 16px 8px 24px; border-radius: var(--radius-md);
+  background: linear-gradient(to bottom, var(--cta-face), var(--cta-face-end)); color: #000; font: 700 20px/1.4 var(--font-expanded); white-space: nowrap; }
+.ft-features-09-btn-face img { width: 30px; height: 32px; }
+
+@media (max-width: 1279px) { .ft-features-09 { padding: 96px 40px; } }
+@media (max-width: 1023px) { .ft-features-09-title { font-size: 40px; line-height: 48px; } .ft-features-09-list { gap: 24px; } .ft-features-09-h { font-size: 20px; line-height: 28px; } }
+@media (max-width: 767px) {
+  .ft-features-09 { padding: 48px 16px; gap: 24px; }
+  .ft-features-09-title { font-size: 32px; line-height: 40px; }
+  .ft-features-09-lead { font-size: 15px; line-height: 22px; }
+  .ft-features-09-shot { padding: 5px; border-radius: 14px; }
+  .ft-features-09-ph { border-radius: var(--radius-sm); }
+  .ft-features-09-list { grid-template-columns: 1fr; gap: 24px; }
+  .ft-features-09-item { display: grid; grid-template-columns: 40px 1fr; column-gap: 16px; text-align: left; align-items: start; }
+  .ft-features-09-icon { width: 40px; height: 40px; margin: 0; grid-row: span 2; }
+  .ft-features-09-icon svg { width: 20px; height: 20px; }
+  .ft-features-09-h { font-size: 20px; line-height: 28px; }
+  .ft-features-09-p { grid-column: 2; max-width: none; }
+  .ft-features-09-btn { display: flex; width: 100%; }
+  .ft-features-09-btn-face { width: 100%; }
+}

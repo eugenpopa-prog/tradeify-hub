@@ -1,0 +1,34 @@
+/* Futures · Comparison 03. Scoped to .ft-comparison-03. Futures only. */
+.ft-comparison-03 { box-sizing:border-box; max-width:1440px; margin:0 auto; padding:96px 120px; display:flex; flex-direction:column; align-items:center; gap:32px; background:var(--surface); color:var(--ink); }
+.ft-comparison-03 *, .ft-comparison-03 *::before, .ft-comparison-03 *::after { box-sizing:border-box; }
+.ft-comparison-03-head { display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; max-width:794px; }
+.ft-comparison-03-badge { margin:0; padding:5px 9px; border:1px solid #97a19a; border-radius:16px; background:rgba(0,255,81,.02); font:500 14px/1.3 var(--font-sans); letter-spacing:.1px; text-transform:uppercase; color:var(--money-green); }
+.ft-comparison-03-title { margin:0; max-width:600px; font:600 48px/56px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); text-wrap:balance; }
+.ft-comparison-03-row { width:100%; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px; }
+.ft-comparison-03-card { display:flex; flex-direction:column; padding:24px; border:1px solid #2f3845; border-radius:var(--radius-md); background:linear-gradient(to bottom, var(--surface-card), var(--surface)); }
+.ft-comparison-03-card--platform { border-color:#27402d; }
+.ft-comparison-03-card--start { border-color:#743031; }
+.ft-comparison-03-card-title { margin:0; font:600 20px/1.3 var(--font-expanded); font-stretch:125%; letter-spacing:-.01em; color:var(--ink-white); }
+.ft-comparison-03-card-sub { margin:4px 0 0; font:400 14px/20px var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-03-stat { margin:20px 0 0; display:flex; align-items:flex-end; gap:8px; }
+.ft-comparison-03-stat-num { font:600 48px/56px var(--font-display); font-stretch:112.5%; letter-spacing:-.01em; color:var(--ink-white); white-space:nowrap; }
+.ft-comparison-03-stat-num .hub-num { font-weight:600; }
+.ft-comparison-03-stat-cap { max-width:137px; padding:6px 0; font:600 12px/16px var(--font-sans); color:var(--ink-subtle); }
+.ft-comparison-03-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.ft-comparison-03-list { list-style:none; margin:30px 0 0; padding:0; display:flex; flex-direction:column; gap:14px; }
+.ft-comparison-03-list li { display:flex; gap:8px; align-items:flex-start; font:400 14px/20px var(--font-sans); color:var(--ink-white); }
+.ft-comparison-03-tick { flex:none; width:20px; height:20px; margin-top:0; }
+.ft-comparison-03-cta .tf-cta-face { font-size:18px; line-height:24px; padding:14px 20px 14px 24px; }
+.ft-comparison-03-cta .tf-cta-face img { width:24px; height:24px; }
+.ft-comparison-03 a:focus-visible { outline:2px solid #00ff51; outline-offset:3px; }
+
+@media (max-width: 1199px) { .ft-comparison-03 { padding:80px 40px; } .ft-comparison-03-row { gap:16px; } .ft-comparison-03-stat-num { font-size:40px; line-height:48px; } }
+@media (max-width: 991px) and (min-width: 768px) { .ft-comparison-03-card { padding:20px; } .ft-comparison-03-card-title { font-size:18px; } .ft-comparison-03-stat { flex-direction:column; align-items:flex-start; gap:0; } }
+@media (max-width: 767px) {
+  .ft-comparison-03 { padding:48px 16px; gap:24px; }
+  .ft-comparison-03-title { font-size:32px; line-height:40px; }
+  .ft-comparison-03-row { grid-template-columns:1fr; gap:16px; }
+  .ft-comparison-03-card { padding:24px 20px; align-items:center; text-align:center; }
+  .ft-comparison-03-stat { justify-content:center; text-align:left; }
+  .ft-comparison-03-list { align-self:stretch; text-align:left; margin-top:24px; }
+}

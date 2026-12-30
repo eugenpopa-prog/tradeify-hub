@@ -1,0 +1,79 @@
+/* Futures · Hero 02. Futures only. Scoped to .ft-hero-02. */
+.ft-hero-02{position:relative;overflow:hidden;background:var(--surface);color:var(--ink);font-family:var(--font-sans);isolation:isolate}
+.ft-hero-02 *,.ft-hero-02 *::before,.ft-hero-02 *::after{box-sizing:border-box}
+.ft-hero-02::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(40% 60% at 72% 85%,rgba(3,220,93,.32) 0%,rgba(0,174,60,.12) 45%,transparent 75%)}
+.ft-hero-02-inner{position:relative;max-width:1440px;min-height:584px;margin:0 auto;padding:87px 120px 80px}
+.ft-hero-02-copy{position:relative;z-index:1;display:flex;flex-direction:column;gap:30px;max-width:502px}
+.ft-hero-02-text{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.ft-hero-02-badge{margin:0;padding:6px 9px;border:.7px solid #97a19a;border-radius:16px;background:rgba(0,255,81,.02);
+  font:500 14px/20px var(--font-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--money-green)}
+.ft-hero-02-title{margin:0;font:600 40px/1.2 var(--font-expanded);letter-spacing:-.01em;
+  background:linear-gradient(161deg,#f0edec 30.7%,rgba(240,237,236,.82) 69.3%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ft-hero-02-title em{font-style:normal;color:var(--money-green);-webkit-text-fill-color:var(--money-green)}
+.ft-hero-02-lede{margin:8px 0 0;font:500 16px/24px var(--font-sans);color:#fff}
+.ft-hero-02-proof{list-style:none;margin:0;padding:0;display:flex;flex-wrap:nowrap;align-items:center;white-space:nowrap}
+.ft-hero-02-proof li{font:500 12px/12px var(--font-sans);letter-spacing:-.04em;color:var(--money-green);padding:7px 10px;border-left:1px solid rgba(255,255,255,.16)}
+.ft-hero-02-proof li:first-child{padding-left:0;border-left:0}
+.ft-hero-02-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.ft-hero-02-cta .tf-cta-face{font:700 20px/1.4 var(--font-expanded);padding:8px 16px 8px 24px;gap:8px}
+.ft-hero-02-cta .tf-cta-face img{width:32px;height:32px;margin:0}
+.ft-hero-02-btn2{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 32px;border:1px solid rgba(255,255,255,.2);border-radius:16px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);
+  font:600 20px/1.4 var(--font-expanded);color:#fff;text-decoration:none;white-space:nowrap}
+.ft-hero-02-btn2:hover{background:rgba(255,255,255,.12)}
+.ft-hero-02 a:focus-visible{outline:2px solid #00ff51;outline-offset:3px}
+/* Visual: chart and stat cards, decorative */
+.ft-hero-02-visual{position:absolute;left:calc(41.67% + 64px);top:-25px;width:751px;height:560px;pointer-events:none}
+.ft-hero-02-chart{position:absolute;left:0;right:0;top:110px;width:100%;height:400px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 85%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 85%,transparent 100%)}
+.ft-hero-02-card{position:absolute;display:flex;flex-direction:column;gap:6px;padding:18px 18px 15px;background:#111114;border:1px solid #106144;border-radius:15px;box-shadow:0 0 20px rgba(17,17,20,.5);overflow:hidden;color:#fff;
+  background-image:radial-gradient(60% 50% at 30% 90%,rgba(255,255,255,.06),transparent 70%)}
+.ft-hero-02-card--week{left:50px;top:143px;width:221px}
+.ft-hero-02-card--total{left:409px;top:59px;width:226px}
+.ft-hero-02-card--refs{left:115px;top:346px;width:203px;padding:13px 13px 11px;gap:5px;border-radius:12px}
+.ft-hero-02-card--conv{left:409px;top:404px;width:215px}
+.ft-hero-02-cardlabel{display:flex;align-items:center;gap:4px;font:500 12px/1.5 var(--font-sans)}
+.ft-hero-02-ic{flex:none;color:#fff}
+.ft-hero-02-row{display:flex;align-items:flex-end;gap:6px}
+.ft-hero-02-val{font:500 28px/1.2 var(--font-expanded);background:linear-gradient(#fff,#9a9aa3);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.ft-hero-02-card--refs .ft-hero-02-val{font-size:21px}
+.ft-hero-02-delta{display:flex;align-items:flex-end;gap:3px;padding-bottom:4px;font:700 12.75px/1.5 var(--font-sans);color:#10d48e;white-space:nowrap}
+.ft-hero-02-more{display:flex;align-items:center;gap:4px;font:500 12px/1.5 var(--font-sans)}
+.ft-hero-02-cardtop{display:flex;justify-content:space-between;align-items:center}
+.ft-hero-02-card--refs .ft-hero-02-cardlabel,.ft-hero-02-small{font-size:9px}
+.ft-hero-02-small{font-weight:500;line-height:1.5}
+.ft-hero-02-small b{font-weight:600}
+@media (max-width:1279px){
+  .ft-hero-02-inner{padding:80px 48px}
+  .ft-hero-02-visual{left:auto;right:0;top:0;transform:scale(.8);transform-origin:top right}
+}
+@media (max-width:1100px){
+  .ft-hero-02-copy{max-width:440px}
+  .ft-hero-02-visual{right:-40px;transform:scale(.7)}
+}
+@media (max-width:991px){
+  .ft-hero-02-copy{max-width:380px}
+  .ft-hero-02-proof{flex-wrap:wrap;row-gap:4px}
+  .ft-hero-02-visual{right:-30px;top:60px;transform:scale(.55);opacity:.8}
+}
+/* Mobile, matches the 402 px symbol */
+@media (max-width:767px){
+  .ft-hero-02-inner{min-height:0;padding:48px 16px 0}
+  .ft-hero-02::before{background:radial-gradient(80% 25% at 60% 92%,rgba(3,220,93,.3) 0%,transparent 75%)}
+  .ft-hero-02-copy{max-width:none;gap:24px}
+  .ft-hero-02-badge{border-width:1px}
+  .ft-hero-02-title{font-size:32px;line-height:40px}
+  .ft-hero-02-lede{margin:0;font-size:16px;line-height:24px;color:var(--ink-subtle)}
+  .ft-hero-02-proof{display:grid;grid-template-columns:auto 1fr;row-gap:4px;justify-items:start}
+  .ft-hero-02-proof li:nth-child(3){padding-left:0;border-left:0}
+  .ft-hero-02-actions{flex-direction:column;align-items:stretch;gap:8px;margin-top:8px}
+  .ft-hero-02-cta{display:flex}
+  .ft-hero-02-cta .tf-cta-face{flex:1;justify-content:center}
+  .ft-hero-02-btn2{min-height:56px;border-radius:12px}
+  .ft-hero-02-visual{position:relative;left:auto;right:auto;top:auto;transform:none;opacity:1;width:auto;height:480px;margin:20px -16px 0}
+  .ft-hero-02-chart{top:110px;height:300px;-webkit-mask-image:none;mask-image:none}
+  .ft-hero-02-card--week{left:16px;top:0;width:220px}
+  .ft-hero-02-card--total{left:auto;right:16px;top:50px;width:200px}
+  .ft-hero-02-card--refs{left:12px;top:250px;width:203px}
+  .ft-hero-02-card--conv{left:auto;right:12px;top:298px;width:210px}
+}
+@media (prefers-reduced-motion:reduce){.ft-hero-02 *{transition:none!important;animation:none!important}}

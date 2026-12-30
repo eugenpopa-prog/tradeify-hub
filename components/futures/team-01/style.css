@@ -1,0 +1,40 @@
+/* Futures · Team 01. Futures only. All classes start with ft-team-01-. */
+.ft-team-01 { background: var(--surface); padding: 40px 0 80px; overflow: hidden; box-sizing: border-box; }
+.ft-team-01 * { box-sizing: border-box; }
+.ft-team-01-top { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 584px); gap: 40px; align-items: start; }
+.ft-team-01-map { aspect-ratio: 686 / 460; display: grid; place-items: center; padding: 16px; text-align: center; pointer-events: none;
+  background: var(--surface-card); border: 1px solid var(--line); border-radius: var(--radius-lg); color: var(--ink-subtle); font: 500 12px/16px var(--font-sans); }
+.ft-team-01-text { padding-top: 120px; display: flex; flex-direction: column; gap: 33px; }
+.ft-team-01-head { display: flex; flex-direction: column; gap: 12px; }
+.ft-team-01-title { margin: 0; font: 600 32px/40px var(--font-sans); letter-spacing: -.01em; color: var(--ink);
+  background: linear-gradient(158deg, var(--ink) 43%, rgba(240,237,236,.82) 59%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.ft-team-01-accent { color: var(--money-green); -webkit-text-fill-color: var(--money-green); }
+.ft-team-01-lead { margin: 0; font: 400 16px/1.5 var(--font-sans); color: var(--ink-subtle); }
+.ft-team-01-stats { margin: 0; max-width: 483px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.ft-team-01-stat { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 3px; }
+.ft-team-01-value { margin: 0; font: 700 40px/50px var(--font-expanded); color: var(--ink-white); white-space: nowrap; }
+.ft-team-01-label { max-width: 140px; font: 600 12px/16px var(--font-sans); color: var(--ink-subtle); }
+/* Photo strip: 223 × 272 cards, centred, running off both edges */
+.ft-team-01-photos { margin-top: 56px; display: flex; justify-content: center; gap: 20px; pointer-events: none; }
+.ft-team-01-ph { flex: none; width: 223px; height: 272px; display: grid; place-items: center; text-align: center;
+  background: var(--surface-card); border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--ink-subtle); font: 500 12px/16px var(--font-sans); }
+
+@media (max-width: 1023px) {
+  .ft-team-01-top { grid-template-columns: 1fr; max-width: 720px; }
+  .ft-team-01-text { padding-top: 0; align-items: center; text-align: center; }
+  .ft-team-01-stats { width: 100%; }
+  .ft-team-01-stat { align-items: center; }
+}
+@media (max-width: 767px) {
+  .ft-team-01 { padding: 24px 0 48px; }
+  .ft-team-01-top { padding: 0 16px; gap: 24px; }
+  .ft-team-01-map { aspect-ratio: 370 / 280; }
+  .ft-team-01-text { gap: 24px; }
+  .ft-team-01-title { font-size: 28px; line-height: 36px; }
+  .ft-team-01-stats { gap: 8px; }
+  .ft-team-01-stat { align-items: flex-start; text-align: left; }
+  .ft-team-01-value { font-size: 32px; line-height: 40px; }
+  .ft-team-01-label { font-size: 11px; line-height: 14px; }
+  .ft-team-01-photos { margin-top: 32px; gap: 12px; }
+  .ft-team-01-ph { width: 165px; height: 200px; }
+}

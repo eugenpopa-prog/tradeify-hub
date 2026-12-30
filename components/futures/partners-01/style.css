@@ -1,0 +1,18 @@
+/* Futures · Partners 01. Futures only. All classes start with ft-partners-01-. */
+.ft-partners-01 { background: var(--surface); padding: 24px 120px; box-sizing: border-box; }
+.ft-partners-01 * { box-sizing: border-box; }
+.ft-partners-01-vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.ft-partners-01-row { list-style: none; margin: 0 auto; padding: 0; max-width: 1200px; min-height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.ft-partners-01-item { position: relative; flex: 0 1 140px; min-width: 0; }
+/* Logo placeholder: the real logos are shown at 32% opacity, 20–40 px tall */
+.ft-partners-01-ph { display: flex; align-items: center; justify-content: center; height: 40px; padding: 0 8px; text-align: center; pointer-events: none;
+  background: var(--surface-card); border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--ink-subtle); font: 500 11px/14px var(--font-sans); }
+
+@media (max-width: 1279px) { .ft-partners-01 { padding: 24px 40px; } }
+@media (max-width: 1023px) { .ft-partners-01-row { flex-wrap: wrap; justify-content: center; } .ft-partners-01-item { flex: 0 0 130px; } }
+@media (max-width: 767px) {
+  /* phones: logos wrap into centred rows (Figma shows one row cut off at the edge; wrapping keeps every logo visible without sideways scroll) */
+  .ft-partners-01 { padding: 32px 16px; }
+  .ft-partners-01-row { gap: 12px; }
+  .ft-partners-01-item { flex: 0 0 calc((100% - 24px) / 3); }
+}

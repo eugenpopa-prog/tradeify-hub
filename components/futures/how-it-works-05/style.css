@@ -1,0 +1,32 @@
+/* Futures · How It Works 05. Scoped to .ft-how-it-works-05. Futures only. */
+.ft-how-it-works-05 { position: relative; isolation: isolate; background: var(--surface); color: var(--ink); display: flex; flex-direction: column; align-items: center; gap: 48px; padding: 80px 0; box-sizing: border-box; overflow: hidden; }
+.ft-how-it-works-05 *, .ft-how-it-works-05 *::before, .ft-how-it-works-05 *::after { box-sizing: border-box; }
+.ft-how-it-works-05 p { margin: 0; }
+/* Decorative background: teal glow at the top, green glow at the bottom, faint dot grid */
+.ft-how-it-works-05-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1.3px) 0 0 / 10px 10px,
+    radial-gradient(45% 30% at 50% 0%, rgba(19, 90, 90, 0.45), rgba(8, 8, 10, 0) 100%),
+    radial-gradient(40% 32% at 50% 100%, rgba(3, 220, 93, 0.55), rgba(5, 113, 39, 0.2) 50%, rgba(8, 8, 10, 0) 100%);
+  -webkit-mask-image: radial-gradient(75% 90% at 50% 50%, #000 40%, transparent 100%); mask-image: radial-gradient(75% 90% at 50% 50%, #000 40%, transparent 100%); }
+.ft-how-it-works-05-head { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); max-width: 794px; padding: 0 var(--space-4); text-align: center; }
+.ft-how-it-works-05-badge { padding: 6px 9px; border-radius: var(--radius-lg); border: 1px solid #97a19a; background: rgba(0, 255, 81, 0.02); color: var(--money-green); font: 600 14px/20px var(--font-display); letter-spacing: -0.01em; text-transform: uppercase; }
+.ft-how-it-works-05-title { margin: 0; font: 600 48px/56px var(--font-display); letter-spacing: -0.01em; color: var(--ink-white); }
+
+.ft-how-it-works-05-row { list-style: none; margin: 0; padding: 0 180px; width: 100%; max-width: 1440px; display: flex; gap: 20px; }
+.ft-how-it-works-05-card { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--space-6); padding-bottom: var(--space-6); border-radius: var(--radius-lg); background: #0c1014; border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden; }
+/* Placeholder box: photo with its overlay chip goes here later */
+.ft-how-it-works-05-ph { flex: none; height: 200px; display: flex; align-items: center; justify-content: center; padding: 0 var(--space-6); background: var(--surface-card); border-bottom: 1px solid var(--line); color: var(--ink-subtle); font: 500 12px/16px var(--font-sans); text-align: center; pointer-events: none; }
+.ft-how-it-works-05-text { display: flex; flex-direction: column; gap: var(--space-2); padding: 0 var(--space-6); }
+.ft-how-it-works-05-h3 { margin: 0; font: 600 20px/24px var(--font-display); letter-spacing: -0.01em; color: var(--ink); }
+.ft-how-it-works-05-body { font: 400 16px/24px var(--font-sans); color: var(--ink-nav); }
+
+@media (max-width: 1199px) { .ft-how-it-works-05-row { padding: 0 40px; } }
+@media (max-width: 767px) {
+  .ft-how-it-works-05 { padding: 48px 0; gap: 32px; }
+  .ft-how-it-works-05-title { font-size: 32px; line-height: 40px; }
+  .ft-how-it-works-05-br { display: block; }
+  .ft-how-it-works-05-row { flex-direction: column; padding: 0 var(--space-4); gap: var(--space-6); }
+  .ft-how-it-works-05-card { flex: none; gap: var(--space-4); }
+  .ft-how-it-works-05-text { align-items: center; text-align: center; padding: 0 var(--space-4); }
+}
