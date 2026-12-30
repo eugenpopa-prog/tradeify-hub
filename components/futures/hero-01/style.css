@@ -80,3 +80,4 @@
   .ft-hero-01-amount{font:700 24px/1.15 var(--font-expanded)}
 }
 @media (prefers-reduced-motion:reduce){.ft-hero-01 *{transition:none!important;animation:none!important}}
+.ft-hero-01-amount { font-variant-numeric:tabular-nums; font-kerning:none; }
